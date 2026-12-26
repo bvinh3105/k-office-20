@@ -1,0 +1,113 @@
+{
+  "id": "lesson_13",
+  "lessonNumber": 13,
+  "stageId": "stage_3_operations",
+  "stageTitle": "Chặng 3: Xử lý nghiệp vụ hằng ngày",
+  "type": "office_topic",
+  "accessTier": "pro",
+  "titleVi": "Nghe & Gọi điện thoại công ty",
+  "titleKr": "비즈니스 전화 응대",
+  "estimatedMinutes": 22,
+  "specialModules": ["phone_call_simulator"],
+  "objectives": [
+    "Nhận điện thoại công ty đúng quy chuẩn (Xưng tên công ty + Bộ phận + Tên mình, không dùng '여보세요?' trống không).",
+    "Nối máy (연결하다), thông báo người cần tìm vắng mặt (부재중 / 자리 비움) và ghi lại lời nhắn (메모를 남기다).",
+    "Gọi điện ra ngoài cho đối tác và xác nhận lại thông tin khi nghe chưa rõ."
+  ],
+  "vocabulary": [
+    { "id": "l13_v01", "korean": "연결하다", "pronunciation": "[연겨라다]", "romanization": "yeon-gyeo-ra-da", "meaningVi": "Nối máy, chuyển máy", "category": "Điện thoại", "politeness": "neutral", "exampleKr": "지금 바로 연결해 드리겠습니다.", "exampleVi": "Tôi sẽ nối máy ngay bây giờ ạ.", "audioKey": "l13_v01" },
+    { "id": "l13_v02", "korean": "부재중 / 자리를 비우다", "pronunciation": "[부재중 / 자리를 비우다]", "romanization": "bu-jae-jung / ja-ri-reul bi-u-da", "meaningVi": "Vắng mặt / Đang rời khỏi chỗ ngồi", "category": "Trạng thái", "politeness": "neutral", "exampleKr": "죄송하지만 지금 자리를 비우셨습니다.", "exampleVi": "Xin lỗi nhưng hiện anh ấy không có ở bàn ạ.", "audioKey": "l13_v02" },
+    { "id": "l13_v03", "korean": "통화 중이다", "pronunciation": "[통화 중이다]", "romanization": "tong-hwa jung-i-da", "meaningVi": "Đang bận nghe máy khác", "category": "Trạng thái", "politeness": "neutral", "exampleKr": "과장님께서 지금 통화 중이십니다.", "exampleVi": "Trưởng phòng hiện đang nghe điện thoại khác ạ.", "audioKey": "l13_v03" },
+    { "id": "l13_v04", "korean": "메모를 남기다", "pronunciation": "[메모를 남기다]", "romanization": "me-mo-reul nam-gi-da", "meaningVi": "Để lại lời nhắn", "category": "Điện thoại", "politeness": "neutral", "exampleKr": "메모를 남겨 주시겠습니까?", "exampleVi": "Anh/chị có muốn để lại lời nhắn không ạ?", "audioKey": "l13_v04" },
+    { "id": "l13_v05", "korean": "전해 드리다", "pronunciation": "[저내 드리다]", "romanization": "jeo-nae deu-ri-da", "meaningVi": "Chuyển lời lại giúp", "category": "Điện thoại", "politeness": "honorific", "exampleKr": "들어오시는 대로 전해 드리겠습니다.", "exampleVi": "Ngay khi anh ấy về tôi sẽ chuyển lời lại ạ.", "audioKey": "l13_v05" },
+    { "id": "l13_v06", "korean": "실례지만", "pronunciation": "[실례지만]", "romanization": "sil-lye-ji-man", "meaningVi": "Xin lỗi cho hỏi (mở đầu lịch sự)", "category": "Lịch sự", "politeness": "honorific", "exampleKr": "실례지만 어디십니까?", "exampleVi": "Xin lỗi cho hỏi ai đang ở đầu dây ạ?", "audioKey": "l13_v06" },
+    { "id": "l13_v07", "korean": "내선 번호", "pronunciation": "[내선 버노]", "romanization": "nae-seon beo-no", "meaningVi": "Số máy lẻ nội bộ", "category": "Điện thoại", "politeness": "neutral", "exampleKr": "내선 번호 305번입니다.", "exampleVi": "Số máy lẻ nội bộ là 305 ạ.", "audioKey": "l13_v07" },
+    { "id": "l13_v08", "korean": "연락처", "pronunciation": "[열락처]", "romanization": "yeol-lak-cheo", "meaningVi": "Thông tin liên lạc / Số điện thoại", "category": "Điện thoại", "politeness": "neutral", "exampleKr": "연락처를 알려 주시겠습니까?", "exampleVi": "Anh/chị vui lòng cho biết số liên lạc được không ạ?", "audioKey": "l13_v08" },
+    { "id": "l13_v09", "korean": "전화 바꾸다", "pronunciation": "[전화 바꾸다]", "romanization": "jeon-hwa ba-kku-da", "meaningVi": "Chuyển máy cho người khác", "category": "Điện thoại", "politeness": "neutral", "exampleKr": "김 대리님 좀 바꿔 주시겠어요?", "exampleVi": "Làm ơn chuyển máy cho trợ lý Kim giúp tôi ạ.", "audioKey": "l13_v09" },
+    { "id": "l13_v10", "korean": "다시 걸다", "pronunciation": "[다시 걸다]", "romanization": "da-si geol-da", "meaningVi": "Gọi lại", "category": "Điện thoại", "politeness": "neutral", "exampleKr": "잠시 후에 다시 전화드리겠습니다.", "exampleVi": "Một lát nữa tôi sẽ gọi lại ạ.", "audioKey": "l13_v10" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l13_g01",
+      "pattern": "감사합니다. [Tên công ty] [Phòng ban] [Tên mình]입니다.",
+      "titleVi": "Câu nhấc máy chuẩn mực công ty Hàn Quốc",
+      "explanationVi": "Khác với gọi cá nhân dùng '여보세요?', khi nghe điện thoại bàn công ty, người Hàn mở đầu ngay bằng '감사합니다' (hoặc '안녕하세요') + Tên công ty + Bộ phận + Tên mình để đối tác biết đã gọi đúng chỗ.",
+      "usageTip": "Nếu là người gọi đi, mở đầu bằng: '안녕하세요, [Công ty A]의 [Tên]입니다. [Người cần tìm] 좀 부탁드립니다.'",
+      "examples": [
+        { "korean": "감사합니다. 하나전자 영업팀 치엔입니다.", "pronunciation": "[감사함니다. 하나전자 영엄팀 치에님니다]", "vietnamese": "Xin cảm ơn. Đây là Chiến, phòng kinh doanh Hana Electronics ạ." },
+        { "korean": "실례지만 어느 회사 누구십니까?", "pronunciation": "[실례지만 어느 회사 누구심니까]", "vietnamese": "Xin lỗi cho hỏi anh/chị là ai, ở công ty nào ạ?" }
+      ]
+    },
+    {
+      "id": "l13_g02",
+      "pattern": "V-(으)시는 대로 (Ngay khi ...)",
+      "titleVi": "Hứa chuyển lời / gọi lại ngay khi cấp trên quay về",
+      "explanationVi": "Cấu trúc '-(으)는 대로' (kính ngữ: -(으)시는 대로) nghĩa là 'ngay khi có chuyện gì xảy ra thì sẽ lập tức làm việc tiếp theo'. Rất tạo cảm giác chuyên nghiệp qua điện thoại.",
+      "usageTip": "Luôn nhắc lại số điện thoại & tên đối tác trước khi cúp máy để tránh ghi nhầm.",
+      "examples": [
+        { "korean": "팀장님께서 들어오시는 대로 연락드리라고 전해 드리겠습니다.", "pronunciation": "[팀장님께서 드러오시는 대로 열락뜨리라고 저내 드리겓씀니다]", "vietnamese": "Ngay khi trưởng nhóm về, tôi sẽ nhắn anh ấy liên lạc lại ngay ạ." },
+        { "korean": "회의가 끝나는 대로 다시 전화드리겠습니다.", "pronunciation": "[회이가 끈나는 대로 다시 전화드리겓씀니다]", "vietnamese": "Ngay khi cuộc họp kết thúc tôi sẽ gọi lại ạ." }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Nghe điện thoại từ đối tác khi Trưởng nhóm đang họp",
+    "contextVi": "Điện thoại bàn reo, đối tác từ Công ty Hanbit gọi tìm Trưởng nhóm Park nhưng anh ấy đang họp.",
+    "lines": [
+      { "speaker": "치엔", "role": "Người nhận máy", "korean": "감사합니다. 코리아테크 마케팅팀 치엔입니다.", "pronunciation": "[감사함니다. 코리아테크 마케팅팀 치에님니다]", "vietnamese": "Xin cảm ơn. Đây là Chiến, phòng Marketing KoreaTech ạ.", "audioKey": "l13_d01" },
+      { "speaker": "정 과장", "role": "Đối tác (Hanbit)", "korean": "안녕하세요, 한빛물산 정 과장입니다. 박 팀장님 좀 바꿔 주시겠습니까?", "pronunciation": "[안녕하세요, 한빈물싼 정 과장임니다. 박 팀장님 좀 바꿔 주시겓씀니까]", "vietnamese": "Xin chào, tôi là trưởng phòng Jung của Hanbit. Làm ơn chuyển máy cho trưởng nhóm Park ạ.", "audioKey": "l13_d02" },
+      { "speaker": "치엔", "role": "Người nhận máy", "korean": "죄송합니다만 박 팀장님께서 지금 회의 중이십니다. 메모를 남겨 드릴까요?", "pronunciation": "[죄송함니다만 박 팀장님께서 지금 회이 중이심니다. 메모를 남겨 드릴까요]", "vietnamese": "Xin lỗi nhưng hiện trưởng nhóm Park đang bận họp ạ. Em ghi lại lời nhắn giúp anh nhé?", "audioKey": "l13_d03" },
+      { "speaker": "정 과장", "role": "Đối tác (Hanbit)", "korean": "네, 견적서 건으로 전화했다고 전해 주시고, 끝나는 대로 연락 부탁드립니다.", "pronunciation": "[네, 견적써 거느로 전화핻따고 저내 주시고, 끈나는 대로 열락 부닥뜨림니다]", "vietnamese": "Vâng, nhắn giúp tôi gọi về vụ bảng báo giá, họp xong nhờ anh ấy gọi lại nhé.", "audioKey": "l13_d04" },
+      { "speaker": "치엔", "role": "Người nhận máy", "korean": "네, 한빛물산 정 과장님, 견적서 건으로 확인했습니다. 들어오시는 대로 꼭 전해 드리겠습니다.", "pronunciation": "[네, 한빈물싼 정 과장님, 견적써 거느로 화기냗씀니다. 드러오시는 대로 꼭 저내 드리겓씀니다]", "vietnamese": "Vâng, em xác nhận trưởng phòng Jung công ty Hanbit gọi về bảng báo giá ạ. Ngay khi anh ấy về em sẽ chuyển lời ạ.", "audioKey": "l13_d05" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Quy tắc '3 hồi chuông' & Ai cúp máy trước?",
+    "content": "Trong văn hóa công sở Hàn, nên nhấc điện thoại trước hồi chuông thứ 3. Nếu quá 3 hồi chuông, mở đầu bằng '기다리게 해서 죄송합니다' (Xin lỗi đã để quý vị chờ lâu). Khi kết thúc, hãy đợi khách hàng/cấp trên cúp máy trước khoảng 1–2 giây rồi mới đặt máy xuống."
+  },
+  "exercises": [
+    {
+      "id": "l13_e01",
+      "type": "multiple_choice",
+      "promptVi": "Khi nhấc điện thoại bàn công ty, câu mở đầu chuyên nghiệp nhất là gì?",
+      "options": ["여보세요? 누구세요?", "감사합니다. [Công ty] [Phòng ban] [Tên]입니다.", "네, 빨리 말하세요.", "잘못 거셨습니다."],
+      "answer": "감사합니다. [Công ty] [Phòng ban] [Tên]입니다.",
+      "explanationVi": "Nêu rõ lời chào + tên công ty + phòng ban + tên người nghe giúp đối tác yên tâm ngay lập tức."
+    },
+    {
+      "id": "l13_e02",
+      "type": "fill_blank",
+      "promptVi": "Báo người cần tìm đang rời khỏi bàn làm việc: '죄송하지만 지금 ___.'",
+      "options": ["자리를 비우셨습니다", "자리에 앉으셨습니다", "전화 걸었습니다", "내선 번호입니다"],
+      "answer": "자리를 비우셨습니다",
+      "explanationVi": "'자리를 비우다' = tạm rời khỏi chỗ ngồi (vắng mặt tại bàn)."
+    },
+    {
+      "id": "l13_e03",
+      "type": "multiple_choice",
+      "promptVi": "Cụm từ '내선 번호' có nghĩa là gì?",
+      "options": ["Số tài khoản", "Số máy lẻ nội bộ", "Số tầng lầu", "Mã vùng quốc tế"],
+      "answer": "Số máy lẻ nội bộ",
+      "explanationVi": "내선 (nội tuyến) + 번호 (số) = số điện thoại máy nhánh nội bộ."
+    },
+    {
+      "id": "l13_e04",
+      "type": "listening_choice",
+      "promptVi": "Nghe câu '잠시만 기다려 주십시오. 지금 연결해 드리겠습니다.' — Nhân viên sắp làm gì?",
+      "promptKr": "연결해 드리겠습니다",
+      "options": ["Cúp máy ngay", "Chuyển / nối máy sang người cần tìm", "Hẹn gọi lại ngày mai", "Hỏi số điện thoại"],
+      "answer": "Chuyển / nối máy sang người cần tìm",
+      "explanationVi": "연결하다 = kết nối, chuyển cuộc gọi."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "phone_l13_client_call",
+    "mode": "phone_roleplay",
+    "goalVi": "Nghe cuộc gọi giả lập từ đối tác Hàn (không hiện phụ đề trước), thông báo trưởng nhóm đang họp, hỏi lại thông tin và ghi chú chính xác lời nhắn."
+  },
+  "summaryChecklist": [
+    "Nhấc máy xưng danh công ty – phòng ban – họ tên trôi chảy.",
+    "Báo tình trạng vắng mặt (회의 중, 외근 중, 통화 중, 자리를 비우셨습니다) lịch sự.",
+    "Ghi chú và xác nhận lại tên, công ty, nội dung, số điện thoại đối tác trước khi kết thúc."
+  ]
+}

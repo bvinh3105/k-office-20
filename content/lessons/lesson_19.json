@@ -1,0 +1,111 @@
+{
+  "id": "lesson_19",
+  "lessonNumber": 19,
+  "stageId": "stage_4_mastery",
+  "stageTitle": "Chặng 4: Hội nhập văn hóa & Thăng tiến",
+  "type": "office_topic",
+  "accessTier": "pro",
+  "titleVi": "Phỏng vấn xin việc & Trao đổi chế độ làm việc",
+  "titleKr": "면접과 근무 조건",
+  "estimatedMinutes": 25,
+  "specialModules": ["mock_interview"],
+  "objectives": [
+    "Trả lời tự tin 5 câu hỏi phỏng vấn kinh điển tại công ty Hàn: 1분 자기소개 (Giới thiệu 1 phút), 지원 동기 (Lý do ứng tuyển), 장단점 (Điểm mạnh/yếu), 경력/경험 (Kinh nghiệm), 입사 후 포부 (Mục tiêu sau khi vào làm).",
+    "Hiểu và trao đổi minh bạch chế độ đãi ngộ: 연봉 (lương năm), 수습 기간 (thử việc), 복리후생 (phúc lợi), 4대 보험 (bảo hiểm), 근무 시간 (giờ làm việc).",
+    "Thực hành buổi phỏng vấn giả lập (Mock Interview) cùng AI Nhà tuyển dụng HR Hàn Quốc."
+  ],
+  "vocabulary": [
+    { "id": "l19_v01", "korean": "지원 동기", "pronunciation": "[지원 동기]", "romanization": "ji-won dong-gi", "meaningVi": "Động lực / Lý do ứng tuyển", "category": "Phỏng vấn", "politeness": "neutral", "exampleKr": "우리 회사에 지원한 동기가 무엇입니까?", "exampleVi": "Lý do bạn ứng tuyển vào công ty chúng tôi là gì?", "audioKey": "l19_v01" },
+    { "id": "l19_v02", "korean": "장점 / 단점", "pronunciation": "[장쩜 / 단쩜]", "romanization": "jang-jjeom / dan-jjeom", "meaningVi": "Điểm mạnh / Điểm yếu", "category": "Phỏng vấn", "politeness": "neutral", "exampleKr": "저의 장점은 꼼꼼한 업무 처리입니다.", "exampleVi": "Điểm mạnh của tôi là xử lý công việc tỉ mỉ.", "audioKey": "l19_v02" },
+    { "id": "l19_v03", "korean": "경력 / 경험", "pronunciation": "[경력 / 경험]", "romanization": "gyeong-nyeok / gyeong-heom", "meaningVi": "Kinh nghiệm làm việc (thâm niên) / Trải nghiệm", "category": "Phỏng vấn", "politeness": "neutral", "exampleKr": "관련 분야 경력이 3년 있습니다.", "exampleVi": "Tôi có 3 năm kinh nghiệm trong lĩnh vực liên quan.", "audioKey": "l19_v03" },
+    { "id": "l19_v04", "korean": "입사 후 포부", "pronunciation": "[입싸 후 포부]", "romanization": "ip-ssa hu po-bu", "meaningVi": "Khát vọng / Mục tiêu sau khi vào công ty", "category": "Phỏng vấn", "politeness": "neutral", "exampleKr": "입사 후 빠르게 적응하여 기여하겠습니다.", "exampleVi": "Sau khi vào làm tôi sẽ nhanh chóng thích nghi và cống hiến.", "audioKey": "l19_v04" },
+    { "id": "l19_v05", "korean": "연봉 / 희망 연봉", "pronunciation": "[연봉 / 희망 연봉]", "romanization": "yeon-bong / hui-mang yeon-bong", "meaningVi": "Lương năm / Mức lương mong muốn", "category": "Chế độ", "politeness": "neutral", "exampleKr": "희망 연봉은 회사 내규에 따르겠습니다.", "exampleVi": "Mức lương mong muốn tôi xin theo quy định công ty (hoặc thỏa thuận).", "audioKey": "l19_v05" },
+    { "id": "l19_v06", "korean": "수습 기간", "pronunciation": "[수습 끼간]", "romanization": "su-seup ggi-gan", "meaningVi": "Thời gian thử việc", "category": "Chế độ", "politeness": "neutral", "exampleKr": "수습 기간은 2개월입니다.", "exampleVi": "Thời gian thử việc là 2 tháng.", "audioKey": "l19_v06" },
+    { "id": "l19_v07", "korean": "복리후생", "pronunciation": "[봉니후생]", "romanization": "bong-ni-hu-saeng", "meaningVi": "Chế độ phúc lợi nhân viên", "category": "Chế độ", "politeness": "neutral", "exampleKr": "식대와 교통비 지원 등 복리후생이 좋습니다.", "exampleVi": "Chế độ phúc lợi như trợ cấp ăn trưa, đi lại rất tốt.", "audioKey": "l19_v07" },
+    { "id": "l19_v08", "korean": "근무 조건", "pronunciation": "[근무 조건]", "romanization": "geun-mu jo-geon", "meaningVi": "Điều kiện làm việc", "category": "Chế độ", "politeness": "neutral", "exampleKr": "근무 조건에 대해 여쭤봐도 될까요?", "exampleVi": "Em xin phép hỏi về điều kiện làm việc được không ạ?", "audioKey": "l19_v08" },
+    { "id": "l19_v09", "korean": "출근 가능일", "pronunciation": "[출근 가능일]", "romanization": "chul-geun ga-neung-il", "meaningVi": "Ngày có thể bắt đầu đi làm", "category": "Phỏng vấn", "politeness": "neutral", "exampleKr": "합격 후 2주 이내에 출근 가능합니다.", "exampleVi": "Tôi có thể đi làm trong vòng 2 tuần sau khi trúng tuyển.", "audioKey": "l19_v09" },
+    { "id": "l19_v10", "korean": "역량 / 기여하다", "pronunciation": "[영냥 / 기여하다]", "romanization": "yeong-nyang / gi-yeo-ha-da", "meaningVi": "Năng lực / Đóng góp, cống hiến", "category": "Phỏng vấn", "politeness": "neutral", "exampleKr": "제 역량을 발휘해 회사 성장에 기여하고 싶습니다.", "exampleVi": "Tôi muốn phát huy năng lực đóng góp vào sự phát triển của công ty.", "audioKey": "l19_v10" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l19_g01",
+      "pattern": "N을/를 바탕으로 ~에 기여하겠습니다",
+      "titleVi": "Cấu trúc trả lời phỏng vấn kết nối Kinh nghiệm → Giá trị đóng góp",
+      "explanationVi": "Cấu trúc 'N을/를 바탕으로' (Dựa trên nền tảng...) giúp câu trả lời phỏng vấn của bạn sắc sảo, có logic thay vì chỉ kể lể chung chung.",
+      "usageTip": "Khi nói về điểm yếu (단점), luôn ghép thêm giải pháp bạn đang khắc phục: '...하는 편이지만, 이를 보완하기 위해 ~하고 있습니다'.",
+      "examples": [
+        { "korean": "지난 3년간의 영업 경험을 바탕으로 귀사의 해외 시장 확대에 기여하겠습니다.", "pronunciation": "[지난 삼년간에 영엄 경험믈 바탕으로 귀사에 해외 시장 확때에 기여하겓씀니다]", "vietnamese": "Dựa trên kinh nghiệm kinh doanh 3 năm qua, tôi sẽ đóng góp vào việc mở rộng thị trường quốc tế của quý công ty." },
+        { "korean": "가끔 너무 신중한 편이지만, 체크리스트를 활용해 업무 속도를 높이고 있습니다.", "pronunciation": "[가끔 너무 신중한 펴니지만, 체크리스트를 화룡해 엄무 속또를 노피고 이씀니다]", "vietnamese": "Đôi khi tôi hơi quá cẩn trọng, nhưng tôi đang dùng checklist để tăng tốc độ xử lý công việc." }
+      ]
+    },
+    {
+      "id": "l19_g02",
+      "pattern": "N에 대해(서) 좀 더 자세히 여쭤봐도 되겠습니까?",
+      "titleVi": "Hỏi ngược nhà tuyển dụng về công việc & chế độ một cách tinh tế",
+      "explanationVi": "Cuối buổi phỏng vấn, nhà tuyển dụng luôn hỏi '마지막으로 궁금한 점이 있나요?' (Bạn có câu hỏi nào cuối cùng không?). Đừng nói 'Không có gì'! Hãy hỏi về lộ trình công việc 3 tháng đầu, văn hóa team hoặc chế độ thử việc.",
+      "usageTip": "Với vòng 1 (phỏng vấn chuyên môn), ưu tiên hỏi về công việc; câu hỏi chi tiết về lương/phúc lợi thường trao đổi ở vòng cuối hoặc với HR khi nhận Offer.",
+      "examples": [
+        { "korean": "입사하게 되면 처음 3개월 동안 주로 어떤 업무를 맡게 되는지 여쭤봐도 되겠습니까?", "pronunciation": "[입싸하게 되면 처음 삼개월 동안 주로 어떤 엄무를 마께 되는지 여쭤봐도 되겓씀니까]", "vietnamese": "Nếu trúng tuyển, em xin hỏi 3 tháng đầu chủ yếu em sẽ đảm nhận công việc gì ạ?" },
+        { "korean": "수습 기간 동안의 급여 조건과 평가 기준이 궁금합니다.", "pronunciation": "[수습 끼간 동안에 그벼 조건과 평가 기준이 궁금함니다]", "vietnamese": "Em muốn tìm hiểu về điều kiện lương và tiêu chí đánh giá trong thời gian thử việc ạ." }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Phỏng vấn vị trí nhân viên kinh doanh tại công ty Hàn Quốc",
+    "contextVi": "Chiến trả lời câu hỏi về lý do ứng tuyển, điểm mạnh và hỏi về thời gian thử việc với Giám đốc HR.",
+    "lines": [
+      { "speaker": "면접관", "role": "Nhà tuyển dụng", "korean": "치엔 씨, 우리 회사에 지원한 동기와 본인의 장점을 간단히 말씀해 주세요.", "pronunciation": "[치엔 씨, 우리 회사에 지워난 동기와 보니네 장쩌믈 간단히 말쓰매 주세요]", "vietnamese": "Chiến à, bạn hãy chia sẻ ngắn gọn lý do ứng tuyển vào công ty chúng tôi và điểm mạnh của bản thân nhé.", "audioKey": "l19_d01" },
+      { "speaker": "치엔", "role": "Ứng viên", "korean": "귀사의 베트남 시장 성장 가능성을 보고 지원했습니다. 저의 장점은 한국어 소통 능력과 빠른 문제 해결력입니다.", "pronunciation": "[귀사에 베트남 시장 성장 가능썽을 보고 지워냗씀니다. 저에 장쩌믄 한구거 소통 능력과 빠른 문제 해결려김니다]", "vietnamese": "Em ứng tuyển vì thấy tiềm năng tăng trưởng của quý công ty tại thị trường Việt Nam. Điểm mạnh của em là khả năng giao tiếp tiếng Hàn và giải quyết vấn đề nhanh ạ.", "audioKey": "l19_d02" },
+      { "speaker": "면접관", "role": "Nhà tuyển dụng", "korean": "좋습니다. 혹시 합격하시면 언제부터 출근 가능하신가요? 마지막으로 궁금한 점도 물어보세요.", "pronunciation": "[조씀니다. 혹씨 합껴카시면 언제부터 출근 가능하신가요? 마지마그로 궁금한 점도 물어보세요]", "vietnamese": "Tốt lắm. Nếu trúng tuyển thì khi nào bạn có thể bắt đầu đi làm? Cuối cùng bạn có thắc mắc gì cứ hỏi nhé.", "audioKey": "l19_d03" },
+      { "speaker": "치엔", "role": "Ứng viên", "korean": "다음 달 1일부터 출근 가능합니다. 혹시 수습 기간과 온보딩 교육 과정에 대해 여쭤봐도 될까요?", "pronunciation": "[다음 달 이릴부터 출근 가능함니다. 혹씨 수습 끼간과 온보딩 교육 과정에 대해 여쭤봐도 될까요]", "vietnamese": "Em có thể đi làm từ mùng 1 tháng sau ạ. Em xin phép hỏi thêm về thời gian thử việc và quy trình đào tạo hội nhập được không ạ?", "audioKey": "l19_d04" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Ấn tượng 3 giây đầu khi bước vào phòng phỏng vấn công ty Hàn",
+    "content": "Gõ cửa 2–3 tiếng, bước vào cúi chào 45 độ, đi đến cạnh ghế và đợi nhà tuyển dụng mời '앉으세요' rồi mới nói '감사합니다' và ngồi xuống. Dùng xuyên suốt đuôi trang trọng '-습니다/ㅂ니다' trong toàn bộ buổi phỏng vấn."
+  },
+  "exercises": [
+    {
+      "id": "l19_e01",
+      "type": "multiple_choice",
+      "promptVi": "Cụm từ '지원 동기' trong phỏng vấn nghĩa là gì?",
+      "options": ["Mức lương mong muốn", "Lý do / động lực ứng tuyển", "Ngày đi làm", "Thời gian thử việc"],
+      "answer": "Lý do / động lực ứng tuyển",
+      "explanationVi": "지원 (ứng tuyển) + 동기 (động cơ/lý do) = Lý do ứng tuyển."
+    },
+    {
+      "id": "l19_e02",
+      "type": "multiple_choice",
+      "promptVi": "Khi nhà tuyển dụng hỏi về điểm yếu (단점), cách trả lời ghi điểm nhất là gì?",
+      "options": ["Nói mình không có điểm yếu nào cả", "Kể một điểm yếu thật nhưng gắn kèm cách bạn đang cải thiện nó", "Nói mình hay đi làm muộn", "Chuyển chủ đề sang hỏi lương"],
+      "answer": "Kể một điểm yếu thật nhưng gắn kèm cách bạn đang cải thiện nó",
+      "explanationVi": "Nhà tuyển dụng Hàn đánh giá cao khả năng tự nhận thức (메타인지) và nỗ lực cải thiện (보완 노력)."
+    },
+    {
+      "id": "l19_e03",
+      "type": "fill_blank",
+      "promptVi": "Điền từ chỉ chế độ: '저희 회사의 ___ 기간은 2개월입니다.' (Thời gian thử việc)",
+      "options": ["수습", "연차", "야근", "외근"],
+      "answer": "수습",
+      "explanationVi": "수습 기간 = thời gian thử việc."
+    },
+    {
+      "id": "l19_e04",
+      "type": "multiple_choice",
+      "promptVi": "Từ '복리후생' có nghĩa là gì?",
+      "options": ["Kỷ luật công ty", "Chế độ phúc lợi nhân viên", "Thưởng doanh số", "Hợp đồng lao động"],
+      "answer": "Chế độ phúc lợi nhân viên",
+      "explanationVi": "복리후생 (phúc lợi hậu sinh) bao gồm trợ cấp ăn trưa, đi lại, khám sức khỏe, nghỉ mát, hỗ trợ học phí..."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "interview_l19_mock",
+    "mode": "mock_interview",
+    "goalVi": "Tham gia buổi phỏng vấn giả lập 5 câu hỏi cùng AI Nhà tuyển dụng công ty Hàn và nhận bảng điểm đánh giá chi tiết từng câu trả lời."
+  },
+  "summaryChecklist": [
+    "Chuẩn bị sẵn kịch bản trả lời cá nhân cho 5 câu hỏi phỏng vấn cốt lõi bằng đuôi '-습니다/ㅂ니다'.",
+    "Hiểu rõ các thuật ngữ hợp đồng & đãi ngộ: 연봉, 수습 기간, 복리후생, 근무 조건, 출근 가능일.",
+    "Biết đặt câu hỏi ngược thông minh cho nhà tuyển dụng cuối buổi."
+  ]
+}

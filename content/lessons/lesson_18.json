@@ -1,0 +1,112 @@
+{
+  "id": "lesson_18",
+  "lessonNumber": 18,
+  "stageId": "stage_4_mastery",
+  "stageTitle": "Chặng 4: Hội nhập văn hóa & Thăng tiến",
+  "type": "office_topic",
+  "accessTier": "pro",
+  "titleVi": "Đón tiếp khách hàng & Họp với đối tác",
+  "titleKr": "방문객 응대와 거래처 미팅",
+  "estimatedMinutes": 24,
+  "specialModules": ["culture_cards", "branching_scenario"],
+  "objectives": [
+    "Đón tiếp khách đến công ty (방문객 응대): xác nhận lịch hẹn, dẫn vào phòng họp, mời đồ uống, trao & nhận danh thiếp bằng 2 tay đúng nghi thức.",
+    "Dẫn nhập và điều phối buổi họp đối tác (거래처 미팅): cảm ơn đã ghé thăm, giới thiệu sản phẩm/đề xuất, chốt bước tiếp theo và tiễn khách.",
+    "Sử dụng thành thạo kính ngữ đối ngoại: 귀사 (quý công ty), 당사/저희 회사 (công ty chúng tôi), 모시다 (đón/tiễn), 안내하다 (hướng dẫn)."
+  ],
+  "vocabulary": [
+    { "id": "l18_v01", "korean": "거래처 / 고객사", "pronunciation": "[거래처 / 고객싸]", "romanization": "geo-rae-cheo / go-gaek-ssa", "meaningVi": "Đối tác giao dịch / Công ty khách hàng", "category": "Đối ngoại", "politeness": "neutral", "exampleKr": "오후에 거래처 미팅이 있습니다.", "exampleVi": "Buổi chiều có buổi họp với đối tác.", "audioKey": "l18_v01" },
+    { "id": "l18_v02", "korean": "귀사 / 저희 회사", "pronunciation": "[귀사 / 저희 회사]", "romanization": "gwi-sa / jeo-hui hoe-sa", "meaningVi": "Quý công ty / Công ty chúng tôi", "category": "Kính ngữ đối ngoại", "politeness": "honorific", "exampleKr": "귀사와 협력하게 되어 영광입니다.", "exampleVi": "Rất vinh dự được hợp tác cùng quý công ty ạ.", "audioKey": "l18_v02" },
+    { "id": "l18_v03", "korean": "안내해 드리다", "pronunciation": "[안내해 드리다]", "romanization": "an-nae-hae deu-ri-da", "meaningVi": "Hướng dẫn, dẫn đường (cho khách)", "category": "Đón tiếp", "politeness": "honorific", "exampleKr": "회의실로 안내해 드리겠습니다.", "exampleVi": "Tôi xin phép dẫn quý vị vào phòng họp ạ.", "audioKey": "l18_v03" },
+    { "id": "l18_v04", "korean": "명함을 교환하다", "pronunciation": "[명하믈 교화나다]", "romanization": "myeong-ha-meul gyo-hwa-na-da", "meaningVi": "Trao đổi danh thiếp", "category": "Nghi thức", "politeness": "neutral", "exampleKr": "먼저 명함을 교환하겠습니다.", "exampleVi": "Trước tiên xin phép trao đổi danh thiếp ạ.", "audioKey": "l18_v04" },
+    { "id": "l18_v05", "korean": "상석", "pronunciation": "[상석]", "romanization": "sang-seok", "meaningVi": "Chỗ ngồi trang trọng nhất (ghế khách quý)", "category": "Nghi thức", "politeness": "neutral", "exampleKr": "안쪽 상석에 앉으시기 바랍니다.", "exampleVi": "Xin mời quý vị ngồi vị trí trang trọng phía trong ạ.", "audioKey": "l18_v05" },
+    { "id": "l18_v06", "korean": "제안서 / 견적서", "pronunciation": "[제안써 / 견적써]", "romanization": "je-an-sseo / gyeon-jeok-sseo", "meaningVi": "Bản đề xuất hợp tác (Proposal) / Bảng báo giá", "category": "Kinh doanh", "politeness": "neutral", "exampleKr": "오늘 준비한 제안서를 설명드리겠습니다.", "exampleVi": "Tôi xin trình bày bản đề xuất chuẩn bị hôm nay ạ.", "audioKey": "l18_v06" },
+    { "id": "l18_v07", "korean": "협상 / 조건", "pronunciation": "[협쌍 / 조건]", "romanization": "hyeop-ssang / jo-geon", "meaningVi": "Đàm phán / Điều kiện", "category": "Kinh doanh", "politeness": "neutral", "exampleKr": "계약 조건을 긍정적으로 검토하겠습니다.", "exampleVi": "Chúng tôi sẽ xem xét tích cực các điều kiện hợp đồng ạ.", "audioKey": "l18_v07" },
+    { "id": "l18_v08", "korean": "발걸음해 주시다", "pronunciation": "[발꺼르매 주시다]", "romanization": "bal-kkeo-reu-mae ju-si-da", "meaningVi": "Cất công ghé thăm (kính ngữ trang trọng)", "category": "Đón tiếp", "politeness": "honorific", "exampleKr": "먼 길 발걸음해 주셔서 감사합니다.", "exampleVi": "Xin cảm ơn quý vị đã cất công đường xa ghé thăm ạ.", "audioKey": "l18_v08" },
+    { "id": "l18_v09", "korean": "배웅하다", "pronunciation": "[배웅하다]", "romanization": "bae-ung-ha-da", "meaningVi": "Tiễn khách", "category": "Đón tiếp", "politeness": "neutral", "exampleKr": "엘리베이터까지 배웅해 드렸습니다.", "exampleVi": "Tôi đã tiễn khách ra tận thang máy ạ.", "audioKey": "l18_v09" },
+    { "id": "l18_v10", "korean": "조심히 들어가십시오", "pronunciation": "[조시미 드러가십씨오]", "romanization": "jo-si-mi deu-reo-ga-sip-ssi-o", "meaningVi": "Chúc quý vị thượng lộ bình an / về cẩn thận ạ", "category": "Tiễn khách", "politeness": "hapsyo", "exampleKr": "오늘 와 주셔서 감사합니다. 조심히 들어가십시오.", "exampleVi": "Cảm ơn quý vị hôm nay đã đến. Chúc quý vị về cẩn thận ạ.", "audioKey": "l18_v10" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l18_g01",
+      "pattern": "이쪽으로 안내해 드리겠습니다 / 무엇으로 준비해 드릴까요?",
+      "titleVi": "Bộ câu vàng đón tiếp khách hàng chuẩn lễ tân doanh nghiệp",
+      "explanationVi": "Khi đón khách, luôn đi hơi lệch phía trước bên trái/phải khách khoảng 1–2 bước, tay mở hướng dẫn và dùng động từ khiêm nhường '안내해 드리다' (dẫn đường), '준비해 드리다' (chuẩn bị đồ uống).",
+      "usageTip": "Hỏi đồ uống lịch sự: '커피와 녹차 중에 어떤 것으로 준비해 드릴까요?' (Quý vị muốn dùng cà phê hay trà xanh ạ?).",
+      "examples": [
+        { "korean": "약속하신 한빛물산 정 과장님이시죠? 이쪽으로 안내해 드리겠습니다.", "pronunciation": "[약쏘카신 한빈물싼 정 과장님이시죠? 이쪼그로 안내해 드리겓씀니다]", "vietnamese": "Anh là trưởng phòng Jung bên Hanbit có lịch hẹn phải không ạ? Em xin dẫn anh lối này ạ." },
+        { "korean": "잠시만 기다려 주시면 담당자분께 바로 연락드리겠습니다.", "pronunciation": "[잠시만 기다려 주시면 담당자분께 바로 열락뜨리겓씀니다]", "vietnamese": "Xin quý vị chờ giây lát, em sẽ báo ngay cho người phụ trách ạ." }
+      ]
+    },
+    {
+      "id": "l18_g02",
+      "pattern": "V-게 되어(서) 영광입니다 / 긍정적으로 검토하겠습니다",
+      "titleVi": "Mở đầu và đàm phán khéo léo trong cuộc họp đối tác",
+      "explanationVi": "'-게 되어 영광입니다' (Rất vinh dự khi được...) giúp tạo không khí hợp tác thiện chí. Khi đối tác đưa ra yêu cầu giá/tiến độ cần suy nghĩ thêm, dùng '긍정적으로 검토해 보겠습니다' (Chúng tôi sẽ xem xét một cách tích cực) thay vì từ chối phũ phàng.",
+      "usageTip": "Kết thúc họp đối tác luôn tóm tắt Action Items và thời gian gửi biên bản họp (회의록).",
+      "examples": [
+        { "korean": "오늘 귀사와 함께 프로젝트를 논의하게 되어 매우 영광입니다.", "pronunciation": "[오늘 귀사와 함께 프로젝트를 노늬하게 되어 매우 영광임니다]", "vietnamese": "Hôm nay rất vinh dự được cùng quý công ty thảo luận về dự án ạ." },
+        { "korean": "요청하신 단가 조정 건은 내부 논의 후 긍정적으로 검토하겠습니다.", "pronunciation": "[요청하신 단까 조정 꺼는 내부 노늬 후 긍정쩌그로 검토하겓씀니다]", "vietnamese": "Về đề nghị điều chỉnh đơn giá, chúng tôi sẽ thảo luận nội bộ và xem xét tích cực ạ." }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Đón đối tác Hàn tại sảnh & Trao danh thiếp vào phòng họp",
+    "contextVi": "Chiến ra sảnh đón Giám đốc kinh doanh Choi của đối tác đến họp và dẫn vào phòng họp lớn.",
+    "lines": [
+      { "speaker": "치엔", "role": "Chủ nhà", "korean": "안녕하세요! 먼 길 발걸음해 주셔서 대단히 감사합니다. 저는 영업팀 치엔입니다.", "pronunciation": "[안녕하세요! 먼 길 발꺼르매 주셔서 대다니 감사함니다. 저는 영엄팀 치에님니다]", "vietnamese": "Xin chào ạ! Cảm ơn ngài đã cất công đường xa ghé thăm. Tôi là Chiến, phòng Kinh doanh ạ.", "audioKey": "l18_d01" },
+      { "speaker": "최 이사님", "role": "Giám đốc đối tác", "korean": "반갑습니다. 한빛물산 최 이사입니다. (명함을 건네며)", "pronunciation": "[반갑씀니다. 한빈물싼 최 이사임니다]", "vietnamese": "Rất vui được gặp. Tôi là Giám đốc Choi bên Hanbit. (Trao danh thiếp)", "audioKey": "l18_d02" },
+      { "speaker": "치엔", "role": "Chủ nhà", "korean": "(두 손으로 받으며) 아, 한빛물산 최 이사님이시군요. 제 명함도 받으십시오. 회의실로 안내해 드리겠습니다.", "pronunciation": "[아, 한빈물싼 최 이사님이시군요. 제 명함도 바드십씨오. 회이실로 안내해 드리겓씀니다]", "vietnamese": "(Nhận bằng 2 tay) Dạ, Giám đốc Choi bên Hanbit ạ. Xin gửi ngài danh thiếp của em. Em xin mời ngài vào phòng họp ạ.", "audioKey": "l18_d03" },
+      { "speaker": "최 이사님", "role": "Giám đốc đối tác", "korean": "네, 감사합니다. 오늘 제안서 설명을 기대하고 왔습니다.", "pronunciation": "[네, 감사함니다. 오늘 제안써 설명을 기대하고 와씀니다]", "vietnamese": "Cảm ơn bạn. Hôm nay tôi rất mong đợi phần trình bày bản đề xuất.", "audioKey": "l18_d04" },
+      { "speaker": "치엔", "role": "Chủ nhà", "korean": "안쪽 상석에 편히 앉으십시오. 커피와 녹차 중에 어떤 것으로 준비해 드릴까요?", "pronunciation": "[안쪽 상서게 펴니 안즈십씨오. 커피와 녹차 중에 어떤 거스로 준비해 드릴까요]", "vietnamese": "Xin mời ngài ngồi thoải mái ở ghế phía trong ạ. Ngài muốn dùng cà phê hay trà xanh ạ?", "audioKey": "l18_d05" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Nghi thức trao danh thiếp (명함 예절) & Chỗ ngồi (상석)",
+    "content": "Khi trao/nhận danh thiếp: đứng dậy, dùng CẢ 2 TAY, quay mặt chữ hướng về phía đối tác đọc được. Sau khi nhận, KHÔNG nhét ngay vào túi quần — hãy nhìn kỹ tên/chức vụ, đọc thành tiếng xác nhận và đặt ngay ngắn trên bàn họp phía trước mặt bạn suốt buổi họp. Ghế 상석 (vị trí trang trọng nhất cho khách) luôn là ghế nằm sâu phía trong, quay lưng vào tường và hướng mặt ra cửa."
+  },
+  "exercises": [
+    {
+      "id": "l18_e01",
+      "type": "multiple_choice",
+      "promptVi": "Trong buổi họp đối tác, từ '귀사' dùng để chỉ ai?",
+      "options": ["Công ty của bản thân mình", "Quý công ty (công ty đối tác/khách hàng)", "Công ty đối thủ", "Phòng nhân sự"],
+      "answer": "Quý công ty (công ty đối tác/khách hàng)",
+      "explanationVi": "귀사 (Quý xã) = Quý công ty đối tác; 저희 회사 / 당사 = Công ty chúng tôi."
+    },
+    {
+      "id": "l18_e02",
+      "type": "multiple_choice",
+      "promptVi": "Sau khi nhận danh thiếp từ đối tác Hàn trong phòng họp, hành động lịch sự nhất là gì?",
+      "options": ["Cất ngay vào túi quần sau", "Ghi chú nhanh bằng bút bi lên mặt danh thiếp ngay trước mặt họ", "Nhận bằng 2 tay, đọc tên xác nhận và đặt ngay ngắn trên bàn họp suốt buổi", "Gấp đôi lại cho gọn"],
+      "answer": "Nhận bằng 2 tay, đọc tên xác nhận và đặt ngay ngắn trên bàn họp suốt buổi",
+      "explanationVi": "Đặt danh thiếp ngay ngắn trên bàn họp thể hiện sự trân trọng và giúp bạn nhớ chính xác họ tên, chức vụ từng người."
+    },
+    {
+      "id": "l18_e03",
+      "type": "fill_blank",
+      "promptVi": "Hoàn thành câu đàm phán khéo léo: '요청하신 조건은 ___ 검토하겠습니다.' (Xem xét tích cực)",
+      "options": ["긍정적으로", "부정적으로", "무단으로", "갑자기"],
+      "answer": "긍정적으로",
+      "explanationVi": "'긍정적으로 검토하겠습니다' là câu đàm phán vàng vừa giữ thiện chí vừa có thời gian thảo luận nội bộ."
+    },
+    {
+      "id": "l18_e04",
+      "type": "multiple_choice",
+      "promptVi": "Vị trí ghế '상석' (chỗ ngồi trang trọng nhất dành mời khách quý) nằm ở đâu trong phòng họp?",
+      "options": ["Ghế gần cửa ra vào nhất", "Ghế phía trong cùng, hướng mặt ra cửa ra vào", "Ghế cạnh máy chiếu", "Bất kỳ ghế nào"],
+      "answer": "Ghế phía trong cùng, hướng mặt ra cửa ra vào",
+      "explanationVi": "Chỗ ngồi sâu bên trong, tránh bị người qua lại làm phiền và nhìn rõ cửa ra vào là 상석 (dành cho khách/cấp cao nhất)."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "roleplay_l18_client_meeting",
+    "mode": "roleplay_chat",
+    "goalVi": "Đón tiếp AI Giám đốc đối tác Hàn, trao đổi danh thiếp, mời nước, lắng nghe đề nghị giảm giá và phản hồi khéo léo."
+  },
+  "summaryChecklist": [
+    "Đón khách, mời ghế 상석, mời đồ uống và tiễn khách bằng câu kính ngữ chuẩn mực.",
+    "Thực hiện chuẩn nghi thức trao – nhận – đặt danh thiếp trên bàn họp.",
+    "Sử dụng tự nhiên bộ từ đối ngoại: 귀사, 제안서, 견적서, 긍정적으로 검토하겠습니다."
+  ]
+}

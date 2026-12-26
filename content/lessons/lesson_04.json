@@ -1,0 +1,112 @@
+{
+  "id": "lesson_04",
+  "lessonNumber": 4,
+  "stageId": "stage_1_hangul",
+  "stageTitle": "Chặng 1: Nền tảng Hangul (Nhập môn)",
+  "type": "hangul_foundation",
+  "accessTier": "free",
+  "titleVi": "Ghép âm và đọc từ (tiếp)",
+  "titleKr": "복합 음절 조합과 어휘 읽기",
+  "estimatedMinutes": 18,
+  "specialModules": ["syllable_builder", "sound_comparison", "stroke_canvas"],
+  "objectives": [
+    "Thành thạo ghép khối âm tiết chứa nguyên âm đôi (phụ âm đầu + nguyên âm ghép ngang-dọc như ㅘ, ㅝ, ㅟ, ㅢ).",
+    "Tăng tốc độ đọc nhận diện từ vựng 3–4 âm tiết dùng trong văn phòng (không batchim).",
+    "Luyện đọc cụm từ ngắn và câu chào đơn giản không vấp."
+  ],
+  "phoneticsNote": {
+    "title": "Bố cục khối vuông của nguyên âm đôi",
+    "explanation": "Khi ghép phụ âm đầu với nguyên âm đôi (như ㅘ, ㅝ, ㅙ, ㅞ, ㅚ, ㅟ, ㅢ), phụ âm đầu nằm ở góc trên bên trái; phần ngang của nguyên âm (ㅗ, ㅜ, ㅡ) nằm dưới phụ âm đầu, còn phần dọc (ㅏ, ㅓ, ㅣ) ôm bên phải cả cụm.",
+    "rules": [
+      { "written": "ㅎ + ㅚ = 회", "pronounced": "[회]", "romanization": "hoe", "meaningVi": "Khối vuông cân đối", "tip": "Viết ㅎ trên cùng bên trái → ㅗ ở dưới → ㅣ ở ngoài cùng bên phải." },
+      { "written": "ㄱ + ㅘ = 과", "pronounced": "[과]", "romanization": "gwa", "meaningVi": "Âm 'oa' liền mạch", "tip": "Đọc lướt nhanh từ ㅗ sang ㅏ trong 1 nhịp, không tách thành 2 âm." },
+      { "written": "ㅁ + ㅝ = 뭐", "pronounced": "[뭐]", "romanization": "mwo", "meaningVi": "Cái gì", "tip": "Lướt nhanh từ ㅜ sang ㅓ." },
+      { "written": "ㅅ + ㅟ = 쉬", "pronounced": "[쉬]", "romanization": "swi", "meaningVi": "Nghỉ ngơi / dễ", "tip": "Chu môi nhẹ rồi kéo sang 'i'." }
+    ]
+  },
+  "vocabulary": [
+    { "id": "l04_v01", "korean": "부서", "pronunciation": "[부서]", "romanization": "bu-seo", "meaningVi": "Phòng ban, bộ phận", "category": "Tổ chức công ty", "politeness": "neutral", "exampleKr": "어느 부서예요?", "exampleVi": "Bạn thuộc phòng ban nào?", "audioKey": "l04_v01" },
+    { "id": "l04_v02", "korean": "대리", "pronunciation": "[대리]", "romanization": "dae-ri", "meaningVi": "Trợ lý trưởng phòng (Chức vụ Daeri)", "category": "Chức vụ", "politeness": "neutral", "exampleKr": "김 대리님", "exampleVi": "Anh/Chị trợ lý Kim", "audioKey": "l04_v02" },
+    { "id": "l04_v03", "korean": "과제", "pronunciation": "[과제]", "romanization": "gwa-je", "meaningVi": "Nhiệm vụ, đầu việc", "category": "Công việc", "politeness": "neutral", "exampleKr": "이번 주 과제", "exampleVi": "Nhiệm vụ tuần này", "audioKey": "l04_v03" },
+    { "id": "l04_v04", "korean": "자료", "pronunciation": "[자료]", "romanization": "ja-ryo", "meaningVi": "Dữ liệu, tài liệu tham khảo", "category": "Công việc", "politeness": "neutral", "exampleKr": "회의 자료", "exampleVi": "Tài liệu cuộc họp", "audioKey": "l04_v04" },
+    { "id": "l04_v05", "korean": "메모", "pronunciation": "[메모]", "romanization": "me-mo", "meaningVi": "Ghi chú", "category": "Văn phòng", "politeness": "neutral", "exampleKr": "메모하세요.", "exampleVi": "Hãy ghi chú lại.", "audioKey": "l04_v05" },
+    { "id": "l04_v06", "korean": "스케줄", "pronunciation": "[스케줄]", "romanization": "seu-ke-jul", "meaningVi": "Lịch trình (schedule)", "category": "Công việc", "politeness": "neutral", "exampleKr": "오늘 스케줄", "exampleVi": "Lịch trình hôm nay", "audioKey": "l04_v06" },
+    { "id": "l04_v07", "korean": "예약", "pronunciation": "[예약]", "romanization": "ye-yak", "meaningVi": "Đặt trước (phòng họp/vé)", "category": "Công việc", "politeness": "neutral", "exampleKr": "회의실 예약", "exampleVi": "Đặt phòng họp", "audioKey": "l04_v07" },
+    { "id": "l04_v08", "korean": "해외", "pronunciation": "[해외]", "romanization": "hae-oe", "meaningVi": "Nước ngoài / hải ngoại", "category": "Kinh doanh", "politeness": "neutral", "exampleKr": "해외 영업부", "exampleVi": "Phòng kinh doanh quốc tế", "audioKey": "l04_v08" },
+    { "id": "l04_v09", "korean": "이슈", "pronunciation": "[이슈]", "romanization": "i-syu", "meaningVi": "Vấn đề phát sinh (issue)", "category": "Công việc", "politeness": "neutral", "exampleKr": "업무 이슈", "exampleVi": "Vấn đề công việc", "audioKey": "l04_v09" },
+    { "id": "l04_v10", "korean": "데이터", "pronunciation": "[데이터]", "romanization": "de-i-teo", "meaningVi": "Dữ liệu (data)", "category": "Công việc", "politeness": "neutral", "exampleKr": "데이터 분석", "exampleVi": "Phân tích dữ liệu", "audioKey": "l04_v10" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l04_g01",
+      "pattern": "Ghép cụm danh từ công sở (Danh từ A + Danh từ B)",
+      "titleVi": "Đọc nhanh cụm từ ghép công sở",
+      "explanationVi": "Tiếng Hàn ghép danh từ rất giống tiếng Anh (từ bổ nghĩa đứng trước, danh từ chính đứng sau). Khi đọc cụm 4 âm tiết, chia nhịp 2–2 để phát âm tự nhiên như người bản xứ.",
+      "usageTip": "VD: 회의 (họp) + 자료 (tài liệu) = 회의 자료 (tài liệu cuộc họp).",
+      "examples": [
+        { "korean": "회의 자료", "pronunciation": "[회이 자료]", "vietnamese": "Tài liệu cuộc họp" },
+        { "korean": "회사 비서", "pronunciation": "[회사 비서]", "vietnamese": "Thư ký công ty" },
+        { "korean": "해외 자료", "pronunciation": "[해외 자료]", "vietnamese": "Tài liệu nước ngoài" }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Luyện tốc độ đọc cụm từ văn phòng",
+    "contextVi": "Đọc mượt các cụm từ thường xuất hiện trên màn hình máy tính & lịch họp tại công ty Hàn.",
+    "lines": [
+      { "speaker": "선생님", "role": "Giảng viên", "korean": "부서, 대리, 과제, 자료, 메모", "pronunciation": "[부서, 대리, 과제, 자료, 메모]", "vietnamese": "Phòng ban, trợ lý, nhiệm vụ, tài liệu, ghi chú.", "audioKey": "l04_d01" },
+      { "speaker": "학습자", "role": "Học viên", "korean": "회의 자료를 메모하세요.", "pronunciation": "[회이 자료를 메모하세요]", "vietnamese": "Hãy ghi chú tài liệu cuộc họp.", "audioKey": "l04_d02" },
+      { "speaker": "선생님", "role": "Giảng viên", "korean": "해외 이슈와 데이터 자료예요.", "pronunciation": "[해외 이슈와 데이터 자료예요]", "vietnamese": "Đây là vấn đề nước ngoài và tài liệu dữ liệu.", "audioKey": "l04_d03" },
+      { "speaker": "학습자", "role": "Học viên", "korean": "네, 바로 메모하세요.", "pronunciation": "[네, 바로 메모하세요]", "vietnamese": "Vâng, hãy ghi chú ngay nhé.", "audioKey": "l04_d04" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Cách gọi chức vụ trong công ty Hàn",
+    "content": "Ở công ty Hàn, đồng nghiệp thường gọi nhau bằng Họ + Chức vụ + 님 (như 김 대리님) thay vì gọi tên trống không."
+  },
+  "exercises": [
+    {
+      "id": "l04_e01",
+      "type": "syllable_build",
+      "promptVi": "Chọn cách ghép đúng cho từ '과제' (Nhiệm vụ):",
+      "options": ["과제", "궈제", "과재", "고제"],
+      "answer": "과제",
+      "explanationVi": "ㄱ+ㅘ = 과, ㅈ+ㅔ = 제 → 과제 (nhiệm vụ)."
+    },
+    {
+      "id": "l04_e02",
+      "type": "listening_choice",
+      "promptVi": "Nghe và chọn từ mang nghĩa 'Phòng ban':",
+      "promptKr": "부서",
+      "options": ["비서", "부서", "버스", "보서"],
+      "answer": "부서",
+      "explanationVi": "ㅂ+ㅜ = 부, ㅅ+ㅓ = 서 → 부서 (phòng ban). Tránh nhầm với 비서 (thư ký)."
+    },
+    {
+      "id": "l04_e03",
+      "type": "multiple_choice",
+      "promptVi": "Cụm từ '회의 자료' có nghĩa là gì?",
+      "options": ["Lịch trình cuộc họp", "Tài liệu cuộc họp", "Phòng họp", "Ghi chú cá nhân"],
+      "answer": "Tài liệu cuộc họp",
+      "explanationVi": "회의 (cuộc họp) + 자료 (tài liệu) = Tài liệu cuộc họp."
+    },
+    {
+      "id": "l04_e04",
+      "type": "multiple_choice",
+      "promptVi": "Từ '데이터' có nghĩa là gì trong tiếng Việt?",
+      "options": ["Ngày tháng", "Dữ liệu", "Chi tiết", "Lịch hẹn"],
+      "answer": "Dữ liệu",
+      "explanationVi": "데이터 là phiên âm Hangul của 'data' (dữ liệu)."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "pronunciation_l04",
+    "mode": "pronunciation_coach",
+    "goalVi": "Đọc nhanh và rõ 10 từ vựng văn phòng chứa nguyên âm đôi mà không tách rời âm."
+  },
+  "summaryChecklist": [
+    "Ghép và viết cân đối các âm tiết có nguyên âm đôi (회, 과, 해, 외, 데).",
+    "Phân biệt rõ cặp từ dễ nhầm: 비서 (thư ký) vs 부서 (phòng ban).",
+    "Đọc tự nhiên các cụm danh từ 4 âm tiết theo nhịp 2–2."
+  ]
+}

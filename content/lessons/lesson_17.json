@@ -1,0 +1,112 @@
+{
+  "id": "lesson_17",
+  "lessonNumber": 17,
+  "stageId": "stage_4_mastery",
+  "stageTitle": "Chặng 4: Hội nhập văn hóa & Thăng tiến",
+  "type": "office_topic",
+  "accessTier": "pro",
+  "titleVi": "Văn hóa họp, Ăn trưa/Liên hoan & Ôn tập tổng hợp",
+  "titleKr": "회의, 회식 문화와 총정리",
+  "estimatedMinutes": 22,
+  "specialModules": ["culture_cards"],
+  "objectives": [
+    "Phát biểu ý kiến, đồng tình và phản biện khéo léo trong cuộc họp tiếng Hàn ('제 생각에는...', '좋은 의견입니다만...').",
+    "Nắm vững phép lịch sự bàn tiệc liên hoan công ty (회식): rót/nhận ly bằng 2 tay, quay mặt khi uống trước cấp trên, từ chối rượu khéo léo.",
+    "Tổng ôn kỹ năng Chặng 2–3 (Kính ngữ, Báo cáo, Điện thoại, Xin phép, Email)."
+  ],
+  "vocabulary": [
+    { "id": "l17_v01", "korean": "안건 / 회의록", "pronunciation": "[안껀 / 회이록]", "romanization": "an-kkeon / hoe-i-rok", "meaningVi": "Nội dung chương trình họp (Agenda) / Biên bản họp", "category": "Cuộc họp", "politeness": "neutral", "exampleKr": "오늘 회의 안건을 공유하겠습니다.", "exampleVi": "Tôi xin chia sẻ nội dung cuộc họp hôm nay.", "audioKey": "l17_v01" },
+    { "id": "l17_v02", "korean": "의견을 내다 / 동의하다", "pronunciation": "[의겨늘 내다 / 동의하다]", "romanization": "ui-gyeo-neul nae-da / dong-ui-ha-da", "meaningVi": "Đưa ra ý kiến / Đồng tình", "category": "Cuộc họp", "politeness": "neutral", "exampleKr": "저도 팀장님 의견에 동의합니다.", "exampleVi": "Em cũng đồng tình với ý kiến của trưởng nhóm ạ.", "audioKey": "l17_v02" },
+    { "id": "l17_v03", "korean": "제안하다", "pronunciation": "[제아나다]", "romanization": "je-a-na-da", "meaningVi": "Đề xuất, kiến nghị", "category": "Cuộc họp", "politeness": "neutral", "exampleKr": "다른 방법을 제안하고 싶습니다.", "exampleVi": "Em muốn đề xuất một cách khác ạ.", "audioKey": "l17_v03" },
+    { "id": "l17_v04", "korean": "회식", "pronunciation": "[회식]", "romanization": "hoe-sik", "meaningVi": "Tiệc liên hoan công ty / phòng ban", "category": "Văn hóa", "politeness": "neutral", "exampleKr": "이번 금요일에 팀 회식이 있어요.", "exampleVi": "Thứ Sáu tuần này có liên hoan nhóm.", "audioKey": "l17_v04" },
+    { "id": "l17_v05", "korean": "건배 / 위하여", "pronunciation": "[건배 / 위하여]", "romanization": "geon-bae / wi-ha-yeo", "meaningVi": "Cạn ly / Chúc mừng (Cheers!)", "category": "Liên hoan", "politeness": "neutral", "exampleKr": "우리 팀의 성공을 위하여! 건배!", "exampleVi": "Vì thành công của đội chúng ta! Cạn ly!", "audioKey": "l17_v05" },
+    { "id": "l17_v06", "korean": "잘 먹겠습니다 / 잘 먹었습니다", "pronunciation": "[잘 먹겓씀니다 / 잘 머걷씀니다]", "romanization": "jal meok-get-sseum-ni-da", "meaningVi": "Em xin phép dùng bữa / Em đã ăn rất ngon ạ", "category": "Ăn uống", "politeness": "hapsyo", "exampleKr": "부장님, 오늘 점심 잘 먹었습니다!", "exampleVi": "Trưởng bộ phận ơi, bữa trưa hôm nay ngon lắm ạ!", "audioKey": "l17_v06" },
+    { "id": "l17_v07", "korean": "한 잔 따르다", "pronunciation": "[한 잔 따르다]", "romanization": "han jan tta-reu-da", "meaningVi": "Rót một ly (rượu/nước)", "category": "Liên hoan", "politeness": "neutral", "exampleKr": "팀장님, 제가 한 잔 따라 드리겠습니다.", "exampleVi": "Trưởng nhóm ơi, để em rót cho anh một ly ạ.", "audioKey": "l17_v07" },
+    { "id": "l17_v08", "korean": "주량", "pronunciation": "[주량]", "romanization": "ju-ryang", "meaningVi": "Tửu lượng", "category": "Liên hoan", "politeness": "neutral", "exampleKr": "저는 주량이 약해서 음료수로 대신하겠습니다.", "exampleVi": "Em tửu lượng yếu nên xin phép thay bằng nước ngọt ạ.", "audioKey": "l17_v08" },
+    { "id": "l17_v09", "korean": "2차 (이차)", "pronunciation": "[이차]", "romanization": "i-cha", "meaningVi": "Tăng 2 (tiếp tục đi quán khác sau bữa ăn chính)", "category": "Liên hoan", "politeness": "neutral", "exampleKr": "요즘은 1차만 간단히 하는 회식이 많아요.", "exampleVi": "Dạo này nhiều buổi liên hoan chỉ ăn gọn tăng 1 thôi.", "audioKey": "l17_v09" },
+    { "id": "l17_v10", "korean": "메뉴를 고르다", "pronunciation": "[메뉴를 고르다]", "romanization": "me-nyu-reul go-reu-da", "meaningVi": "Chọn món ăn", "category": "Ăn trưa", "politeness": "neutral", "exampleKr": "오늘 점심 메뉴 뭐 먹을까요?", "exampleVi": "Trưa nay ăn món gì đây nhỉ?", "audioKey": "l17_v10" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l17_g01",
+      "pattern": "제 생각에는 ~는 것 같습니다 / 좋은 의견입니다만 ~",
+      "titleVi": "Nêu ý kiến và phản biện mềm mỏng trong cuộc họp",
+      "explanationVi": "Người Hàn rất coi trọng sự hòa hợp trong cuộc họp. Khi muốn nêu quan điểm khác sếp/đồng nghiệp, hãy công nhận trước ('좋은 의견입니다만' = Ý kiến rất hay nhưng...) rồi mới đưa ra đề xuất bổ sung với '-(으)ㄴ/는 것 같습니다' (theo em nghĩ thì có vẻ...).",
+      "usageTip": "Tránh nói thẳng '아니요, 틀렸습니다' (Không, sai rồi) trong cuộc họp Hàn Quốc!",
+      "examples": [
+        { "korean": "제 생각에는 일정이 조금 빠듯한 것 같습니다.", "pronunciation": "[제 생가게는 일쩡이 조금 빠드탄 건 깓씀니다]", "vietnamese": "Theo suy nghĩ của em thì lịch trình có vẻ hơi gấp ạ." },
+        { "korean": "좋은 의견입니다만, 예산 부분도 함께 검토하면 좋겠습니다.", "pronunciation": "[조은 의겨님니다만, 예산 부분도 함께 검토하면 조겓씀니다]", "vietnamese": "Ý kiến rất hay ạ, tuy nhiên nếu xem xét thêm cả phần ngân sách thì sẽ tốt hơn." }
+      ]
+    },
+    {
+      "id": "l17_g02",
+      "pattern": "N 대신(에) V / N(으)로 대신하겠습니다",
+      "titleVi": "Từ chối rượu khéo léo trong tiệc liên hoan (회식)",
+      "explanationVi": "Khi không uống được rượu bia trong tiệc công ty, vẫn giữ không khí vui vẻ bằng cách nâng ly nước ngọt/trà và nói '음료수로 대신하겠습니다' (Em xin thay bằng nước ngọt ạ).",
+      "usageTip": "Nhớ luôn nâng ly bằng 2 tay và đặt miệng ly của mình THẤP hơn miệng ly của cấp trên khi cụng ly.",
+      "examples": [
+        { "korean": "죄송하지만 제가 술을 잘 못 마셔서 콜라로 대신하겠습니다.", "pronunciation": "[죄송하지만 제가 수를 잘 몬 마셔서 콜라로 대시나겓씀니다]", "vietnamese": "Xin lỗi nhưng em không uống được rượu nên xin phép thay bằng Coca ạ." },
+        { "korean": "커피 대신 차로 부탁드립니다.", "pronunciation": "[커피 대신 차로 부닥뜨림니다]", "vietnamese": "Xin cho em trà thay cho cà phê ạ." }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Góp ý trong cuộc họp & Liên hoan cùng nhóm",
+    "contextVi": "Chiến góp ý nhẹ nhàng về lịch sự kiện trong cuộc họp, sau đó cùng nhóm đi liên hoan (회식) mừng hoàn thành giai đoạn 1.",
+    "lines": [
+      { "speaker": "박 팀장님", "role": "Trưởng nhóm", "korean": "이번 행사 일정에 대해 다른 의견 있으신 분 있나요?", "pronunciation": "[이번 행사 일쩡에 대해 다른 의견 이쓰신 분 인나요]", "vietnamese": "Về lịch sự kiện lần này, có ai có ý kiến khác không?", "audioKey": "l17_d01" },
+      { "speaker": "치엔", "role": "Nhân viên", "korean": "팀장님, 좋은 계획입니다만 준비 기간을 이틀 정도 더 확보하는 것이 좋을 것 같습니다.", "pronunciation": "[팀장님, 조은 계회김니다만 준비 기간을 이틀 정도 더 확보하는 거시 조을 껃 깓씀니다]", "vietnamese": "Thưa trưởng nhóm, kế hoạch rất tốt nhưng em nghĩ nên dự phòng thêm khoảng 2 ngày chuẩn bị thì sẽ tốt hơn ạ.", "audioKey": "l17_d02" },
+      { "speaker": "박 팀장님", "role": "Trưởng nhóm", "korean": "아, 현실적인 제안이네요! 반영합시다. 그리고 다들 고생했으니 오늘 저녁에 가볍게 회식할까요?", "pronunciation": "[아, 현실쩌긴 제아니네요! 반영합씨다. 그리고 다들 고생핻쓰니 오늘 저녀게 가볍께 회시칼까요]", "vietnamese": "À, đề xuất rất thực tế đấy! Mình áp dụng luôn. Mọi người vất vả rồi, tối nay đi liên hoan nhẹ nhé?", "audioKey": "l17_d03" },
+      { "speaker": "치엔", "role": "Nhân viên", "korean": "좋습니다! 팀장님, 제가 술을 잘 못해서 음료수로 건배해도 괜찮을까요?", "pronunciation": "[조씀니다! 팀장님, 제가 수를 잘 모태서 음료수로 건배해도 괜차늘까요]", "vietnamese": "Tuyệt ạ! Trưởng nhóm ơi, em không uống được rượu nên cụng ly bằng nước ngọt có ổn không ạ?", "audioKey": "l17_d04" },
+      { "speaker": "박 팀장님", "role": "Trưởng nhóm", "korean": "당연하죠! 편하게 즐겁게 먹읍시다.", "pronunciation": "[당여나죠! 펴나게 즐겁께 머급씨다]", "vietnamese": "Đương nhiên rồi! Cứ ăn uống thoải mái vui vẻ nhé.", "audioKey": "l17_d05" }
+    ]
+  },
+  "cultureTip": {
+    "title": "4 Phép lịch sự vàng trên bàn tiệc '회식' Hàn Quốc",
+    "content": "(1) Đợi người lớn tuổi/chức vụ cao nhất cầm đũa trước. (2) Rót và nhận ly từ cấp trên bằng cả 2 tay. (3) Khi uống rượu trước mặt cấp trên, xoay nhẹ đầu/người sang một bên rồi mới uống. (4) Khi cụng ly, hạ miệng ly mình thấp hơn ly sếp."
+  },
+  "exercises": [
+    {
+      "id": "l17_e01",
+      "type": "multiple_choice",
+      "promptVi": "Cách phản biện khéo léo nhất khi không hoàn toàn đồng ý với ý kiến trong cuộc họp là gì?",
+      "options": ["그건 완전히 틀렸습니다.", "좋은 의견입니다만, 다른 방법도 검토해 보면 좋겠습니다.", "저는 하기 싫습니다.", "아무 말도 하지 않는다."],
+      "answer": "좋은 의견입니다만, 다른 방법도 검토해 보면 좋겠습니다.",
+      "explanationVi": "Công nhận ý kiến trước ('좋은 의견입니다만') rồi đề xuất bổ sung nhẹ nhàng là chuẩn mực họp tại Hàn Quốc."
+    },
+    {
+      "id": "l17_e02",
+      "type": "multiple_choice",
+      "promptVi": "Khi cụng ly (건배) với Trưởng bộ phận trong tiệc liên hoan, bạn nên làm gì?",
+      "options": ["Đặt ly cao hơn ly sếp", "Dùng 1 tay cầm ly cho nhanh", "Dùng 2 tay và hạ miệng ly thấp hơn ly sếp", "Chỉ cụng ly với bạn thân"],
+      "answer": "Dùng 2 tay và hạ miệng ly thấp hơn ly sếp",
+      "explanationVi": "Hạ thấp miệng ly khi chạm ly với người chức vụ/tuổi cao hơn thể hiện sự tôn trọng."
+    },
+    {
+      "id": "l17_e03",
+      "type": "fill_blank",
+      "promptVi": "Chọn từ điền vào chỗ trống: '저는 술을 못 마셔서 사이다로 ___하겠습니다.' (Xin thay bằng nước ngọt)",
+      "options": ["대신", "결재", "보고", "연기"],
+      "answer": "대신",
+      "explanationVi": "'N(으)로 대신하다' = dùng N để thay thế."
+    },
+    {
+      "id": "l17_e04",
+      "type": "multiple_choice",
+      "promptVi": "Sau khi được sếp mời bữa trưa, câu cảm ơn chuẩn nhất là gì?",
+      "options": ["잘 먹겠습니다!", "오늘 점심 정말 잘 먹었습니다!", "수고하세요!", "처음 뵙겠습니다!"],
+      "answer": "오늘 점심 정말 잘 먹었습니다!",
+      "explanationVi": "'잘 먹겠습니다' nói TRƯỚC khi ăn; '잘 먹었습니다' nói SAU khi ăn xong."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "roleplay_l17_meeting_hoesik",
+    "mode": "roleplay_chat",
+    "goalVi": "Đóng góp 1 ý kiến phản biện khéo léo trong cuộc họp nhóm, sau đó ứng xử lịch sự khi sếp mời đi liên hoan."
+  },
+  "summaryChecklist": [
+    "Phát biểu ý kiến và phản biện lịch sự trong cuộc họp bằng '제 생각에는...' và '좋은 의견입니다만...'.",
+    "Nắm vững 4 phép lịch sự bàn tiệc 회식 và cách từ chối rượu khéo léo không mất lòng.",
+    "Củng cố toàn bộ kỹ năng Chặng 2–3 để bước vào giao tiếp đối ngoại."
+  ]
+}

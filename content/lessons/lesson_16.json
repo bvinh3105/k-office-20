@@ -1,0 +1,111 @@
+{
+  "id": "lesson_16",
+  "lessonNumber": 16,
+  "stageId": "stage_3_operations",
+  "stageTitle": "Chặng 3: Xử lý nghiệp vụ hằng ngày",
+  "type": "office_topic",
+  "accessTier": "pro",
+  "titleVi": "Viết Email & Tin nhắn công việc ngắn",
+  "titleKr": "비즈니스 이메일과 메신저",
+  "estimatedMinutes": 24,
+  "specialModules": ["email_composer"],
+  "objectives": [
+    "Viết chuẩn bố cục 5 phần của Email công việc Hàn Quốc: Tiêu đề rõ ràng ([Phòng ban/Dự án] Chủ đề) → Lời chào → Nội dung chính (첨부/요청) → Câu kết → Chữ ký (서명).",
+    "Phân biệt văn phong Email trang trọng (-습니다 / -바랍니다) với văn phong Messenger/KakaoTalk/Slack nội bộ (ngắn gọn, rõ ý, vẫn lịch sự).",
+    "Thực hành tự soạn Email công việc và được AI Gemini chấm điểm chi tiết theo 4 tiêu chí."
+  ],
+  "vocabulary": [
+    { "id": "l16_v01", "korean": "수신 / 참조 (CC)", "pronunciation": "[수신 / 참조]", "romanization": "su-sin / cham-jo", "meaningVi": "Người nhận chính (To) / Đồng kính gửi (CC)", "category": "Cấu trúc Email", "politeness": "neutral", "exampleKr": "팀장님을 참조에 넣어 주세요.", "exampleVi": "Hãy đưa trưởng nhóm vào mục CC nhé.", "audioKey": "l16_v01" },
+    { "id": "l16_v02", "korean": "첨부 파일", "pronunciation": "[첨부 파일]", "romanization": "cheom-bu pa-il", "meaningVi": "Tệp đính kèm (Attachment)", "category": "Cấu trúc Email", "politeness": "neutral", "exampleKr": "첨부 파일을 확인해 주시기 바랍니다.", "exampleVi": "Xin vui lòng kiểm tra tệp đính kèm ạ.", "audioKey": "l16_v02" },
+    { "id": "l16_v03", "korean": "회신", "pronunciation": "[회신]", "romanization": "hoe-sin", "meaningVi": "Thư phản hồi (Reply)", "category": "Email", "politeness": "neutral", "exampleKr": "빠른 회신 부탁드립니다.", "exampleVi": "Rất mong nhận được phản hồi sớm ạ.", "audioKey": "l16_v03" },
+    { "id": "l16_v04", "korean": "요청의 건 / 공유의 건", "pronunciation": "[요청에 건 / 공유에 건]", "romanization": "yo-cheong-ui geon / gong-yu-ui geon", "meaningVi": "Về việc yêu cầu... / Về việc chia sẻ... (Tiêu đề chuẩn)", "category": "Tiêu đề Email", "politeness": "hapsyo", "exampleKr": "[마케팅팀] 10월 회의 자료 공유의 건", "exampleVi": "[Team Marketing] V/v chia sẻ tài liệu họp tháng 10", "audioKey": "l16_v04" },
+    { "id": "l16_v05", "korean": "송부드리다", "pronunciation": "[송부드리다]", "romanization": "song-bu-deu-ri-da", "meaningVi": "Kính gửi (tài liệu/email — rất trang trọng)", "category": "Văn phong viết", "politeness": "honorific", "exampleKr": "요청하신 견적서를 송부드립니다.", "exampleVi": "Tôi xin kính gửi bảng báo giá quý vị đã yêu cầu.", "audioKey": "l16_v05" },
+    { "id": "l16_v06", "korean": "검토 후", "pronunciation": "[검토 후]", "romanization": "geom-to hu", "meaningVi": "Sau khi xem xét", "category": "Văn phong viết", "politeness": "neutral", "exampleKr": "검토 후 의견 주시면 감사하겠습니다.", "exampleVi": "Sau khi xem xét nếu cho ý kiến tôi xin chân thành cảm ơn.", "audioKey": "l16_v06" },
+    { "id": "l16_v07", "korean": "문의사항", "pronunciation": "[무늬사항]", "romanization": "mu-nui-sa-hang", "meaningVi": "Các thắc mắc, câu hỏi", "category": "Câu kết Email", "politeness": "neutral", "exampleKr": "추가 문의사항이 있으시면 언제든 연락 주세요.", "exampleVi": "Nếu có thắc mắc thêm, xin cứ liên hệ bất cứ lúc nào ạ.", "audioKey": "l16_v07" },
+    { "id": "l16_v08", "korean": "배상 / 드림 / 올림", "pronunciation": "[배상 / 드림 / 올림]", "romanization": "bae-sang / deu-rim / ol-lim", "meaningVi": "Trân trọng / Kính thư (đặt sau tên cuối thư)", "category": "Chữ ký Email", "politeness": "honorific", "exampleKr": "치엔 드림 / 치엔 올림", "exampleVi": "Chiến kính gửi (드림 cho đồng nghiệp/đối tác, 올림 cho cấp trên)", "audioKey": "l16_v08" },
+    { "id": "l16_v09", "korean": "노고가 많으십니다", "pronunciation": "[노고가 마느심니다]", "romanization": "no-go-ga ma-neu-sim-ni-da", "meaningVi": "Anh/chị đã vất vả nhiều rồi ạ (mở đầu thư cực lịch sự)", "category": "Mở đầu Email", "politeness": "honorific", "exampleKr": "안녕하세요, 업무에 노고가 많으십니다.", "exampleVi": "Xin chào, anh/chị đã vất vả nhiều trong công việc rồi ạ.", "audioKey": "l16_v09" },
+    { "id": "l16_v10", "korean": "사내 메신저", "pronunciation": "[사내 메신저]", "romanization": "sa-nae me-sin-jeo", "meaningVi": "Ứng dụng nhắn tin nội bộ (Slack/Teams/KakaoWork)", "category": "Giao tiếp", "politeness": "neutral", "exampleKr": "급한 건은 사내 메신저로 보내 주세요.", "exampleVi": "Việc gấp vui lòng nhắn qua chat nội bộ nhé.", "audioKey": "l16_v10" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l16_g01",
+      "pattern": "V-아/어 주시면 감사하겠습니다 / V-아/어 주시기 바랍니다",
+      "titleVi": "Cấu trúc yêu cầu chuẩn văn phong Email tiếng Hàn",
+      "explanationVi": "'-아/어 주시면 감사하겠습니다' (Nếu anh/chị làm giúp... tôi sẽ rất biết ơn) dùng khi gửi cấp trên hoặc khách hàng. '-아/어 주시기 바랍니다' (Kính đề nghị vui lòng...) trang trọng, trung lập, hay dùng trong thông báo chung hoặc gửi đối tác.",
+      "usageTip": "Trong Email tiếng Hàn, tránh dùng đuôi quá thân mật như '~해 주세요~' hay quá nhiều dấu chấm than (!!!) hoặc icon cười (^^).",
+      "examples": [
+        { "korean": "내일 오후 2시까지 회신해 주시면 감사하겠습니다.", "pronunciation": "[내일 오후 두 시까지 회시내 주시면 감사하겓씀니다]", "vietnamese": "Nếu anh/chị phản hồi trước 2 giờ chiều mai tôi xin chân thành cảm ơn ạ." },
+        { "korean": "첨부된 회의록을 확인해 주시기 바랍니다.", "pronunciation": "[첨부된 회이로글 화기내 주시기 바람니다]", "vietnamese": "Xin vui lòng kiểm tra biên bản cuộc họp đính kèm ạ." }
+      ]
+    },
+    {
+      "id": "l16_g02",
+      "pattern": "Khung 5 phần chuẩn của Business Email Hàn Quốc",
+      "titleVi": "Công thức viết mọi Email trong 3 phút",
+      "explanationVi": "(1) Tiêu đề: `[Tên công ty/Phòng] Chủ đề ~의 건` → (2) Mở đầu: `안녕하세요, [Công ty/Phòng] [Tên]입니다.` → (3) Nội dung chính: Nêu lý do gửi + tệp đính kèm + deadline phản hồi rõ ràng → (4) Câu kết: `감사합니다. 좋은 하루 보내세요.` → (5) Chữ ký: Tên, chức vụ, SĐT, email.",
+      "usageTip": "Nhắn tin nội bộ (Messenger) có thể bỏ tiêu đề & chữ ký, nhưng vẫn nên gom gọn ý trong 1 tin nhắn đầy đủ thay vì nhắn lắt nhắt '팀장님' rồi để sếp chờ 2 phút!",
+      "examples": [
+        { "korean": "[제목] [영업팀] 11월 제품 견적서 송부의 건", "pronunciation": "[제목 영엄팀 시비뤌 제품 견적써 송부에 건]", "vietnamese": "[Tiêu đề] [Team Kinh doanh] V/v gửi bảng báo giá sản phẩm tháng 11" },
+        { "korean": "이상입니다. 확인 후 회신 부탁드립니다. 치엔 드림.", "pronunciation": "[이상임니다. 화긴 후 회신 부닥뜨림니다. 치엔 드림]", "vietnamese": "Trên đây là toàn bộ nội dung. Mong phản hồi sau khi kiểm tra. Chiến kính gửi." }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Mẫu Email gửi tài liệu họp & Tin nhắn chat nội bộ tương ứng",
+    "contextVi": "So sánh cách gửi cùng một yêu cầu qua Email chính thức và qua Messenger nội bộ.",
+    "lines": [
+      { "speaker": "이메일 (Tiêu đề)", "role": "Email chính thức", "korean": "[마케팅팀] 금주 프로젝트 회의 자료 공유의 건", "pronunciation": "[마케팅팀 금주 프로젝트 회이 자료 공유에 건]", "vietnamese": "[Team Marketing] V/v chia sẻ tài liệu họp dự án tuần này", "audioKey": "l16_d01" },
+      { "speaker": "이메일 (Nội dung)", "role": "Email chính thức", "korean": "안녕하세요, 마케팅팀 치엔입니다. 업무에 노고가 많으십니다. 목요일 회의 자료를 첨부하여 송부드립니다. 검토 후 수정 의견이 있으시면 수요일 오후 5시까지 회신해 주시면 감사하겠습니다.", "pronunciation": "[안녕하세요, 마케팅팀 치에님니다. 엄무에 노고가 마느심니다. 모교일 회이 자료를 첨부하여 송부드림니다. 검토 후 수정 의겨니 이쓰시면 수요열 오후 다섣 씨까지 회시내 주시면 감사하겓씀니다]", "vietnamese": "Xin chào, em là Chiến team Marketing. Anh/chị đã vất vả nhiều trong công việc. Em xin đính kèm gửi tài liệu họp thứ Năm. Sau khi xem xét nếu có góp ý chỉnh sửa, xin phản hồi trước 5h chiều thứ Tư ạ.", "audioKey": "l16_d02" },
+      { "speaker": "이메일 (Kết)", "role": "Email chính thức", "korean": "추가 문의사항이 있으시면 언제든 연락 부탁드립니다. 감사합니다. 치엔 드림.", "pronunciation": "[추가 무늬사항이 이쓰시면 언제든 열락 부닥뜨림니다. 감사함니다. 치엔 드림]", "vietnamese": "Nếu có thắc mắc thêm xin cứ liên hệ bất cứ lúc nào. Xin cảm ơn. Chiến kính gửi.", "audioKey": "l16_d03" },
+      { "speaker": "메신저 (Chat)", "role": "Chat nội bộ", "korean": "김 대리님 안녕하세요! 방금 목요일 회의 자료 메일로 보내 드렸습니다. 시간 되실 때 확인 부탁드려요 :)", "pronunciation": "[김 대리님 안녕하세요! 방금 모교일 회이 자료 메일로 보내 드렫씀니다. 시간 되실 때 화긴 부닥뜨려요]", "vietnamese": "Chị Kim ơi chào chị! Em vừa gửi tài liệu họp thứ Năm qua mail rồi ạ. Khi nào tiện chị xem giúp em nhé :)", "audioKey": "l16_d04" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Quy tắc 'Đừng chỉ nhắn mỗi câu 안녕하세요' trên chat công ty",
+    "content": "Trong công ty Hàn, nếu bạn nhắn '팀장님 계세요?' rồi im lặng đợi sếp trả lời mới gõ tiếp sẽ gây sốt ruột. Hãy gộp luôn lời chào + nội dung ngắn gọn vào cùng 1 tin nhắn (VD: '팀장님 안녕하세요, A건 관련해서 확인 부탁드려도 될까요?')."
+  },
+  "exercises": [
+    {
+      "id": "l16_e01",
+      "type": "email_fix",
+      "promptVi": "Chọn tiêu đề Email công việc chuyên nghiệp và rõ ràng nhất:",
+      "options": ["자료 보내요", "안녕하세요 치엔입니다", "[영업팀] 12월 견적서 송부 및 검토 요청의 건", "빨리 확인해 주세요!!!"],
+      "answer": "[영업팀] 12월 견적서 송부 및 검토 요청의 건",
+      "explanationVi": "Tiêu đề chuẩn cần có [Bộ phận/Dự án] + Nội dung cụ thể + '~의 건'."
+    },
+    {
+      "id": "l16_e02",
+      "type": "multiple_choice",
+      "promptVi": "Khi ký tên cuối Email gửi cho cấp trên lớn tuổi hơn hẳn, nên dùng từ nào sau tên mình?",
+      "options": ["올림", "안녕", "수고", "부탁"],
+      "answer": "올림",
+      "explanationVi": "'올림' trang trọng cao nhất (dùng cho cấp trên/người lớn); '드림' dùng phổ biến cho đồng nghiệp, đối tác ngang hàng."
+    },
+    {
+      "id": "l16_e03",
+      "type": "fill_blank",
+      "promptVi": "Điền từ đúng cho câu kết Email: '검토 후 빠른 ___ 부탁드립니다.' (Phản hồi)",
+      "options": ["회신", "수신", "참조", "복사"],
+      "answer": "회신",
+      "explanationVi": "회신 = thư trả lời, phản hồi email."
+    },
+    {
+      "id": "l16_e04",
+      "type": "email_fix",
+      "promptVi": "Sửa câu văn quá suồng sã '파일 보냈으니 빨리 봐 주세요' sang văn phong Email công sở chuẩn:",
+      "options": ["파일 봐요.", "첨부 파일 확인 후 회신해 주시면 감사하겠습니다.", "파일 보냈어, 확인해.", "첨부 파일 안 보면 안 돼요."],
+      "answer": "첨부 파일 확인 후 회신해 주시면 감사하겠습니다.",
+      "explanationVi": "Dùng '첨부 파일 확인 후' kết hợp '회신해 주시면 감사하겠습니다' vừa lịch sự vừa rõ hành động mong muốn."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "email_l16_grader",
+    "mode": "email_grader",
+    "goalVi": "Tự soạn 1 Email hoàn chỉnh gửi đối tác đính kèm bảng báo giá và hẹn phản hồi trước thứ Sáu, để AI Gemini chấm 4 tiêu chí & đề xuất bản sửa chuẩn bản xứ."
+  },
+  "summaryChecklist": [
+    "Viết chuẩn đủ 5 phần Email tiếng Hàn: Tiêu đề (~의 건) → Lời chào → Nội dung & Đính kèm → Đề nghị phản hồi → Chữ ký (드림/올림).",
+    "Phân biệt rõ lúc nào dùng 송부드리다, 회신, 참조 (CC), 첨부 파일.",
+    "Nhắn tin nội bộ gọn gàng trong 1 khối tin nhắn, tránh nhắn lắt nhắt."
+  ]
+}

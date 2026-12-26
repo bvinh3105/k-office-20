@@ -1,0 +1,19 @@
+{
+  "name": "K-Office 20 — Tiếng Hàn Giao Tiếp Công Sở",
+  "short_name": "K-Office 20",
+  "description": "20 bài học tiếng Hàn giao tiếp công sở kèm 279 Audio OmniVoice & AI Coach",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

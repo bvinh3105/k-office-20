@@ -1,0 +1,111 @@
+{
+  "id": "lesson_11",
+  "lessonNumber": 11,
+  "stageId": "stage_2_survival",
+  "stageTitle": "Chặng 2: Sinh tồn nơi công sở",
+  "type": "office_topic",
+  "accessTier": "pro",
+  "titleVi": "Kính ngữ & Ứng xử với cấp trên",
+  "titleKr": "직장 내 높임말과 예절",
+  "estimatedMinutes": 24,
+  "specialModules": ["honorific_switcher", "culture_cards"],
+  "objectives": [
+    "Phân biệt 3 cấp độ kính ngữ cốt lõi trong công ty Hàn: Kính ngữ chủ thể -(으)시-, Kính ngữ đối tượng (드리다, 여쭙다, 뵙다) và Đuôi câu trang trọng (-습니다/-ㅂ니다 vs -아요/어요).",
+    "Sử dụng đúng từ vựng kính ngữ đặc biệt thay thế cho từ thường (드시다, 주무시다, 말씀하시다, 계시다, 성함, 연세).",
+    "Tránh tuyệt đối lỗi 'áp tôn pháp sai' (nâng cấp trên nhưng lỡ nâng luôn... chính mình hoặc vật vô tri!)."
+  ],
+  "vocabulary": [
+    { "id": "l11_v01", "korean": "계시다 (있다)", "pronunciation": "[계시다]", "romanization": "gye-si-da", "meaningVi": "Ở / Có mặt (kính ngữ của 있다)", "category": "Kính ngữ chủ thể", "politeness": "honorific", "exampleKr": "부장님께서 자리에 계십니다.", "exampleVi": "Trưởng bộ phận đang có mặt ở chỗ ngồi ạ.", "audioKey": "l11_v01" },
+    { "id": "l11_v02", "korean": "말씀하시다 (말하다)", "pronunciation": "[말쓰마시다]", "romanization": "mal-sseu-ma-si-da", "meaningVi": "Nói, phát biểu (kính ngữ)", "category": "Kính ngữ chủ thể", "politeness": "honorific", "exampleKr": "팀장님께서 말씀하신 대로 했습니다.", "exampleVi": "Em đã làm đúng như trưởng nhóm căn dặn ạ.", "audioKey": "l11_v02" },
+    { "id": "l11_v03", "korean": "드시다 (먹다/마시다)", "pronunciation": "[드시다]", "romanization": "deu-si-da", "meaningVi": "Ăn / Uống (kính ngữ)", "category": "Kính ngữ chủ thể", "politeness": "honorific", "exampleKr": "식사 맛있게 드세요.", "exampleVi": "Chúc anh/chị dùng bữa ngon miệng ạ.", "audioKey": "l11_v03" },
+    { "id": "l11_v04", "korean": "드리다 (주다)", "pronunciation": "[드리다]", "romanization": "deu-ri-da", "meaningVi": "Gửi, trao, dâng (khiêm nhường ngữ)", "category": "Kính ngữ đối tượng", "politeness": "honorific", "exampleKr": "보고서를 이메일로 보내 드렸습니다.", "exampleVi": "Em đã gửi báo cáo qua email cho sếp ạ.", "audioKey": "l11_v04" },
+    { "id": "l11_v05", "korean": "여쭙다 (묻다)", "pronunciation": "[여쭘따]", "romanization": "yeo-jjup-tta", "meaningVi": "Xin hỏi, thưa hỏi (khiêm nhường ngữ)", "category": "Kính ngữ đối tượng", "politeness": "honorific", "exampleKr": "잠시 여쭤봐도 될까요?", "exampleVi": "Em xin phép hỏi anh/chị một chút được không ạ?", "audioKey": "l11_v05" },
+    { "id": "l11_v06", "korean": "뵙다 (만나다)", "pronunciation": "[봽따]", "romanization": "boep-tta", "meaningVi": "Gặp mặt (khiêm nhường ngữ)", "category": "Kính ngữ đối tượng", "politeness": "honorific", "exampleKr": "내일 회의에서 뵙겠습니다.", "exampleVi": "Hẹn gặp lại anh/chị ở cuộc họp ngày mai ạ.", "audioKey": "l11_v06" },
+    { "id": "l11_v07", "korean": "성함 (이름)", "pronunciation": "[성함]", "romanization": "seong-ham", "meaningVi": "Quý danh / Họ tên (kính ngữ)", "category": "Danh từ kính ngữ", "politeness": "honorific", "exampleKr": "성함이 어떻게 되십니까?", "exampleVi": "Xin hỏi quý danh của ngài là gì ạ?", "audioKey": "l11_v07" },
+    { "id": "l11_v08", "korean": "말씀 (말)", "pronunciation": "[말씀]", "romanization": "mal-sseum", "meaningVi": "Lời nói / Lời dặn (dùng nâng cấp trên hoặc hạ mình)", "category": "Danh từ kính ngữ", "politeness": "honorific", "exampleKr": "말씀드리겠습니다.", "exampleVi": "Em xin phép được trình bày ạ.", "audioKey": "l11_v08" },
+    { "id": "l11_v09", "korean": "께서 / 께", "pronunciation": "[께서 / 께]", "romanization": "kke-seo / kke", "meaningVi": "Tiểu từ chủ ngữ / gián tiếp kính ngữ (thay 이/가, 에게)", "category": "Tiểu từ kính ngữ", "politeness": "honorific", "exampleKr": "부장님께 보고드렸습니다.", "exampleVi": "Em đã báo cáo lên trưởng bộ phận ạ.", "audioKey": "l11_v09" },
+    { "id": "l11_v10", "korean": "저 / 저희", "pronunciation": "[저 / 저희]", "romanization": "jeo / jeo-hui", "meaningVi": "Tôi / Chúng tôi (hạ mình thay cho 나 / 우리)", "category": "Đại từ khiêm nhường", "politeness": "honorific", "exampleKr": "저희 팀에서 준비했습니다.", "exampleVi": "Nhóm chúng em đã chuẩn bị ạ.", "audioKey": "l11_v10" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l11_g01",
+      "pattern": "Chủ thể cấp trên + 께서 + V-(으)시다",
+      "titleVi": "Nâng cao hành động của cấp trên & khách hàng",
+      "explanationVi": "Khi chủ ngữ là sếp hoặc khách hàng, gắn -(으)시- vào thân động từ/tính từ (không batchim + 시, có batchim + 으시). Trong công sở, lưu ý: KHÔNG gắn -(으)시- vào hành động của bản thân mình!",
+      "usageTip": "VD ĐÚNG: 팀장님께서 오셨습니다 (Sếp đã đến). VD SAI: 저는 갔으셨습니다 (Tự nâng mình — tuyệt đối tránh).",
+      "examples": [
+        { "korean": "부장님께서 지금 전화를 받고 계십니다.", "pronunciation": "[부장님께서 지금 전화를 바꼬 계심니다]", "vietnamese": "Trưởng bộ phận hiện đang nghe điện thoại ạ." },
+        { "korean": "팀장님, 이 서류 확인하셨습니까?", "pronunciation": "[팀장님, 이 서류 화기나셛씀니까]", "vietnamese": "Trưởng nhóm ơi, anh đã xem tài liệu này chưa ạ?" }
+      ]
+    },
+    {
+      "id": "l11_g02",
+      "pattern": "Cấp trên + 께 + V-아/어 드리다 (Khiêm nhường ngữ)",
+      "titleVi": "Hạ mình khi làm việc gì đó CHO cấp trên / đối tác",
+      "explanationVi": "Thay vì nói '주다' (cho) với sếp, luôn dùng '드리다' (kính gửi/làm giúp). Các cụm vàng công sở: 보고드리다 (báo cáo), 연락드리다 (liên lạc), 말씀드리다 (trình bày), 보내 드리다 (gửi tới).",
+      "usageTip": "So sánh: Đồng nghiệp → '메일 보내 줄게요' ↔ Sếp → '메일 보내 드리겠습니다'.",
+      "examples": [
+        { "korean": "오후에 다시 연락드리겠습니다.", "pronunciation": "[오후에 다시 열락뜨리겓씀니다]", "vietnamese": "Buổi chiều em sẽ liên lạc lại với anh/chị ạ." },
+        { "korean": "회의 자료를 미리 공유해 드렸습니다.", "pronunciation": "[회이 자료를 미리 공유해 드렫씀니다]", "vietnamese": "Em đã chia sẻ trước tài liệu họp cho sếp ạ." }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Xin hỏi ý kiến và gửi tài liệu cho Trưởng bộ phận",
+    "contextVi": "Chiến gặp Trưởng bộ phận (부장님) để hỏi xác nhận bản dự thảo báo cáo.",
+    "lines": [
+      { "speaker": "치엔", "role": "Nhân viên", "korean": "부장님, 잠시 시간 괜찮으십니까? 여쭤볼 것이 있습니다.", "pronunciation": "[부장님, 잠시 시간 괜차느심니까? 여쭤볼 거시 이씀니다]", "vietnamese": "Thưa trưởng bộ phận, anh có tiện dành chút thời gian không ạ? Em có việc muốn thưa hỏi ạ.", "audioKey": "l11_d01" },
+      { "speaker": "이 부장님", "role": "Trưởng bộ phận", "korean": "네, 치엔 씨. 무슨 일이에요? 편하게 말해요.", "pronunciation": "[네, 치엔 씨. 무슨 이리에요? 펴나게 말해요]", "vietnamese": "Ừ Chiến, có việc gì thế? Cứ nói thoải mái đi.", "audioKey": "l11_d02" },
+      { "speaker": "치엔", "role": "Nhân viên", "korean": "어제 말씀하신 기획안 초안을 수정했습니다. 오늘 오후에 이메일로 보내 드려도 될까요?", "pronunciation": "[어제 말쓰마신 기회사 초아늘 수정핻씀니다. 오늘 오후에 이메이로 보내 드려도 될까요]", "vietnamese": "Em đã sửa bản nháp kế hoạch như anh dặn hôm qua. Chiều nay em gửi qua email cho anh được không ạ?", "audioKey": "l11_d03" },
+      { "speaker": "이 부장님", "role": "Trưởng bộ phận", "korean": "네, 좋아요. 확인하고 내일 오전 회의에서 다시 이야기합시다.", "pronunciation": "[네, 조아요. 화기나고 내일 오전 회이에서 다시 이야기합씨다]", "vietnamese": "Ừ tốt lắm. Anh xem rồi sáng mai trong cuộc họp mình trao đổi tiếp nhé.", "audioKey": "l11_d04" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Quy tắc 'Áp tôn pháp' (압존법) hiện đại trong doanh nghiệp Hàn",
+    "content": "Trong công ty, dù nói về Trưởng nhóm (팀장님) trước mặt Giám đốc (사장님), hiện nay Viện Quốc ngữ Hàn Quốc khuyến khích vẫn giữ mức lịch sự vừa phải với cấp trên trực tiếp, nhưng tuyệt đối giữ thái độ khiêm nhường bằng '저희' và tránh kính ngữ thừa cho vật vô tri (sai phổ biến: '커피 나오셨습니다' → đúng phải là '커피 나왔습니다')."
+  },
+  "exercises": [
+    {
+      "id": "l11_e01",
+      "type": "honorific_transform",
+      "promptVi": "Chuyển câu thân mật với đồng nghiệp sang câu kính ngữ nói với Trưởng nhóm: '지금 메일 보내 줄게요.'",
+      "options": ["지금 메일 보내 드리겠습니다.", "지금 메일 보내 주시겠습니다.", "지금 메일 받으세요.", "지금 메일 드세요."],
+      "answer": "지금 메일 보내 드리겠습니다.",
+      "explanationVi": "Hành động mình gửi cho cấp trên dùng '드리다' + đuôi trang trọng '-겠습니다'."
+    },
+    {
+      "id": "l11_e02",
+      "type": "multiple_choice",
+      "promptVi": "Động từ khiêm nhường dùng thay cho '묻다' (hỏi) khi hỏi cấp trên là gì?",
+      "options": ["계시다", "여쭙다", "드시다", "주무시다"],
+      "answer": "여쭙다",
+      "explanationVi": "여쭙다 / 여쭤보다 = xin hỏi, thưa hỏi cấp trên hoặc người lớn tuổi."
+    },
+    {
+      "id": "l11_e03",
+      "type": "multiple_choice",
+      "promptVi": "Câu nào sau đây DÙNG SAI kính ngữ?",
+      "options": ["팀장님께서 회의실에 계십니다.", "부장님께 보고서를 드렸습니다.", "제가 어제 야근하셨습니다.", "내일 회의에서 뵙겠습니다."],
+      "answer": "제가 어제 야근하셨습니다.",
+      "explanationVi": "Không bao giờ gắn -(으)시- vào hành động của chính bản thân mình ('제가'). Câu đúng là '제가 어제 야근했습니다'."
+    },
+    {
+      "id": "l11_e04",
+      "type": "fill_blank",
+      "promptVi": "Điền tiểu từ kính ngữ đúng: '부장님___ 자료를 전달해 드렸습니다.'",
+      "options": ["께", "께서", "한테", "에게서"],
+      "answer": "께",
+      "explanationVi": "'께' là kính ngữ của '에게/한테' (tới/cho ai); còn '께서' dùng cho chủ ngữ."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "roleplay_l11_honorifics_boss",
+    "mode": "roleplay_chat",
+    "goalVi": "Thưa hỏi Trưởng bộ phận Lee về tài liệu cần sửa và hẹn gửi lại bằng kính ngữ chuẩn xác, không bị lỗi nâng nhầm bản thân."
+  },
+  "summaryChecklist": [
+    "Phân biệt rạch ròi khi nào dùng -(으)시다 (hành động của sếp) và 드리다/여쭙다/뵙다 (hành động mình hướng tới sếp).",
+    "Thuộc lòng 6 cặp từ kính ngữ vàng: 있다→계시다, 먹다→드시다, 말하다→말씀하시다, 주다→드리다, 묻다→여쭙다, 만나다→뵙다.",
+    "Chuyển đổi linh hoạt giọng điệu giữa đồng nghiệp (해요체) và cấp trên (하십시오체)."
+  ]
+}

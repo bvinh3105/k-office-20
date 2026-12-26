@@ -1,0 +1,112 @@
+{
+  "id": "lesson_20",
+  "lessonNumber": 20,
+  "stageId": "stage_4_mastery",
+  "stageTitle": "Chặng 4: Hội nhập văn hóa & Thăng tiến",
+  "type": "office_topic",
+  "accessTier": "pro",
+  "titleVi": "Báo cáo tổng kết, Phối hợp nhóm & Đánh giá cuối khóa",
+  "titleKr": "업무 보고, 협업과 최종 평가",
+  "estimatedMinutes": 30,
+  "specialModules": ["report_template", "capstone_assessment"],
+  "objectives": [
+    "Trình bày báo cáo tổng kết dự án (최종 보고) mạch lạc: Mục tiêu → Thành quả định lượng (성과) → Bài học cải tiến (개선점) → Bước tiếp theo (향후 계획).",
+    "Phối hợp nhịp nhàng đa phòng ban (협업), phân công đầu việc và cảm ơn đồng đội chân thành sau khi hoàn thành dự án.",
+    "Hoàn thành Bài Đánh Giá Cuối Khóa 4 kỹ năng (Nghe – Đọc – Phản xạ tình huống AI – Viết Email tổng kết) để nhận Chứng nhận K-Office 20."
+  ],
+  "vocabulary": [
+    { "id": "l20_v01", "korean": "최종 보고 / 성과", "pronunciation": "[최종 보고 / 성꽈]", "romanization": "choe-jong bo-go / seong-kkwa", "meaningVi": "Báo cáo tổng kết / Thành quả đạt được", "category": "Tổng kết", "politeness": "neutral", "exampleKr": "이번 분기 프로젝트 최종 성과를 보고드리겠습니다.", "exampleVi": "Em xin báo cáo thành quả cuối cùng của dự án quý này ạ.", "audioKey": "l20_v01" },
+    { "id": "l20_v02", "korean": "협업 / 역할 분담", "pronunciation": "[혀법 / 여칼 분담]", "romanization": "hyeo-beop / yeo-kal bun-dam", "meaningVi": "Phối hợp làm việc nhóm / Phân chia vai trò", "category": "Teamwork", "politeness": "neutral", "exampleKr": "부서 간 협업이 매우 원활했습니다.", "exampleVi": "Sự phối hợp giữa các phòng ban rất suôn sẻ.", "audioKey": "l20_v02" },
+    { "id": "l20_v03", "korean": "개선점", "pronunciation": "[개선쩜]", "romanization": "gae-seon-jjeom", "meaningVi": "Điểm cần cải tiến", "category": "Tổng kết", "politeness": "neutral", "exampleKr": "다음 프로젝트를 위한 개선점을 정리했습니다.", "exampleVi": "Em đã tổng hợp các điểm cần cải tiến cho dự án tới.", "audioKey": "l20_v03" },
+    { "id": "l20_v04", "korean": "향후 계획", "pronunciation": "[향후 계획]", "romanization": "hyang-hu gye-hoek", "meaningVi": "Kế hoạch trong thời gian tới", "category": "Tổng kết", "politeness": "neutral", "exampleKr": "향후 계획을 간략히 말씀드리겠습니다.", "exampleVi": "Em xin trình bày ngắn gọn kế hoạch sắp tới ạ.", "audioKey": "l20_v04" },
+    { "id": "l20_v05", "korean": "피드백", "pronunciation": "[피드백]", "romanization": "pi-deu-baek", "meaningVi": "Phản hồi, góp ý (Feedback)", "category": "Phối hợp", "politeness": "neutral", "exampleKr": "소중한 피드백 감사합니다.", "exampleVi": "Cảm ơn góp ý quý báu của anh/chị ạ.", "audioKey": "l20_v05" },
+    { "id": "l20_v06", "korean": "조율하다", "pronunciation": "[조유라다]", "romanization": "jo-yu-ra-da", "meaningVi": "Điều phối, thống nhất (lịch/ý kiến)", "category": "Phối hợp", "politeness": "neutral", "exampleKr": "개발팀과 일정을 조율했습니다.", "exampleVi": "Em đã điều phối lịch trình với đội ngũ phát triển.", "audioKey": "l20_v06" },
+    { "id": "l20_v07", "korean": "덕분에", "pronunciation": "[덕뿌네]", "romanization": "deok-ppu-ne", "meaningVi": "Nhờ có (công sức của mọi người)", "category": "Cảm ơn", "politeness": "neutral", "exampleKr": "팀원들 덕분에 무사히 마칠 수 있었습니다.", "exampleVi": "Nhờ có các thành viên mà dự án đã hoàn thành suôn sẻ.", "audioKey": "l20_v07" },
+    { "id": "l20_v08", "korean": "마무리하다", "pronunciation": "[마무리하다]", "romanization": "ma-mu-ri-ha-da", "meaningVi": "Hoàn tất, khép lại", "category": "Tổng kết", "politeness": "neutral", "exampleKr": "모든 업무를 성공적으로 마무리했습니다.", "exampleVi": "Đã hoàn tất thành công mọi đầu việc.", "audioKey": "l20_v08" },
+    { "id": "l20_v09", "korean": "요약하다", "pronunciation": "[요야카다]", "romanization": "yo-ya-ka-da", "meaningVi": "Tóm tắt lại", "category": "Thuyết trình", "politeness": "neutral", "exampleKr": "핵심 내용을 세 가지로 요약해 보았습니다.", "exampleVi": "Em đã tóm tắt nội dung cốt lõi thành 3 ý chính.", "audioKey": "l20_v09" },
+    { "id": "l20_v10", "korean": "경청해 주셔서 감사합니다", "pronunciation": "[경청해 주셔서 감사함니다]", "romanization": "gyeong-cheong-hae ju-syeo-seo gam-sa-ham-ni-da", "meaningVi": "Xin cảm ơn quý vị đã chăm chú lắng nghe (Kết bài thuyết trình)", "category": "Thuyết trình", "politeness": "hapsyo", "exampleKr": "이상으로 발표를 마치겠습니다. 경청해 주셔서 감사합니다.", "exampleVi": "Bài trình bày xin kết thúc tại đây. Cảm ơn mọi người đã lắng nghe.", "audioKey": "l20_v10" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l20_g01",
+      "pattern": "첫째 ~, 둘째 ~, 마지막으로 ~ / 이상으로 발표를 마치겠습니다",
+      "titleVi": "Khung thuyết trình & báo cáo tổng kết chuyên nghiệp",
+      "explanationVi": "Chia bài báo cáo thành 3 ý rõ ràng (첫째 / 둘째 / 마지막으로) giúp người nghe dễ theo dõi. Kết thúc dứt khoát bằng '이상으로 보고(발표)를 마치겠습니다. 경청해 주셔서 감사합니다.' rồi mở phần hỏi đáp ('질문 있으시면 말씀해 주십시오').",
+      "usageTip": "Dẫn số liệu cụ thể (VD: 전년 대비 20% 증가 — tăng 20% so với năm trước) làm tăng sức thuyết phục gấp nhiều lần.",
+      "examples": [
+        { "korean": "핵심 성과를 세 가지로 요약하여 보고드리겠습니다.", "pronunciation": "[핵심 성꽈를 세 가지로 요야카여 보고드리겓씀니다]", "vietnamese": "Em xin tóm tắt thành quả chính thành 3 ý để báo cáo ạ." },
+        { "korean": "이상으로 최종 보고를 마치겠습니다. 경청해 주셔서 감사합니다.", "pronunciation": "[이상으로 최종 보고를 마치겓씀니다. 경청해 주셔서 감사함니다]", "vietnamese": "Báo cáo tổng kết xin kết thúc tại đây. Xin cảm ơn mọi người đã lắng nghe ạ." }
+      ]
+    },
+    {
+      "id": "l20_g02",
+      "pattern": "N 덕분에 V-(으)ㄹ 수 있었습니다",
+      "titleVi": "Ghi nhận công sức tập thể & xây dựng tinh thần đồng đội",
+      "explanationVi": "Dùng '덕분에' (nhờ có...) cho kết quả tích cực để cảm ơn sếp và đồng nghiệp. (Lưu ý: không dùng '덕분에' cho chuyện xấu; chuyện xấu dùng '때문에').",
+      "usageTip": "Trong văn hóa tập thể Hàn Quốc, chia sẻ thành công với đội nhóm ('함께 고생해 준 팀원들 덕분에') luôn được đánh giá cực cao.",
+      "examples": [
+        { "korean": "개발팀과 디자인팀의 협조 덕분에 기한 내에 출시할 수 있었습니다.", "pronunciation": "[개발팀과 디자인티메 협쪼 덕뿌네 기한 내에 출시할 쑤 이썯씀니다]", "vietnamese": "Nhờ sự phối hợp của team Dev và Design mà sản phẩm đã ra mắt đúng hạn ạ." },
+        { "korean": "팀장님의 조언 덕분에 문제를 빠르게 해결했습니다.", "pronunciation": "[팀장니메 조언 덕뿌네 문제를 빠르게 해결핻씀니다]", "vietnamese": "Nhờ lời khuyên của trưởng nhóm mà em đã giải quyết vấn đề nhanh chóng ạ." }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Trình bày báo cáo tổng kết dự án quý & Cảm ơn nhóm",
+    "contextVi": "Chiến thay mặt nhóm trình bày báo cáo tổng kết dự án trước Ban lãnh đạo và các phòng ban phối hợp.",
+    "lines": [
+      { "speaker": "치엔", "role": "Người báo cáo", "korean": "안녕하십니까. 지금부터 신규 서비스 론칭 프로젝트 최종 보고를 시작하겠습니다.", "pronunciation": "[안녕하심니까. 지금부터 신규 써비스 론칭 프로젝트 최종 보고를 시작하겓씀니다]", "vietnamese": "Xin kính chào quý vị. Sau đây tôi xin bắt đầu báo cáo tổng kết dự án ra mắt dịch vụ mới ạ.", "audioKey": "l20_d01" },
+      { "speaker": "치엔", "role": "Người báo cáo", "korean": "먼저 성과입니다. 부서 간 긴밀한 협업 덕분에 초기 목표 대비 120%를 달성했습니다.", "pronunciation": "[먼저 성꽈임니다. 부서 간 긴미란 혀법 덕뿌네 초기 목표 대비 백이십 퍼센트를 달썽핻씀니다]", "vietnamese": "Trước tiên là thành quả. Nhờ sự phối hợp chặt chẽ giữa các phòng ban, chúng ta đã đạt 120% so với mục tiêu ban đầu ạ.", "audioKey": "l20_d02" },
+      { "speaker": "치엔", "role": "Người báo cáo", "korean": "개선점으로는 고객 문의 응대 속도를 높일 필요가 있으며, 향후 계획에 반영하여 보완하겠습니다.", "pronunciation": "[개선쩌므로는 고객 무늬 응대 속또를 노필 필요가 이쓰며, 향후 계회게 반영하여 보와나겓씀니다]", "vietnamese": "Về điểm cần cải tiến, cần nâng cao tốc độ phản hồi khách hàng và chúng em sẽ đưa vào kế hoạch sắp tới để hoàn thiện ạ.", "audioKey": "l20_d03" },
+      { "speaker": "이 부장님", "role": "Trưởng bộ phận", "korean": "정말 명확하고 훌륭한 보고였어요! 치엔 씨와 팀원들 모두 고생 많았습니다.", "pronunciation": "[정말 명화카고 훌륭한 보고였써요! 치엔 씨와 팀원들 모두 고생 마낟씀니다]", "vietnamese": "Báo cáo thật sự rõ ràng và xuất sắc! Chiến và cả nhóm đã vất vả nhiều rồi.", "audioKey": "l20_d04" },
+      { "speaker": "치엔", "role": "Người báo cáo", "korean": "감사합니다! 이상으로 발표를 마치겠습니다. 경청해 주셔서 감사합니다.", "pronunciation": "[감사함니다! 이상으로 발표를 마치겓씀니다. 경청해 주셔서 감사함니다]", "vietnamese": "Xin cảm ơn ạ! Bài trình bày xin kết thúc tại đây. Cảm ơn mọi người đã chăm chú lắng nghe ạ.", "audioKey": "l20_d05" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Chúc mừng hoàn thành trọn bộ 20 bài K-Office 20!",
+    "content": "Từ những nét Hangul đầu tiên ở Bài 1 đến báo cáo tổng kết dự án ở Bài 20, bạn đã xây dựng trọn vẹn bộ khung sinh tồn và phát triển sự nghiệp trong môi trường công sở Hàn Quốc. Hãy duy trì luyện 5 phút SRS và 1 phiên AI Roleplay mỗi tuần để phản xạ ngày càng sắc bén."
+  },
+  "exercises": [
+    {
+      "id": "l20_e01",
+      "type": "multiple_choice",
+      "promptVi": "Câu kết chuẩn mực nhất sau khi hoàn tất bài thuyết trình báo cáo tổng kết là gì?",
+      "options": ["끝났어요, 안녕히 계세요.", "이상으로 발표를 마치겠습니다. 경청해 주셔서 감사합니다.", "수고하세요.", "다음에 또 만나요."],
+      "answer": "이상으로 발표를 마치겠습니다. 경청해 주셔서 감사합니다.",
+      "explanationVi": "Cặp câu kinh điển kết thúc mọi bài thuyết trình/báo cáo trang trọng tại Hàn Quốc."
+    },
+    {
+      "id": "l20_e02",
+      "type": "fill_blank",
+      "promptVi": "Điền từ mang nghĩa tích cực: '팀원들의 협조 ___ 프로젝트를 성공적으로 마무리했습니다.' (Nhờ có)",
+      "options": ["덕분에", "때문에", "대신에", "전에"],
+      "answer": "덕분에",
+      "explanationVi": "'덕분에' dùng để cảm ơn nguyên nhân mang lại kết quả tốt đẹp."
+    },
+    {
+      "id": "l20_e03",
+      "type": "multiple_choice",
+      "promptVi": "Động từ '조율하다' trong phối hợp nhóm có nghĩa là gì?",
+      "options": ["Hủy bỏ kế hoạch", "Điều phối, dàn xếp thống nhất (lịch/ý kiến)", "Từ chức", "Tuyển dụng"],
+      "answer": "Điều phối, dàn xếp thống nhất (lịch/ý kiến)",
+      "explanationVi": "조율하다 = cân chỉnh, điều phối cho khớp giữa các bên (VD: 일정을 조율하다 = thống nhất lịch trình)."
+    },
+    {
+      "id": "l20_e04",
+      "type": "email_fix",
+      "promptVi": "Trong báo cáo tổng kết gửi sếp, cụm từ nào dùng để giới thiệu 'Kế hoạch thời gian tới'?",
+      "options": ["향후 계획", "사내 규정", "복리후생", "내선 번호"],
+      "answer": "향후 계획",
+      "explanationVi": "향후 (hướng hậu / trong tương lai tới) + 계획 (kế hoạch) = Kế hoạch sắp tới."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "capstone_l20_final_eval",
+    "mode": "roleplay_chat",
+    "goalVi": "Hoàn thành bài đánh giá tổng hợp cuối khóa: Báo cáo kết quả dự án, trả lời 2 câu hỏi phản biện từ AI Giám đốc và viết 1 Email cảm ơn đội nhóm."
+  },
+  "summaryChecklist": [
+    "Thuyết trình báo cáo tổng kết mạch lạc đủ 4 phần: Mục tiêu → Thành quả → Cải tiến → Kế hoạch tới.",
+    "Cảm ơn đồng đội và phối hợp liên phòng ban tự nhiên bằng 협업, 조율하다, 덕분에.",
+    "Hoàn thành Bài đánh giá cuối khóa (Capstone) mở khóa Chứng nhận K-Office 20."
+  ]
+}

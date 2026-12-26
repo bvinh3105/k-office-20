@@ -1,0 +1,46 @@
+{
+  "model": "k2-fsa/OmniVoice",
+  "mode": "local_cuda_dual_locked_voices_single_model",
+  "voices": {
+    "staff": {
+      "instruct": "female, young adult, moderate pitch",
+      "promptFile": "G:\\0. Apps\\korean-office-app\\tools\\voice_anchor\\korean_office_speaker.pt",
+      "role": "Nhân viên lịch sự & Giảng viên (từ vựng, thoại nhân viên, đáp án POV, 5 phòng ban)"
+    },
+    "boss": {
+      "instruct": "male, middle-aged, low pitch",
+      "promptFile": "G:\\0. Apps\\korean-office-app\\tools\\voice_anchor\\korean_boss_male.pt",
+      "role": "Sếp Hàn / Quản lý nam trầm uy quyền (22 câu thoại Sếp + 4 câu hỏi POV)",
+      "clipKeys": [
+        "l06_d02",
+        "l06_d04",
+        "l07_d02",
+        "l07_d04",
+        "l11_d02",
+        "l11_d04",
+        "l12_d01",
+        "l12_d03",
+        "l13_d02",
+        "l13_d04",
+        "l14_d02",
+        "l14_d04",
+        "l15_d02",
+        "l15_d04",
+        "l17_d01",
+        "l17_d03",
+        "l17_d05",
+        "l18_d02",
+        "l18_d04",
+        "l19_d01",
+        "l19_d03",
+        "l20_d04",
+        "pov_boss_01",
+        "pov_boss_02",
+        "pov_boss_03",
+        "pov_boss_04"
+      ]
+    }
+  },
+  "loudnessTarget": "-14 LUFS",
+  "totalClips": 297
+}

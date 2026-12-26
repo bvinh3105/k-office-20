@@ -1,0 +1,113 @@
+{
+  "id": "lesson_03",
+  "lessonNumber": 3,
+  "stageId": "stage_1_hangul",
+  "stageTitle": "Chặng 1: Nền tảng Hangul (Nhập môn)",
+  "type": "hangul_foundation",
+  "accessTier": "free",
+  "titleVi": "Nguyên âm đôi, phụ âm căng, phụ âm bật hơi",
+  "titleKr": "이중 모음, 된소리, 거센소리",
+  "estimatedMinutes": 22,
+  "specialModules": ["hangul_chart", "sound_comparison"],
+  "objectives": [
+    "Hoàn thiện toàn bộ bảng chữ cái Hangul với 11 nguyên âm đôi (ㅐ, ㅔ, ㅒ, ㅖ, ㅘ, ㅙ, ㅚ, ㅝ, ㅞ, ㅟ, ㅢ).",
+    "Phân biệt rạch ròi 3 nhóm phụ âm đặc trưng nhất của tiếng Hàn: Thường (ㄱ,ㄷ,ㅂ,ㅅ,ㅈ) – Bật hơi (ㅋ,ㅌ,ㅍ,ㅊ,ㅎ) – Căng (ㄲ,ㄸ,ㅃ,ㅆ,ㅉ).",
+    "Tránh lỗi phát âm sai nghĩa nghiêm trọng trong công sở (VD: 커피 cà phê vs 코피 chảy máu cam)."
+  ],
+  "phoneticsNote": {
+    "title": "Bộ 3 phụ âm Thường – Bật hơi – Căng & 11 Nguyên âm đôi",
+    "explanation": "Đây là bài học quan trọng nhất của phát âm tiếng Hàn. Phụ âm bật hơi (ㅋ, ㅌ, ㅍ, ㅊ) đẩy luồng hơi mạnh ra khỏi miệng (đặt tờ giấy trước miệng sẽ rung). Phụ âm căng (ㄲ, ㄸ, ㅃ, ㅆ, ㅉ) căng cơ cổ họng và giữ chặt luồng hơi, không bật hơi.",
+    "rules": [
+      { "written": "가 / 카 / 까", "pronounced": "[가 / 카 / 까]", "romanization": "ga / kha / kka", "meaningVi": "Thường – Bật hơi – Căng (nhóm ㄱ)", "tip": "카 bật hơi mạnh (kh); 까 gồng cổ họng, đọc gọn như 'c' sắc mạnh không hơi." },
+      { "written": "다 / 타 / 따", "pronounced": "[다 / 타 / 따]", "romanization": "da / tha / tta", "meaningVi": "Thường – Bật hơi – Căng (nhóm ㄷ)", "tip": "타 giống 'th' bật hơi; 따 giống 't' cứng chắc." },
+      { "written": "바 / 파 / 빠", "pronounced": "[바 / 파 / 빠]", "romanization": "ba / pha / ppa", "meaningVi": "Thường – Bật hơi – Căng (nhóm ㅂ)", "tip": "파 bật mạnh 2 môi; 빠 mím chặt môi rồi bật dứt khoát không hơi." },
+      { "written": "자 / 차 / 짜", "pronounced": "[자 / 차 / 짜]", "romanization": "ja / cha / jja", "meaningVi": "Thường – Bật hơi – Căng (nhóm ㅈ)", "tip": "차 bật hơi mạnh như 'ch' tiếng Anh; 짜 căng gọn." },
+      { "written": "ㅐ vs ㅔ / ㅚ, ㅙ, ㅞ", "pronounced": "[애/에] / [웨]", "romanization": "ae/e / we", "meaningVi": "Nguyên âm đôi hiện đại", "tip": "Trong giao tiếp hiện đại Hàn Quốc, ㅐ và ㅔ nghe gần giống 'e', nhưng khi viết phải nhớ chính tả." }
+    ]
+  },
+  "vocabulary": [
+    { "id": "l03_v01", "korean": "회사", "pronunciation": "[회사]", "romanization": "hoe-sa", "meaningVi": "Công ty", "category": "Công sở thiết yếu", "politeness": "neutral", "exampleKr": "우리 회사", "exampleVi": "Công ty chúng tôi", "audioKey": "l03_v01" },
+    { "id": "l03_v02", "korean": "회의", "pronunciation": "[회의 / 회이]", "romanization": "hoe-ui", "meaningVi": "Cuộc họp", "category": "Công sở thiết yếu", "politeness": "neutral", "exampleKr": "오전 회의", "exampleVi": "Cuộc họp buổi sáng", "audioKey": "l03_v02" },
+    { "id": "l03_v03", "korean": "커피", "pronunciation": "[커피]", "romanization": "keo-pi", "meaningVi": "Cà phê", "category": "Đời sống văn phòng", "politeness": "neutral", "exampleKr": "커피 한 잔", "exampleVi": "Một ly cà phê", "audioKey": "l03_v03" },
+    { "id": "l03_v04", "korean": "카페", "pronunciation": "[카페]", "romanization": "ka-pe", "meaningVi": "Quán cà phê", "category": "Đời sống văn phòng", "politeness": "neutral", "exampleKr": "회사 앞 카페", "exampleVi": "Quán cà phê trước công ty", "audioKey": "l03_v04" },
+    { "id": "l03_v05", "korean": "의자", "pronunciation": "[의자]", "romanization": "ui-ja", "meaningVi": "Cái ghế", "category": "Văn phòng", "politeness": "neutral", "exampleKr": "사무실 의자", "exampleVi": "Ghế văn phòng", "audioKey": "l03_v05" },
+    { "id": "l03_v06", "korean": "사과", "pronunciation": "[사과]", "romanization": "sa-gwa", "meaningVi": "Lời xin lỗi / Quả táo", "category": "Công sở thiết yếu", "politeness": "neutral", "exampleKr": "진심으로 사과해요.", "exampleVi": "Tôi thành thật xin lỗi.", "audioKey": "l03_v06" },
+    { "id": "l03_v07", "korean": "짜요", "pronunciation": "[짜요]", "romanization": "jja-yo", "meaningVi": "Mặn (đồ ăn)", "category": "Luyện phụ âm căng", "politeness": "haeyo", "exampleKr": "국물이 좀 짜요.", "exampleVi": "Nước canh hơi mặn.", "audioKey": "l03_v07" },
+    { "id": "l03_v08", "korean": "싸요", "pronunciation": "[싸요]", "romanization": "ssa-yo", "meaningVi": "Rẻ", "category": "Luyện phụ âm căng", "politeness": "haeyo", "exampleKr": "가격이 싸요.", "exampleVi": "Giá cả rẻ.", "audioKey": "l03_v08" },
+    { "id": "l03_v09", "korean": "빠르다", "pronunciation": "[빠르다]", "romanization": "ppa-reu-da", "meaningVi": "Nhanh", "category": "Luyện phụ âm căng", "politeness": "neutral", "exampleKr": "처리가 빨라요.", "exampleVi": "Xử lý rất nhanh.", "audioKey": "l03_v09" },
+    { "id": "l03_v10", "korean": "휴가", "pronunciation": "[휴가]", "romanization": "hyu-ga", "meaningVi": "Kỳ nghỉ phép", "category": "Công sở thiết yếu", "politeness": "neutral", "exampleKr": "여름 휴가", "exampleVi": "Nghỉ phép mùa hè", "audioKey": "l03_v10" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l03_g01",
+      "pattern": "3 cách đọc của nguyên âm đôi ㅢ",
+      "titleVi": "Quy tắc đọc chuẩn nguyên âm 'ㅢ'",
+      "explanationVi": "Nguyên âm ㅢ thay đổi cách đọc tùy vị trí trong từ: (1) Đứng đầu từ là '의' đọc rõ [의] (ưi); (2) Đứng từ âm tiết thứ 2 trở đi thường đọc nhẹ thành [이] (như 회의 [회이]); (3) Đi với phụ âm khác (희, 늬) đọc là [이] (như 희망 [히망]); (4) Khi làm trợ từ sở hữu ('của') đọc là [에].",
+      "usageTip": "Từ '회의' (cuộc họp) người Hàn nói tự nhiên là [회이] hoặc [회의] đều đúng.",
+      "examples": [
+        { "korean": "의자", "pronunciation": "[의자]", "vietnamese": "Cái ghế (đứng đầu → đọc ưi)" },
+        { "korean": "회의", "pronunciation": "[회이]", "vietnamese": "Cuộc họp (âm thứ 2 → đọc i)" },
+        { "korean": "회사의 비전", "pronunciation": "[회사에 비전]", "vietnamese": "Tầm nhìn của công ty (trợ từ → đọc e)" }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "So sánh cặp tối thiểu & đọc từ công sở",
+    "contextVi": "Luyện tai nghe và cơ miệng với 3 nhóm phụ âm Thường – Bật hơi – Căng.",
+    "lines": [
+      { "speaker": "선생님", "role": "Giảng viên", "korean": "자요, 차요, 짜요.", "pronunciation": "[자요, 차요, 짜요]", "vietnamese": "Ngủ – Lạnh/Đá – Mặn.", "audioKey": "l03_d01" },
+      { "speaker": "학습자", "role": "Học viên", "korean": "사요, 싸요. 불, 풀, 뿔.", "pronunciation": "[사요, 싸요. 불, 풀, 뿔]", "vietnamese": "Mua – Rẻ. Lửa – Cỏ – Sừng.", "audioKey": "l03_d02" },
+      { "speaker": "선생님", "role": "Giảng viên", "korean": "회사 카페에서 커피를 마셔요.", "pronunciation": "[회사 카페에서 커피를 마셔요]", "vietnamese": "Uống cà phê ở quán cà phê công ty.", "audioKey": "l03_d03" },
+      { "speaker": "학습자", "role": "Học viên", "korean": "오후에 회의가 있어요.", "pronunciation": "[오후에 회이가 이써요]", "vietnamese": "Buổi chiều có cuộc họp.", "audioKey": "l03_d04" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Đặt tờ giấy kiểm tra phụ âm bật hơi",
+    "content": "Đặt một tờ giấy mỏng cách miệng 5cm khi đọc '파, 타, 카, 차': tờ giấy phải rung mạnh. Ngược lại, khi đọc '빠, 따, 까, 짜', tờ giấy gần như đứng yên."
+  },
+  "exercises": [
+    {
+      "id": "l03_e01",
+      "type": "multiple_choice",
+      "promptVi": "Trong các phụ âm sau, phụ âm nào là phụ âm BẬT HƠI của 'ㅂ'?",
+      "options": ["ㅃ", "ㅍ", "ㅁ", "ㅌ"],
+      "answer": "ㅍ",
+      "explanationVi": "Bộ ba của nhóm môi là: ㅂ (thường) – ㅍ (bật hơi) – ㅃ (căng)."
+    },
+    {
+      "id": "l03_e02",
+      "type": "listening_choice",
+      "promptVi": "Nghe và chọn đúng từ 'Công ty':",
+      "promptKr": "회사",
+      "options": ["회사", "회의", "휴가", "화사"],
+      "answer": "회사",
+      "explanationVi": "회 (ㅎ+ㅚ) + 사 (ㅅ+ㅏ) = 회사 (công ty)."
+    },
+    {
+      "id": "l03_e03",
+      "type": "multiple_choice",
+      "promptVi": "Chữ '회의' (cuộc họp) trong giao tiếp tự nhiên được phát âm phổ biến là gì?",
+      "options": ["[회아]", "[회이]", "[후이]", "[허이]"],
+      "answer": "[회이]",
+      "explanationVi": "Khi '의' không nằm ở âm tiết đầu tiên, nó được phép và rất hay đọc thành [이]."
+    },
+    {
+      "id": "l03_e04",
+      "type": "syllable_build",
+      "promptVi": "Ghép nguyên âm đôi ㅘ với phụ âm ㄱ trong từ '사과' (xin lỗi):",
+      "options": ["사과", "사궈", "사괴", "사귀"],
+      "answer": "사과",
+      "explanationVi": "ㄱ + ㅘ (ㅗ+ㅏ) = 과 → 사과 (xin lỗi / quả táo)."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "pronunciation_l03",
+    "mode": "pronunciation_coach",
+    "goalVi": "Phân biệt chuẩn xác bộ 3 phụ âm (가/카/까, 바/파/빠, 자/차/짜) và đọc rõ từ 회사, 회의, 커피."
+  },
+  "summaryChecklist": [
+    "Thuộc đủ 40 ký tự Hangul (21 nguyên âm + 19 phụ âm).",
+    "Phát âm tách bạch được 3 nhóm Thường – Bật hơi – Căng.",
+    "Đọc đúng các từ khóa công sở: 회사, 회의, 커피, 휴가, 사과."
+  ]
+}

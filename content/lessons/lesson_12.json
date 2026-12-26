@@ -1,0 +1,111 @@
+{
+  "id": "lesson_12",
+  "lessonNumber": 12,
+  "stageId": "stage_3_operations",
+  "stageTitle": "Chặng 3: Xử lý nghiệp vụ hằng ngày",
+  "type": "office_topic",
+  "accessTier": "pro",
+  "titleVi": "Báo cáo kết quả & Kế hoạch làm việc",
+  "titleKr": "업무 결과와 계획",
+  "estimatedMinutes": 22,
+  "specialModules": ["report_template"],
+  "objectives": [
+    "Báo cáo ngắn gọn theo chuẩn công ty Hàn Quốc (Kết luận trước — Chi tiết sau / 두괄식 보고).",
+    "Phân biệt trạng thái tiến độ công việc: 완료 (hoàn thành), 진행 중 (đang tiến hành), 예정 (dự kiến), 지연 (bị chậm).",
+    "Trình bày kế hoạch tuần tới bằng cấu trúc '-(으)ㄹ 예정입니다' và '-(으)려고 합니다'."
+  ],
+  "vocabulary": [
+    { "id": "l12_v01", "korean": "보고드리다", "pronunciation": "[보고드리다]", "romanization": "bo-go-deu-ri-da", "meaningVi": "Báo cáo lên (kính ngữ)", "category": "Báo cáo", "politeness": "honorific", "exampleKr": "주간 업무 결과를 보고드리겠습니다.", "exampleVi": "Em xin báo cáo kết quả công việc tuần ạ.", "audioKey": "l12_v01" },
+    { "id": "l12_v02", "korean": "완료되다", "pronunciation": "[왈료되다]", "romanization": "wal-lyo-doe-da", "meaningVi": "Được hoàn thành", "category": "Tiến độ", "politeness": "neutral", "exampleKr": "1차 검토가 완료되었습니다.", "exampleVi": "Đợt rà soát lần 1 đã hoàn thành ạ.", "audioKey": "l12_v02" },
+    { "id": "l12_v03", "korean": "진행 중", "pronunciation": "[진행 중]", "romanization": "jin-haeng jung", "meaningVi": "Đang tiến hành", "category": "Tiến độ", "politeness": "neutral", "exampleKr": "현재 디자인 수정이 진행 중입니다.", "exampleVi": "Hiện tại việc sửa thiết kế đang được tiến hành.", "audioKey": "l12_v03" },
+    { "id": "l12_v04", "korean": "지연되다", "pronunciation": "[지연되다]", "romanization": "ji-yeon-doe-da", "meaningVi": "Bị chậm trễ tiến độ", "category": "Tiến độ", "politeness": "neutral", "exampleKr": "납품이 이틀 정도 지연될 것 같습니다.", "exampleVi": "Có vẻ việc giao hàng sẽ chậm khoảng 2 ngày ạ.", "audioKey": "l12_v04" },
+    { "id": "l12_v05", "korean": "목표 / 달성하다", "pronunciation": "[목표 / 달썽하다]", "romanization": "mok-pyo / dal-sseong-ha-da", "meaningVi": "Mục tiêu / Đạt được mục tiêu", "category": "Kết quả", "politeness": "neutral", "exampleKr": "이번 달 매출 목표를 달성했습니다.", "exampleVi": "Tháng này đã đạt mục tiêu doanh số ạ.", "audioKey": "l12_v05" },
+    { "id": "l12_v06", "korean": "검토하다", "pronunciation": "[검토하다]", "romanization": "geom-to-ha-da", "meaningVi": "Xem xét, rà soát kỹ", "category": "Nghiệp vụ", "politeness": "neutral", "exampleKr": "계약서를 검토해 주시기 바랍니다.", "exampleVi": "Xin vui lòng rà soát hợp đồng ạ.", "audioKey": "l12_v06" },
+    { "id": "l12_v07", "korean": "수정하다 / 보완하다", "pronunciation": "[수정하다 / 보와나다]", "romanization": "su-jeong-ha-da / bo-wan-ha-da", "meaningVi": "Chỉnh sửa / Bổ sung hoàn thiện", "category": "Nghiệp vụ", "politeness": "neutral", "exampleKr": "부족한 부분을 보완하겠습니다.", "exampleVi": "Em sẽ bổ sung phần còn thiếu ạ.", "audioKey": "l12_v07" },
+    { "id": "l12_v08", "korean": "공유하다", "pronunciation": "[공유하다]", "romanization": "gong-yu-ha-da", "meaningVi": "Chia sẻ (thông tin/file)", "category": "Phối hợp", "politeness": "neutral", "exampleKr": "결과를 팀원들과 공유했습니다.", "exampleVi": "Em đã chia sẻ kết quả với các thành viên nhóm.", "audioKey": "l12_v08" },
+    { "id": "l12_v09", "korean": "예산", "pronunciation": "[예산]", "romanization": "ye-san", "meaningVi": "Ngân sách", "category": "Kế hoạch", "politeness": "neutral", "exampleKr": "예산 범위 안에서 진행합니다.", "exampleVi": "Tiến hành trong phạm vi ngân sách.", "audioKey": "l12_v09" },
+    { "id": "l12_v10", "korean": "중간 보고", "pronunciation": "[중간 보고]", "romanization": "jung-gan bo-go", "meaningVi": "Báo cáo giữa kỳ / Báo cáo giữa chừng", "category": "Báo cáo", "politeness": "neutral", "exampleKr": "수요일에 중간 보고를 드리겠습니다.", "exampleVi": "Thứ Tư em sẽ gửi báo cáo giữa chừng ạ.", "audioKey": "l12_v10" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l12_g01",
+      "pattern": "V-(으)ㄹ 예정입니다 / V-(으)ㄹ 계획입니다",
+      "titleVi": "Nêu kế hoạch công việc dự kiến một cách chuyên nghiệp",
+      "explanationVi": "Dùng trong báo cáo hoặc họp nhóm để nói về đầu việc đã lên lịch chắc chắn. Trang trọng và khách quan hơn hẳn '-을 거예요'.",
+      "usageTip": "Dùng với mốc thời gian rõ ràng (내일 오전까지, 다음 주 월요일에) để tạo sự tin tưởng với sếp Hàn.",
+      "examples": [
+        { "korean": "내일 오전까지 최종본을 제출할 예정입니다.", "pronunciation": "[내일 오전까지 최종보늘 제출할 예정임니다]", "vietnamese": "Dự kiến em sẽ nộp bản cuối trước sáng mai ạ." },
+        { "korean": "다음 주부터 신규 캠페인을 시작할 계획입니다.", "pronunciation": "[다음 주부터 신규 캠페이늘 시작할 계획임니다]", "vietnamese": "Kế hoạch là từ tuần sau sẽ bắt đầu chiến dịch mới ạ." }
+      ]
+    },
+    {
+      "id": "l12_g02",
+      "pattern": "N은/는 완료되었고, N은/는 진행 중입니다",
+      "titleVi": "Mẫu câu báo cáo tiến độ đối chiếu 2 vế",
+      "explanationVi": "Cấu trúc kinh điển khi báo cáo tuần (주간 보고): tách rạch ròi việc ĐÃ XONG (완료되다) và việc ĐANG LÀM (진행 중이다).",
+      "usageTip": "Có thể thêm tỷ lệ % cụ thể: '현재 80% 정도 진행되었습니다' (Hiện đã hoàn thành khoảng 80%).",
+      "examples": [
+        { "korean": "시장 조사는 완료되었고, 보고서 작성은 진행 중입니다.", "pronunciation": "[시장 조사는 왈료되어꼬, 보고서 작썽은 진행 중임니다]", "vietnamese": "Khảo sát thị trường đã xong, còn viết báo cáo đang tiến hành ạ." },
+        { "korean": "샘플 테스트는 90% 완료되었습니다.", "pronunciation": "[샘플 테스트는 구십 퍼센트 왈료되어씀니다]", "vietnamese": "Thử nghiệm mẫu đã hoàn thành 90% ạ." }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Báo cáo tiến độ dự án đầu tuần với Trưởng nhóm",
+    "contextVi": "Chiến báo cáo nhanh kết quả tuần trước và kế hoạch tuần này cho Trưởng nhóm Park.",
+    "lines": [
+      { "speaker": "박 팀장님", "role": "Trưởng nhóm", "korean": "치엔 씨, 지난주 맡은 고객 설문 조사 결과 나왔어요?", "pronunciation": "[치엔 씨, 지난주 마튼 고객 썰문 조사 결과 나와써요]", "vietnamese": "Chiến à, kết quả khảo sát khách hàng giao tuần trước có chưa?", "audioKey": "l12_d01" },
+      { "speaker": "치엔", "role": "Nhân viên", "korean": "네, 팀장님. 결론부터 보고드리면 목표 응답 수 200건을 달성했습니다.", "pronunciation": "[네, 팀장님. 결론부터 보고드리면 목표 응답 쑤 이백꺼늘 달썽핻씀니다]", "vietnamese": "Vâng ạ, báo cáo kết luận trước là đã đạt mục tiêu 200 phản hồi ạ.", "audioKey": "l12_d02" },
+      { "speaker": "박 팀장님", "role": "Trưởng nhóm", "korean": "수고했어요! 분석 보고서는 언제쯤 볼 수 있을까요?", "pronunciation": "[수고해써요! 분석 보고서는 언제쯤 볼 쑤 이쓸까요]", "vietnamese": "Làm tốt lắm! Khoảng khi nào anh xem được báo cáo phân tích nhỉ?", "audioKey": "l12_d03" },
+      { "speaker": "치엔", "role": "Nhân viên", "korean": "현재 데이터 정리 중이며, 내일 오후 3시까지 메일로 공유해 드릴 예정입니다.", "pronunciation": "[현재 데이터 정리 중이며, 내일 오후 세 시까지 메일로 공유해 드릴 예정임니다]", "vietnamese": "Hiện em đang tổng hợp dữ liệu, dự kiến sẽ chia sẻ qua email trước 3 giờ chiều mai ạ.", "audioKey": "l12_d04" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Nguyên tắc '두괄식 보고' (Nói kết luận trước)",
+    "content": "Sếp Hàn cực kỳ đánh giá cao nhân viên mở đầu bằng '결론부터 말씀드리면...' (Nói kết luận trước thì...) rồi mới giải thích lý do và tiến độ. Đặc biệt, luôn chủ động làm '중간 보고' (báo cáo giữa chừng) thay vì đợi đến sát deadline mới báo."
+  },
+  "exercises": [
+    {
+      "id": "l12_e01",
+      "type": "multiple_choice",
+      "promptVi": "Cụm từ '결론부터 보고드리면' có nghĩa là gì?",
+      "options": ["Xin lỗi vì đến muộn", "Báo cáo từ kết luận trước thì...", "Cảm ơn đã lắng nghe", "Hẹn gặp vào tuần sau"],
+      "answer": "Báo cáo từ kết luận trước thì...",
+      "explanationVi": "결론 (kết luận) + 부터 (từ) + 보고드리다 (báo cáo) = Mở đầu trực tiếp vào kết quả chính."
+    },
+    {
+      "id": "l12_e02",
+      "type": "fill_blank",
+      "promptVi": "Điền từ chỉ trạng thái tiến độ: '계약서 검토는 ___되었고, 서명만 남았습니다.' (Đã hoàn thành)",
+      "options": ["완료", "지연", "예산", "목표"],
+      "answer": "완료",
+      "explanationVi": "완료되다 = được hoàn thành."
+    },
+    {
+      "id": "l12_e03",
+      "type": "multiple_choice",
+      "promptVi": "Cách diễn đạt kế hoạch trang trọng nhất khi báo cáo với cấp trên là gì?",
+      "options": ["내일 할게.", "내일 할 거야.", "내일 완료할 예정입니다.", "내일 해요."],
+      "answer": "내일 완료할 예정입니다.",
+      "explanationVi": "'-(으)ㄹ 예정입니다' là đuôi báo cáo kế hoạch chuẩn mực, chuyên nghiệp nhất nơi công sở."
+    },
+    {
+      "id": "l12_e04",
+      "type": "sentence_order",
+      "promptVi": "Sắp xếp thành câu: 'Dự kiến sẽ chia sẻ qua email trước chiều mai ạ.'",
+      "options": ["메일로", "내일 오후까지", "공유해 드릴 예정입니다."],
+      "answer": "내일 오후까지 메일로 공유해 드릴 예정입니다.",
+      "explanationVi": "Thời gian (내일 오후까지) → Phương tiện (메일로) → Hành động dự kiến (공유해 드릴 예정입니다)."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "roleplay_l12_weekly_report",
+    "mode": "roleplay_chat",
+    "goalVi": "Báo cáo miệng tiến độ tuần theo nguyên tắc nói kết luận trước cho AI Trưởng nhóm, gồm 1 việc đã xong, 1 việc đang làm và 1 việc có nguy cơ chậm nhẹ."
+  },
+  "summaryChecklist": [
+    "Nắm vững 4 trạng thái tiến độ: 완료되다, 진행 중이다, 예정입니다, 지연되다.",
+    "Báo cáo ngắn gọn theo chuẩn 두괄식 (Kết luận → Chi tiết → Kế hoạch tiếp theo).",
+    "Chủ động hẹn thời điểm báo cáo tiếp theo rõ ràng."
+  ]
+}

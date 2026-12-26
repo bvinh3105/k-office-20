@@ -1,0 +1,110 @@
+{
+  "id": "lesson_02",
+  "lessonNumber": 2,
+  "stageId": "stage_1_hangul",
+  "stageTitle": "Chặng 1: Nền tảng Hangul (Nhập môn)",
+  "type": "hangul_foundation",
+  "accessTier": "free",
+  "titleVi": "Ghép âm cơ bản, đọc từ",
+  "titleKr": "기본 음절 조합과 단어 읽기",
+  "estimatedMinutes": 18,
+  "specialModules": ["syllable_builder", "stroke_canvas"],
+  "objectives": [
+    "Ghép thành thạo toàn bộ ma trận 9 phụ âm cơ bản x 10 nguyên âm cơ bản.",
+    "Nắm quy tắc biến đổi âm mềm của ㄱ, ㄷ, ㅂ, ㅈ khi nằm ở giữa từ (giữa hai nguyên âm).",
+    "Đọc trôi chảy các từ vựng văn phòng và đời sống không có phụ âm cuối."
+  ],
+  "phoneticsNote": {
+    "title": "Quy tắc Hữu thanh hóa (Âm đầu từ vs Âm giữa từ)",
+    "explanation": "4 phụ âm ㄱ, ㄷ, ㅂ, ㅈ khi đứng ĐẦU từ nghe hơi vô thanh (nhẹ như k, t, p, ch không bật hơi), nhưng khi đứng GIỮA hai nguyên âm sẽ mềm ra thành âm hữu thanh (g, d, b, j).",
+    "rules": [
+      { "written": "고기", "pronounced": "[고기]", "romanization": "ko-gi", "meaningVi": "Thịt", "tip": "Chữ ㄱ đầu nghe hơi giống 'k' nhẹ, chữ ㄱ thứ hai mềm thành 'g'." },
+      { "written": "바보", "pronounced": "[바보]", "romanization": "pa-bo", "meaningVi": "Ngốc nghếch", "tip": "ㅂ đầu nhẹ như 'p' không bật hơi, ㅂ giữa mềm thành 'b'." },
+      { "written": "지도", "pronounced": "[지도]", "romanization": "chi-do", "meaningVi": "Bản đồ", "tip": "ㄷ giữa mềm thành 'd' nhẹ." },
+      { "written": "시계", "pronounced": "[시계]", "romanization": "si-gye", "meaningVi": "Đồng hồ", "tip": "ㅅ đi với ㅣ, ㅑ, ㅕ, ㅛ, ㅠ đọc mềm giống 'sh' nhẹ (shi)." }
+    ]
+  },
+  "vocabulary": [
+    { "id": "l02_v01", "korean": "서류", "pronunciation": "[서류]", "romanization": "seo-ryu", "meaningVi": "Tài liệu, hồ sơ", "category": "Công sở cơ bản", "politeness": "neutral", "exampleKr": "서류를 보세요.", "exampleVi": "Hãy xem tài liệu.", "audioKey": "l02_v01" },
+    { "id": "l02_v02", "korean": "비서", "pronunciation": "[비서]", "romanization": "bi-seo", "meaningVi": "Thư ký", "category": "Công sở cơ bản", "politeness": "neutral", "exampleKr": "김 비서", "exampleVi": "Thư ký Kim", "audioKey": "l02_v02" },
+    { "id": "l02_v03", "korean": "지도", "pronunciation": "[지도]", "romanization": "ji-do", "meaningVi": "Bản đồ / sự chỉ đạo", "category": "Đời sống & Công sở", "politeness": "neutral", "exampleKr": "회사 지도", "exampleVi": "Bản đồ công ty", "audioKey": "l02_v03" },
+    { "id": "l02_v04", "korean": "구두", "pronunciation": "[구두]", "romanization": "gu-du", "meaningVi": "Giày tây (giày da công sở)", "category": "Công sở cơ bản", "politeness": "neutral", "exampleKr": "검은 구두", "exampleVi": "Giày tây màu đen", "audioKey": "l02_v04" },
+    { "id": "l02_v05", "korean": "소파", "pronunciation": "[소파]", "romanization": "so-pa", "meaningVi": "Ghế sofa (phòng tiếp khách)", "category": "Văn phòng", "politeness": "neutral", "exampleKr": "소파에 앉아요.", "exampleVi": "Ngồi lên ghế sofa.", "audioKey": "l02_v05" },
+    { "id": "l02_v06", "korean": "버스", "pronunciation": "[버스]", "romanization": "beo-seu", "meaningVi": "Xe buýt", "category": "Đi làm", "politeness": "neutral", "exampleKr": "버스로 출근해요.", "exampleVi": "Đi làm bằng xe buýt.", "audioKey": "l02_v06" },
+    { "id": "l02_v07", "korean": "어머니", "pronunciation": "[어머니]", "romanization": "eo-meo-ni", "meaningVi": "Mẹ", "category": "Từ 3 âm tiết", "politeness": "neutral", "exampleKr": "어머니께 전화해요.", "exampleVi": "Gọi điện cho mẹ.", "audioKey": "l02_v07" },
+    { "id": "l02_v08", "korean": "라디오", "pronunciation": "[라디오]", "romanization": "ra-di-o", "meaningVi": "Đài radio", "category": "Từ mượn 3 âm tiết", "politeness": "neutral", "exampleKr": "라디오 뉴스", "exampleVi": "Tin tức radio", "audioKey": "l02_v08" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l02_g01",
+      "pattern": "Nhận diện từ mượn tiếng Anh trong tiếng Hàn công sở",
+      "titleVi": "Đọc nhanh từ ngoại lai (외래어)",
+      "explanationVi": "Môi trường công sở Hàn dùng rất nhiều từ mượn tiếng Anh được phiên âm sang Hangul theo từng âm tiết mở (thêm ㅡ sau phụ âm đứng một mình). Nhận diện quy tắc này giúp bạn đoán nghĩa cực nhanh.",
+      "usageTip": "Âm kết thúc bằng phụ âm tiếng Anh thường được gắn thêm 'ㅡ' như bus → 버스, note → 노트.",
+      "examples": [
+        { "korean": "버스 (bus)", "pronunciation": "[버스]", "vietnamese": "Xe buýt" },
+        { "korean": "뉴스 (news)", "pronunciation": "[뉴스]", "vietnamese": "Tin tức" },
+        { "korean": "서비스 (service)", "pronunciation": "[서비스]", "vietnamese": "Dịch vụ" }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Luyện đọc từ 2–3 âm tiết có nhịp điệu",
+    "contextVi": "Tập đọc trôi chảy các từ thường gặp khi bắt đầu đi làm tại công ty Hàn.",
+    "lines": [
+      { "speaker": "선생님", "role": "Giảng viên", "korean": "서류, 비서, 지도, 구두", "pronunciation": "[서류, 비서, 지도, 구두]", "vietnamese": "Tài liệu, thư ký, bản đồ, giày tây.", "audioKey": "l02_d01" },
+      { "speaker": "학습자", "role": "Học viên", "korean": "서류, 비서, 지도, 구두", "pronunciation": "[서류, 비서, 지도, 구두]", "vietnamese": "Đọc liền mạch từng từ, không ngắt quãng giữa 2 âm tiết.", "audioKey": "l02_d02" },
+      { "speaker": "선생님", "role": "Giảng viên", "korean": "버스, 뉴스, 서비스, 라디오", "pronunciation": "[버스, 뉴스, 서비스, 라디오]", "vietnamese": "Xe buýt, tin tức, dịch vụ, radio.", "audioKey": "l02_d03" },
+      { "speaker": "학습자", "role": "Học viên", "korean": "비서가 서류를 봅니다.", "pronunciation": "[비서가 서류를 봄니다]", "vietnamese": "Thư ký xem tài liệu.", "audioKey": "l02_d04" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Từ mượn tiếng Anh kiểu Hàn (Konglish)",
+    "content": "Trong công ty Hàn, nhiều từ đọc như tiếng Anh nhưng mang nghĩa hơi khác (VD: '서비스' ở nhà hàng thường là món tặng miễn phí, còn '노트북' là máy tính xách tay laptop)."
+  },
+  "exercises": [
+    {
+      "id": "l02_e01",
+      "type": "syllable_build",
+      "promptVi": "Ghép các âm tiết để tạo thành từ '서류' (Tài liệu):",
+      "options": ["서류", "소류", "사류", "수류"],
+      "answer": "서류",
+      "explanationVi": "ㅅ+ㅓ = 서, ㄹ+ㅠ = 류 → 서류 (tài liệu, hồ sơ)."
+    },
+    {
+      "id": "l02_e02",
+      "type": "listening_choice",
+      "promptVi": "Nghe và chọn từ mang nghĩa 'Thư ký':",
+      "promptKr": "비서",
+      "options": ["비서", "버스", "비누", "보서"],
+      "answer": "비서",
+      "explanationVi": "비 (bi) + 서 (seo) = 비서 (thư ký)."
+    },
+    {
+      "id": "l02_e03",
+      "type": "multiple_choice",
+      "promptVi": "Từ ngoại lai '서비스' tương ứng với từ tiếng Anh nào?",
+      "options": ["Server", "Service", "Survey", "Surface"],
+      "answer": "Service",
+      "explanationVi": "서 (ser) + 비 (vi) + 스 (ce) = Service (dịch vụ)."
+    },
+    {
+      "id": "l02_e04",
+      "type": "multiple_choice",
+      "promptVi": "Trong từ '시계', chữ '시' nên phát âm như thế nào cho tự nhiên?",
+      "options": ["Đọc cứng như 'xư'", "Đọc mềm gần giống 'shi' nhẹ", "Đọc như 'ch'", "Đọc câm"],
+      "answer": "Đọc mềm gần giống 'shi' nhẹ",
+      "explanationVi": "Khi phụ âm ㅅ đứng trước nguyên âm ㅣ (hoặc ㅑ, ㅕ, ㅛ, ㅠ), âm nghe mềm giống 'sh' nhẹ."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "pronunciation_l02",
+    "mode": "pronunciation_coach",
+    "goalVi": "Luyện đọc trơn tru 8 từ 2–3 âm tiết và kiểm soát độ mềm của ㄱ, ㄷ, ㅂ, ㅈ ở giữa từ."
+  },
+  "summaryChecklist": [
+    "Ghép được bất kỳ âm tiết mở nào trong bảng 9 phụ âm x 10 nguyên âm.",
+    "Đọc đúng các từ công sở đầu tiên: 서류, 비서, 구두, 버스, 서비스.",
+    "Phát âm mềm tự nhiên khi ㅅ đứng trước ㅣ."
+  ]
+}
