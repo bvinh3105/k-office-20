@@ -1,0 +1,121 @@
+{
+  "id": "lesson_01",
+  "lessonNumber": 1,
+  "stageId": "stage_1_hangul",
+  "stageTitle": "Chặng 1: Nền tảng Hangul (Nhập môn)",
+  "type": "hangul_foundation",
+  "accessTier": "free",
+  "titleVi": "Nguyên âm, phụ âm cơ bản",
+  "titleKr": "기본 모음과 자음",
+  "estimatedMinutes": 18,
+  "specialModules": ["hangul_chart", "stroke_canvas"],
+  "objectives": [
+    "Nhận diện và phát âm chuẩn 10 nguyên âm cơ bản (ㅏ, ㅑ, ㅓ, ㅕ, ㅗ, ㅛ, ㅜ, ㅠ, ㅡ, ㅣ).",
+    "Nhận diện 9 phụ âm cơ bản đầu tiên (ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅅ, ㅇ, ㅈ) và cách đặt lưỡi.",
+    "Hiểu vai trò của phụ âm câm ㅇ khi đứng đầu âm tiết để tạo nguyên âm đứng độc lập."
+  ],
+  "phoneticsNote": {
+    "title": "Hệ thống 10 nguyên âm & 9 phụ âm cơ bản",
+    "explanation": "Chữ Hangul được thiết kế mô phỏng hình dáng cơ quan phát âm (lưỡi, môi, cổ họng). Nguyên âm luôn cần một phụ âm đi kèm; khi đứng một mình, ta đặt phụ âm câm ㅇ ở bên trái (nguyên âm đứng) hoặc phía trên (nguyên âm nằm).",
+    "rules": [
+      { "written": "아 / 야", "pronounced": "[아 / 야]", "romanization": "a / ya", "meaningVi": "Nguyên âm mở rộng miệng (a / ia)", "tip": "Thêm 1 nét ngang ngắn ở giữa sẽ thêm âm 'i/y' phía trước." },
+      { "written": "어 / 여", "pronounced": "[어 / 여]", "romanization": "eo / yeo", "meaningVi": "Âm 'ơ' mở miệng thoáng hơn tiếng Việt", "tip": "Thả lỏng hàm dưới, không chu môi như âm ô." },
+      { "written": "오 / 요", "pronounced": "[오 / 요]", "romanization": "o / yo", "meaningVi": "Âm 'ô' tròn môi rõ ràng", "tip": "Chu môi nhỏ và tròn ngay từ đầu âm." },
+      { "written": "우 / 유", "pronounced": "[우 / 유]", "romanization": "u / yu", "meaningVi": "Âm 'u' tròn môi", "tip": "Giống 'u / iu' tiếng Việt." },
+      { "written": "으 / 이", "pronounced": "[으 / 이]", "romanization": "eu / i", "meaningVi": "Âm 'ư' kéo ngang khóe miệng / âm 'i'", "tip": "Với ㅡ, không chu môi, giữ môi dẹt ngang." }
+    ]
+  },
+  "vocabulary": [
+    { "id": "l01_v01", "korean": "아이", "pronunciation": "[아이]", "romanization": "a-i", "meaningVi": "Em bé / trẻ em", "category": "Luyện nguyên âm", "politeness": "neutral", "exampleKr": "아이가 웃어요.", "exampleVi": "Em bé đang cười.", "audioKey": "l01_v01" },
+    { "id": "l01_v02", "korean": "우유", "pronunciation": "[우유]", "romanization": "u-yu", "meaningVi": "Sữa tươi", "category": "Luyện nguyên âm", "politeness": "neutral", "exampleKr": "우유를 마셔요.", "exampleVi": "Tôi uống sữa.", "audioKey": "l01_v02" },
+    { "id": "l01_v03", "korean": "오이", "pronunciation": "[오이]", "romanization": "o-i", "meaningVi": "Quả dưa chuột", "category": "Luyện nguyên âm", "politeness": "neutral", "exampleKr": "오이가 싱싱해요.", "exampleVi": "Dưa chuột rất tươi.", "audioKey": "l01_v03" },
+    { "id": "l01_v04", "korean": "가구", "pronunciation": "[가구]", "romanization": "ga-gu", "meaningVi": "Đồ nội thất", "category": "Luyện phụ âm ㄱ", "politeness": "neutral", "exampleKr": "사무실 가구", "exampleVi": "Đồ nội thất văn phòng", "audioKey": "l01_v04" },
+    { "id": "l01_v05", "korean": "나라", "pronunciation": "[나라]", "romanization": "na-ra", "meaningVi": "Đất nước", "category": "Luyện phụ âm ㄴ, ㄹ", "politeness": "neutral", "exampleKr": "우리 나라", "exampleVi": "Đất nước chúng tôi", "audioKey": "l01_v05" },
+    { "id": "l01_v06", "korean": "나무", "pronunciation": "[나무]", "romanization": "na-mu", "meaningVi": "Cái cây", "category": "Luyện phụ âm ㄴ, ㅁ", "politeness": "neutral", "exampleKr": "큰 나무", "exampleVi": "Cây lớn", "audioKey": "l01_v06" },
+    { "id": "l01_v07", "korean": "바다", "pronunciation": "[바다]", "romanization": "ba-da", "meaningVi": "Biển", "category": "Luyện phụ âm ㅂ, ㄷ", "politeness": "neutral", "exampleKr": "바다가 넓어요.", "exampleVi": "Biển rất rộng.", "audioKey": "l01_v07" },
+    { "id": "l01_v08", "korean": "사자", "pronunciation": "[사자]", "romanization": "sa-ja", "meaningVi": "Sư tử", "category": "Luyện phụ âm ㅅ, ㅈ", "politeness": "neutral", "exampleKr": "사자가 달아요.", "exampleVi": "Sư tử chạy.", "audioKey": "l01_v08" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l01_g01",
+      "pattern": "Quy tắc viết nét chuẩn (Từ trái sang phải, từ trên xuống dưới)",
+      "titleVi": "Thứ tự viết Hangul chuẩn mực",
+      "explanationVi": "Mọi chữ Hangul đều được viết theo 2 nguyên tắc vàng: nét ngang viết từ trái sang phải, nét dọc viết từ trên xuống dưới. Viết đúng nét giúp nhận diện chữ viết tay của đồng nghiệp Hàn dễ dàng hơn.",
+      "usageTip": "Chữ ㅇ viết một vòng tròn ngược chiều kim đồng hồ bắt đầu từ đỉnh 12 giờ.",
+      "examples": [
+        { "korean": "ㅏ = ㅣ + ngắn sang phải", "pronunciation": "[아]", "vietnamese": "Viết nét dọc trước, nét ngang ngắn sau." },
+        { "korean": "ㄱ = ngang sang phải rồi kéo thẳng xuống", "pronunciation": "[기역]", "vietnamese": "Chỉ dùng 1 nét liền duy nhất." }
+      ]
+    },
+    {
+      "id": "l01_g02",
+      "pattern": "Vị trí đặt nguyên âm đứng vs nguyên âm nằm",
+      "titleVi": "Khối âm tiết 2 thành phần (Phụ âm + Nguyên âm)",
+      "explanationVi": "Nguyên âm có trục dọc (ㅏ, ㅑ, ㅓ, ㅕ, ㅣ) đứng BÊN PHẢI phụ âm đầu (VD: 가, 나). Nguyên âm có trục ngang (ㅗ, ㅛ, ㅜ, ㅠ, ㅡ) đứng BÊN DƯỚI phụ âm đầu (VD: 고, 누).",
+      "usageTip": "Nhìn hướng nét dài nhất của nguyên âm để biết đặt bên phải hay bên dưới.",
+      "examples": [
+        { "korean": "ㄱ + ㅏ = 가", "pronunciation": "[가]", "vietnamese": "Nguyên âm dọc đặt bên phải phụ âm." },
+        { "korean": "ㄱ + ㅗ = 고", "pronunciation": "[고]", "vietnamese": "Nguyên âm ngang đặt bên dưới phụ âm." }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Luyện đọc chuỗi âm tiết cơ bản cùng giảng viên",
+    "contextVi": "Luyện phản xạ đọc to theo hàng dọc & hàng ngang bảng ghép âm cơ bản.",
+    "lines": [
+      { "speaker": "선생님", "role": "Giảng viên", "korean": "가, 나, 다, 라, 마, 바, 사, 아, 자", "pronunciation": "[가 나 다 라 마 바 사 아 자]", "vietnamese": "Đọc nối 9 phụ âm cơ bản kết hợp nguyên âm ㅏ.", "audioKey": "l01_d01" },
+      { "speaker": "학습자", "role": "Học viên", "korean": "가, 나, 다, 라, 마, 바, 사, 아, 자", "pronunciation": "[가 나 다 라 마 바 사 아 자]", "vietnamese": "Lặp lại rõ ràng, giữ hơi nhẹ tự nhiên.", "audioKey": "l01_d02" },
+      { "speaker": "선생님", "role": "Giảng viên", "korean": "고, 노, 도, 로, 모, 보, 소, 오, 조", "pronunciation": "[고 노 도 로 모 보 소 오 조]", "vietnamese": "Đọc nối 9 phụ âm cơ bản kết hợp nguyên âm ㅗ.", "audioKey": "l01_d03" },
+      { "speaker": "학습자", "role": "Học viên", "korean": "우유, 오이, 나무, 바다, 가구", "pronunciation": "[우유, 오이, 나무, 바다, 가구]", "vietnamese": "Ghép thành từ 2 âm tiết hoàn chỉnh.", "audioKey": "l01_d04" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Hangul — Bảng chữ cái khoa học bậc nhất thế giới",
+    "content": "Hangul do Vua Sejong sáng tạo năm 1443 để mọi người dân đều có thể học đọc trong vài ngày. Nắm chắc Bài 1–6 là bạn đã đọc được 100% biển báo, tên phòng ban và tài liệu tiếng Hàn."
+  },
+  "exercises": [
+    {
+      "id": "l01_e01",
+      "type": "multiple_choice",
+      "promptVi": "Nguyên âm nào sau đây phát âm là 'ô' (tròn môi)?",
+      "options": ["ㅏ", "ㅓ", "ㅗ", "ㅜ"],
+      "answer": "ㅗ",
+      "explanationVi": "ㅗ có nét ngắn hướng lên trên, đọc là 'ô'. ㅜ có nét hướng xuống dưới, đọc là 'u'."
+    },
+    {
+      "id": "l01_e02",
+      "type": "syllable_build",
+      "promptVi": "Ghép phụ âm 'ㄴ' với nguyên âm 'ㅏ' để tạo thành âm tiết đúng:",
+      "options": ["나", "너", "노", "누"],
+      "answer": "나",
+      "explanationVi": "ㅏ là nguyên âm trục dọc nên đặt bên phải phụ âm ㄴ tạo thành 나."
+    },
+    {
+      "id": "l01_e03",
+      "type": "listening_choice",
+      "promptVi": "Nghe âm thanh và chọn từ đúng có nghĩa là 'Sữa tươi':",
+      "promptKr": "우유",
+      "options": ["오이", "아이", "우유", "여우"],
+      "answer": "우유",
+      "explanationVi": "우 (u) + 유 (yu) = 우유 (sữa tươi)."
+    },
+    {
+      "id": "l01_e04",
+      "type": "multiple_choice",
+      "promptVi": "Trong chữ '아', phụ âm 'ㅇ' có vai trò gì?",
+      "options": ["Đọc là âm 'ng'", "Là phụ âm câm để giữ vị trí đầu âm tiết", "Đọc là âm 'h'", "Kéo dài nguyên âm"],
+      "answer": "Là phụ âm câm để giữ vị trí đầu âm tiết",
+      "explanationVi": "Khi đứng đầu âm tiết, ㅇ không phát âm. Chỉ khi đứng cuối (Batchim - Bài 5) mới đọc là 'ng'."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "pronunciation_l01",
+    "mode": "pronunciation_coach",
+    "goalVi": "Đọc chuẩn 10 nguyên âm cơ bản và phân biệt rõ ㅓ (eo) với ㅗ (o)."
+  },
+  "summaryChecklist": [
+    "Đọc trôi chảy 10 nguyên âm cơ bản không cần nhìn phiên âm.",
+    "Phân biệt được vị trí đặt nguyên âm dọc (bên phải) và ngang (bên dưới).",
+    "Đọc thành thạo 8 từ vựng ghép 2 âm tiết đầu tiên."
+  ]
+}

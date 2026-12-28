@@ -1,0 +1,334 @@
+{
+  "version": "1.0.0",
+  "defaultModel": "gemini-4-hydrogen",
+  "fastHintModel": "gemini-3.5-flash-lite",
+  "sttModel": "gemini-3.5-transcribe",
+  "ttsModel": "gemini-3.8-flash-lite-tts",
+  "scenarios": [
+    {
+      "scenarioId": "pronunciation_l01",
+      "lessonId": "lesson_01",
+      "mode": "pronunciation_coach",
+      "accessTier": "free",
+      "titleVi": "Luyện phát âm 10 nguyên âm & từ cơ bản",
+      "targetPhrases": ["아이", "우유", "오이", "가구", "나무", "바다"],
+      "focusPointsVi": ["Phân biệt rõ ㅓ (mở miệng) với ㅗ (tròn môi)", "Giữ môi ngang khi đọc ㅡ"]
+    },
+    {
+      "scenarioId": "pronunciation_l02",
+      "lessonId": "lesson_02",
+      "mode": "pronunciation_coach",
+      "accessTier": "free",
+      "titleVi": "Luyện đọc từ 2–3 âm tiết văn phòng",
+      "targetPhrases": ["서류", "비서", "구두", "버스", "서비스", "지도"],
+      "focusPointsVi": ["Làm mềm phụ âm ㄱ, ㄷ, ㅂ, ㅈ ở giữa từ", "Đọc mềm 시 gần giống 'shi' nhẹ"]
+    },
+    {
+      "scenarioId": "pronunciation_l03",
+      "lessonId": "lesson_03",
+      "mode": "pronunciation_coach",
+      "accessTier": "free",
+      "titleVi": "Phân biệt Thường – Bật hơi – Căng",
+      "targetPhrases": ["가 / 카 / 까", "바 / 파 / 빠", "자 / 차 / 짜", "회사", "회의", "커피"],
+      "focusPointsVi": ["Bật luồng hơi rõ ở ㅋ, ㅌ, ㅍ, ㅊ", "Căng cổ họng không bật hơi ở ㄲ, ㄸ, ㅃ, ㅆ, ㅉ", "Đọc 회의 thành [회이] tự nhiên"]
+    },
+    {
+      "scenarioId": "pronunciation_l04",
+      "lessonId": "lesson_04",
+      "mode": "pronunciation_coach",
+      "accessTier": "free",
+      "titleVi": "Đọc mượt cụm danh từ chứa nguyên âm đôi",
+      "targetPhrases": ["부서", "대리", "과제", "회의 자료", "해외 이슈", "데이터"],
+      "focusPointsVi": ["Lướt liền mạch nguyên âm đôi ㅘ, ㅚ, ㅢ trong 1 nhịp", "Phân biệt rõ 비서 và 부서"]
+    },
+    {
+      "scenarioId": "pronunciation_l05",
+      "lessonId": "lesson_05",
+      "mode": "pronunciation_coach",
+      "accessTier": "free",
+      "titleVi": "Đóng âm chuẩn 7 Batchim đại diện",
+      "targetPhrases": ["한국", "사무실", "팀장", "명함", "메일", "출근", "없다"],
+      "focusPointsVi": ["Đọc rõ âm cuối ㄹ trong 사무실, 메일, 출근", "Khép hơi gọn với Batchim ㄱ, ㄷ, ㅂ"]
+    },
+    {
+      "scenarioId": "pronunciation_l06_gate",
+      "lessonId": "lesson_06",
+      "mode": "pronunciation_coach",
+      "accessTier": "free",
+      "isGateTest": true,
+      "passScore": 75,
+      "titleVi": "Gate Test Chặng 1: Đọc câu công sở có nối âm & mũi hóa",
+      "targetPhrases": [
+        "안녕하세요. 저는 신입 사원입니다.",
+        "한국어를 열심히 공부합니다.",
+        "오늘 업무 자료를 확인해 주세요.",
+        "감사합니다. 잘 부탁드립니다."
+      ],
+      "focusPointsVi": ["Nối âm 한국어를 [한구거를], 확인해 [화기내]", "Mũi hóa 입니다 [임니다], 업무 [엄무], 감사합니다 [감사함니다]"]
+    },
+    {
+      "scenarioId": "roleplay_l07_first_day",
+      "lessonId": "lesson_07",
+      "mode": "roleplay_chat",
+      "accessTier": "free",
+      "titleVi": "Ngày đầu đi làm: Ra mắt Trưởng nhóm Park",
+      "personaName": "박 팀장님",
+      "personaRole": "Trưởng nhóm Marketing (nam, 38 tuổi, thân thiện nhưng chuyên nghiệp)",
+      "voicePreset": "ko_male_warm_manager",
+      "expectedPoliteness": "하십시오체 (-습니다/-ㅂ니다)",
+      "openingLineKr": "어서 오세요! 오늘 처음 출근하셨죠? 팀원들 앞에서 간단히 자기소개 좀 해 주실래요?",
+      "openingLineVi": "Chào mừng bạn! Hôm nay là ngày đầu tiên đi làm phải không? Bạn giới thiệu bản thân ngắn gọn trước mọi người trong nhóm nhé?",
+      "completionCriteria": [
+        "Chào lần đầu lịch sự (처음 뵙겠습니다)",
+        "Giới thiệu được tên, bộ phận/mảng phụ trách",
+        "Kết thúc bằng câu thiện chí (잘 부탁드립니다)"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "scenarioId": "roleplay_l08_schedule",
+      "lessonId": "lesson_08",
+      "mode": "roleplay_chat",
+      "accessTier": "pro",
+      "titleVi": "Dời lịch họp & chốt Deadline với Trợ lý Kim",
+      "personaName": "김 대리님",
+      "personaRole": "Trợ lý trưởng phòng (nữ, 30 tuổi, nhanh nhẹn)",
+      "voicePreset": "ko_female_friendly_colleague",
+      "expectedPoliteness": "해요체 lịch sự",
+      "openingLineKr": "안녕하세요! 이번 주 수요일 오전 10시 회의 일정 괜찮으신가요?",
+      "openingLineVi": "Chào bạn! Lịch họp 10 giờ sáng thứ Tư tuần này bạn có tiện không?",
+      "completionCriteria": [
+        "Nói được lý do hoặc đề xuất đổi sang khung giờ khác (dùng đúng số Thuần/Hán Hàn)",
+        "Hỏi và xác nhận ngày/giờ 마감일 (deadline)"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "scenarioId": "roleplay_l09_office_tour",
+      "lessonId": "lesson_09",
+      "mode": "roleplay_chat",
+      "accessTier": "pro",
+      "titleVi": "Hỏi vị trí phòng họp & báo hết giấy in",
+      "personaName": "민지 씨",
+      "personaRole": "Nhân viên Phòng Hành chính (총무팀, nữ, 27 tuổi)",
+      "voicePreset": "ko_female_friendly_colleague",
+      "expectedPoliteness": "해요체 lịch sự",
+      "openingLineKr": "안녕하세요, 총무팀 민지입니다. 사무실 이용하시면서 필요한 거 있으세요?",
+      "openingLineVi": "Chào bạn, mình là Minji phòng Hành chính. Bạn có cần hỗ trợ gì khi sử dụng văn phòng không?",
+      "completionCriteria": [
+        "Hỏi được vị trí phòng họp hoặc máy in",
+        "Báo hết giấy in/văn phòng phẩm bằng '다 떨어졌어요' và cảm ơn"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "scenarioId": "roleplay_l10_daily_routine",
+      "lessonId": "lesson_10",
+      "mode": "roleplay_chat",
+      "accessTier": "pro",
+      "titleVi": "Trao đổi lịch công việc trong ngày & rủ ăn trưa",
+      "personaName": "수진 씨",
+      "personaRole": "Đồng nghiệp cùng nhóm (nữ, 28 tuổi)",
+      "voicePreset": "ko_female_friendly_colleague",
+      "expectedPoliteness": "해요체 thân mật lịch sự",
+      "openingLineKr": "오늘 아침부터 되게 바빠 보이네요! 지금 무슨 업무 하고 계세요?",
+      "openingLineVi": "Sáng giờ trông bạn bận rộn quá! Giờ bạn đang làm việc gì thế?",
+      "completionCriteria": [
+        "Mô tả việc đang làm bằng '-고 있어요'",
+        "Nói trình tự việc sáng/chiều bằng '-고' hoặc '-(으)ㄴ 후에'",
+        "Trả lời lời mời ăn trưa hoặc hỏi chuyện tan làm/야근"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "scenarioId": "roleplay_l11_honorifics_boss",
+      "lessonId": "lesson_11",
+      "mode": "roleplay_chat",
+      "accessTier": "pro",
+      "titleVi": "Thử thách Kính ngữ: Báo cáo với Trưởng bộ phận Lee",
+      "personaName": "이 부장님",
+      "personaRole": "Trưởng bộ phận (nam, 48 tuổi, nghiêm túc, rất chú trọng lễ nghi)",
+      "voicePreset": "ko_male_strict_director",
+      "expectedPoliteness": "하십시오체 + kính ngữ chủ thể -(으)시- & khiêm nhường 드리다/여쭙다",
+      "openingLineKr": "네, 들어오세요. 어제 내가 지시한 기획안 건으로 왔어요?",
+      "openingLineVi": "Ừ, vào đi. Em tới về vụ bản kế hoạch hôm qua tôi giao à?",
+      "completionCriteria": [
+        "Dùng đúng kính ngữ khi nhắc lời sếp (말씀하신) và hành động gửi sếp (보내 드리다)",
+        "Hỏi xác nhận bằng 여쭤봐도 될까요 / 확인하셨습니까",
+        "Không mắc lỗi tự gắn -(으)시- vào bản thân"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "scenarioId": "roleplay_l12_weekly_report",
+      "lessonId": "lesson_12",
+      "mode": "roleplay_chat",
+      "accessTier": "pro",
+      "titleVi": "Báo cáo tiến độ tuần chuẩn 'Kết luận trước'",
+      "personaName": "박 팀장님",
+      "personaRole": "Trưởng nhóm (nam, 38 tuổi, thích nghe báo cáo súc tích)",
+      "voicePreset": "ko_male_warm_manager",
+      "expectedPoliteness": "하십시오체",
+      "openingLineKr": "주간 보고 시작합시다. 이번 주 담당 업무 진행 상황부터 간단히 보고해 주세요.",
+      "openingLineVi": "Mình bắt đầu báo cáo tuần nhé. Em báo cáo ngắn gọn tiến độ việc phụ trách tuần này trước đi.",
+      "completionCriteria": [
+        "Mở đầu rõ ràng kết quả chính (완료되었고 / 진행 중입니다)",
+        "Nêu mốc kế hoạch sắp tới bằng '-(으)ㄹ 예정입니다'",
+        "Trả lời rõ ràng câu hỏi truy vấn thêm của trưởng nhóm"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "scenarioId": "phone_l13_client_call",
+      "lessonId": "lesson_13",
+      "mode": "phone_roleplay",
+      "accessTier": "pro",
+      "hideTranscriptByDefault": true,
+      "titleVi": "Cuộc gọi giả lập: Đối tác tìm Trưởng nhóm đang họp",
+      "personaName": "정 과장님",
+      "personaRole": "Trưởng phòng đối tác Hanbit (nam, 40 tuổi, nói khá nhanh qua điện thoại)",
+      "voicePreset": "ko_male_business_client",
+      "expectedPoliteness": "하십시오체 đối ngoại",
+      "openingLineKr": "(전화벨 따르릉...) 여보세요, 거기 코리아테크 마케팅팀 맞죠? 한빛물산 정 과장인데 박 팀장님 좀 바꿔 주세요.",
+      "openingLineVi": "(Chuông reo...) Alo, đó là team Marketing KoreaTech phải không? Tôi là trưởng phòng Jung bên Hanbit, chuyển máy cho trưởng nhóm Park giúp tôi.",
+      "completionCriteria": [
+        "Nhấc máy xưng tên công ty + bộ phận + tên mình",
+        "Báo khéo trưởng nhóm đang họp (회의 중이십니다)",
+        "Hỏi ghi lời nhắn & nhắc lại xác nhận tên, nội dung, hứa chuyển lời bằng '-(으)시는 대로 전해 드리겠습니다'"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "scenarioId": "roleplay_l14_leave_request",
+      "lessonId": "lesson_14",
+      "mode": "roleplay_chat",
+      "accessTier": "pro",
+      "titleVi": "Xin nghỉ phép & trình kế hoạch bàn giao công việc",
+      "personaName": "박 팀장님",
+      "personaRole": "Trưởng nhóm (nam, 38 tuổi)",
+      "voicePreset": "ko_male_warm_manager",
+      "expectedPoliteness": "하십시오체 / 해요체 lịch sự",
+      "openingLineKr": "잠깐 얘기하자고 했죠? 무슨 일이에요?",
+      "openingLineVi": "Em bảo muốn nói chuyện chút đúng không? Có việc gì thế?",
+      "completionCriteria": [
+        "Xin nghỉ phép (연차 hoặc 반차) bằng '-아/어도 될까요?'",
+        "Nêu rõ kế hoạch hoàn thành việc gấp và người nhận bàn giao (인수인계)",
+        "Xác nhận sẽ trình duyệt (결재) trên hệ thống"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "scenarioId": "roleplay_l15_crisis_apology",
+      "lessonId": "lesson_15",
+      "mode": "roleplay_chat",
+      "accessTier": "pro",
+      "titleVi": "Xử lý sự cố: Gửi nhầm bảng báo giá cho khách hàng",
+      "personaName": "이 부장님",
+      "personaRole": "Trưởng bộ phận (nam, 48 tuổi, ban đầu hơi lo lắng và nghiêm giọng)",
+      "voicePreset": "ko_male_strict_director",
+      "expectedPoliteness": "하십시오체 trang trọng",
+      "openingLineKr": "방금 거래처에서 연락이 왔는데, 견적서 단가가 저번 달 금액으로 들어갔다고 하네요. 어떻게 된 일이에요?",
+      "openingLineVi": "Vừa nãy đối tác gọi bảo đơn giá trong bảng báo giá vẫn là giá tháng trước. Chuyện gì xảy ra thế?",
+      "completionCriteria": [
+        "Nhận lỗi thẳng thắn không đổ lỗi (불편/혼선을 드려 죄송합니다)",
+        "Nêu hành động khắc phục tức thì (즉시 수정본 발송 / 담당자 연락)",
+        "Cam kết ngăn tái diễn bằng '다시는 ~지 않도록 하겠습니다'"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "scenarioId": "email_l16_grader",
+      "lessonId": "lesson_16",
+      "mode": "email_grader",
+      "accessTier": "pro",
+      "titleVi": "AI Chấm Email: Gửi bảng báo giá & đề nghị phản hồi",
+      "recipientRole": "Trưởng phòng Jung — Đối tác Công ty Hanbit (한빛물산 정 과장님)",
+      "promptVi": "Hãy viết 1 Email tiếng Hàn hoàn chỉnh gửi cho Trưởng phòng Jung (한빛물산) để đính kèm bảng báo giá tháng mới (견적서), đề nghị anh ấy xem xét và phản hồi trước 5 giờ chiều thứ Sáu tuần này.",
+      "rubric": {
+        "structure": 25,
+        "politeness": 25,
+        "vocabulary": 25,
+        "clarity": 25
+      },
+      "sampleKeywords": ["견적서", "송부", "첨부", "검토", "회신", "감사하겠습니다", "드림"]
+    },
+    {
+      "scenarioId": "roleplay_l17_meeting_hoesik",
+      "lessonId": "lesson_17",
+      "mode": "roleplay_chat",
+      "accessTier": "pro",
+      "titleVi": "Phản biện khéo trong cuộc họp & Ứng xử tiệc liên hoan",
+      "personaName": "박 팀장님",
+      "personaRole": "Trưởng nhóm (nam, 38 tuổi)",
+      "voicePreset": "ko_male_warm_manager",
+      "expectedPoliteness": "하십시오체 / 해요체 lịch sự",
+      "openingLineKr": "이번 신제품 출시 행사, 다음 주 월요일로 바로 진행할까 하는데 의견 어때요? 끝나고 저녁에 팀 회식도 합시다!",
+      "openingLineVi": "Sự kiện ra mắt sản phẩm mới mình chốt luôn thứ Hai tuần sau nhé, em thấy sao? Xong việc tối nay nhóm đi liên hoan luôn!",
+      "completionCriteria": [
+        "Phản biện mềm mỏng công nhận trước ('좋은 의견입니다만...') rồi đề xuất điều chỉnh lịch",
+        "Phản hồi vui vẻ về buổi liên hoan và nói khéo nếu muốn đổi đồ uống ('음료수로 대신하겠습니다')"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "scenarioId": "roleplay_l18_client_meeting",
+      "lessonId": "lesson_18",
+      "mode": "roleplay_chat",
+      "accessTier": "pro",
+      "titleVi": "Đón tiếp Giám đốc đối tác & Đàm phán điều kiện",
+      "personaName": "최 이사님",
+      "personaRole": "Giám đốc Kinh doanh công ty đối tác Hanbit (nam, 52 tuổi, lịch thiệp nhưng sắc sảo)",
+      "voicePreset": "ko_male_strict_director",
+      "expectedPoliteness": "하십시오체 đối ngoại (귀사 / 저희 회사)",
+      "openingLineKr": "안녕하세요, 약속한 한빛물산 최 이사입니다. 오늘 제안서 조건이 조금 높던데 단가 조정이 가능할까요?",
+      "openingLineVi": "Xin chào, tôi là Giám đốc Choi bên Hanbit có lịch hẹn. Điều kiện trong bản đề xuất hôm nay hơi cao, có thể điều chỉnh đơn giá không?",
+      "completionCriteria": [
+        "Chào đón lịch sự (발걸음해 주셔서 감사합니다), mời vào phòng/chỗ ngồi & đồ uống",
+        "Phản hồi khéo léo về đề nghị giảm giá bằng '긍정적으로 검토하겠습니다' mà không hứa bừa hay từ chối cộc lốc"
+      ],
+      "maxTurns": 6
+    },
+    {
+      "scenarioId": "interview_l19_mock",
+      "lessonId": "lesson_19",
+      "mode": "mock_interview",
+      "accessTier": "pro",
+      "titleVi": "Phỏng vấn giả lập 5 câu hỏi với Giám đốc HR Hàn Quốc",
+      "personaName": "김 인사팀장님",
+      "personaRole": "Trưởng phòng Nhân sự tập đoàn Hàn Quốc (nữ, 42 tuổi, điềm đạm, hỏi sâu)",
+      "voicePreset": "ko_female_hr_director",
+      "expectedPoliteness": "하십시오체 xuyên suốt",
+      "interviewQuestions": [
+        "먼저 1분 정도 간단하게 자기소개 부탁드립니다.",
+        "우리 회사에 지원하신 동기가 무엇입니까?",
+        "본인의 가장 큰 장점과 보완하고 싶은 단점을 말씀해 주세요.",
+        "업무 중 예상치 못한 실수가 발생했을 때 어떻게 대처하시겠습니까?",
+        "마지막으로 근무 조건이나 회사에 대해 궁금한 점이 있으시면 질문해 주세요."
+      ],
+      "openingLineKr": "안녕하세요, 면접에 참여해 주셔서 감사합니다. 먼저 편안하게 1분 정도 자기소개 부탁드립니다.",
+      "openingLineVi": "Xin chào, cảm ơn bạn đã tham dự buổi phỏng vấn. Trước tiên mời bạn thoải mái giới thiệu bản thân khoảng 1 phút nhé.",
+      "maxTurns": 10
+    },
+    {
+      "scenarioId": "capstone_l20_final_eval",
+      "lessonId": "lesson_20",
+      "mode": "roleplay_chat",
+      "accessTier": "pro",
+      "isCapstone": true,
+      "passScore": 80,
+      "titleVi": "Capstone Cuối Khóa: Báo cáo tổng kết trước Ban Giám đốc",
+      "personaName": "이 본부장님",
+      "personaRole": "Giám đốc khối (nam, 50 tuổi, đánh giá tổng hợp năng lực giao tiếp công sở)",
+      "voicePreset": "ko_male_strict_director",
+      "expectedPoliteness": "하십시오체 chuẩn mực cao nhất",
+      "openingLineKr": "자, 이번 분기 프로젝트 최종 보고를 시작해 볼까요? 핵심 성과와 개선점, 향후 계획을 중심으로 발표해 주세요.",
+      "openingLineVi": "Nào, chúng ta bắt đầu báo cáo tổng kết dự án quý này nhé. Bạn hãy trình bày trọng tâm vào thành quả chính, điểm cải tiến và kế hoạch sắp tới.",
+      "completionCriteria": [
+        "Trình bày mạch lạc đủ Thành quả (성과) – Cải tiến (개선점) – Kế hoạch (향후 계획)",
+        "Ghi nhận đóng góp tập thể bằng '덕분에'",
+        "Trả lời tự tin 1 câu hỏi phản biện từ Giám đốc và kết thúc bằng '이상으로 발표를 마치겠습니다. 경청해 주셔서 감사합니다.'"
+      ],
+      "maxTurns": 8
+    }
+  ]
+}

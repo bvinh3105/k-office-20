@@ -1,0 +1,113 @@
+{
+  "id": "lesson_05",
+  "lessonNumber": 5,
+  "stageId": "stage_1_hangul",
+  "stageTitle": "Chặng 1: Nền tảng Hangul (Nhập môn)",
+  "type": "hangul_foundation",
+  "accessTier": "free",
+  "titleVi": "Phụ âm cuối & đọc từ",
+  "titleKr": "받침(종성)과 단어 읽기",
+  "estimatedMinutes": 22,
+  "specialModules": ["batchim_simulator", "syllable_builder"],
+  "objectives": [
+    "Hiểu cấu trúc âm tiết 3 thành phần (Phụ âm đầu + Nguyên âm + Phụ âm cuối/Batchim).",
+    "Thuộc lòng 7 âm đại diện duy nhất của Batchim: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ.",
+    "Nhận biết nguyên tắc đọc Batchim đôi cơ bản (như 값, 없다, 읽다, 앉다)."
+  ],
+  "phoneticsNote": {
+    "title": "7 Âm Đại Diện Của Phụ Âm Cuối (받침 — Batchim)",
+    "explanation": "Dù có nhiều phụ âm có thể nằm ở đáy chữ (Batchim), khi phát âm kết thúc một âm tiết (trước khoảng lặng hoặc trước phụ âm khác), chúng quy về ĐÚNG 7 âm đại diện và luôn đóng hơi lại (không bật hơi ra ngoài).",
+    "rules": [
+      { "written": "ㄱ, ㅋ, ㄲ → [ㄱ]", "pronounced": "[국 / 부억 / 박]", "romanization": "-k (khép cuống lưỡi)", "meaningVi": "Nhóm âm -c/-k đóng", "tip": "VD: 한국 [한국], 밖 [박] — chặn hơi ở cuống họng." },
+      { "written": "ㄴ → [ㄴ]", "pronounced": "[산 / 문]", "romanization": "-n", "meaningVi": "Nhóm âm -n", "tip": "Chạm đầu lưỡi lên lợi trên như 'n' tiếng Việt." },
+      { "written": "ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ, ㅎ → [ㄷ]", "pronounced": "[곧 / 옫 / 날]", "romanization": "-t (khép đầu lưỡi)", "meaningVi": "Nhóm âm -t đóng (7 chữ quy về 1!)", "tip": "VD: 옷 [옫], 낮 [낟], 꽃 [꼳] — đều kết thúc bằng vị trí lưỡi chữ 't'." },
+      { "written": "ㄹ → [ㄹ]", "pronounced": "[일 / 말]", "romanization": "-l", "meaningVi": "Nhóm âm -l", "tip": "Cong nhẹ đầu lưỡi chạm vòm miệng trên, giữ hơi không rung." },
+      { "written": "ㅁ / ㅂ, ㅍ / ㅇ", "pronounced": "[밤 / 밥 / 방]", "romanization": "-m / -p / -ng", "meaningVi": "3 nhóm âm môi & mũi", "tip": "ㅁ mím môi vang mũi; ㅂ/ㅍ mím môi ngắt hơi (-p); ㅇ đứng cuối đọc là 'ng' (방 = bang)." }
+    ]
+  },
+  "vocabulary": [
+    { "id": "l05_v01", "korean": "한국", "pronunciation": "[한국]", "romanization": "han-guk", "meaningVi": "Hàn Quốc", "category": "Batchim ㄴ, ㄱ", "politeness": "neutral", "exampleKr": "한국 회사", "exampleVi": "Công ty Hàn Quốc", "audioKey": "l05_v01" },
+    { "id": "l05_v02", "korean": "직장", "pronunciation": "[직짱]", "romanization": "jik-jjang", "meaningVi": "Nơi làm việc, công sở", "category": "Batchim ㄱ, ㅇ", "politeness": "neutral", "exampleKr": "직장 생활", "exampleVi": "Cuộc sống công sở", "audioKey": "l05_v02" },
+    { "id": "l05_v03", "korean": "사무실", "pronunciation": "[사무실]", "romanization": "sa-mu-sil", "meaningVi": "Văn phòng", "category": "Batchim ㄹ", "politeness": "neutral", "exampleKr": "사무실에 있어요.", "exampleVi": "Tôi đang ở văn phòng.", "audioKey": "l05_v03" },
+    { "id": "l05_v04", "korean": "팀장", "pronunciation": "[팀장]", "romanization": "tim-jang", "meaningVi": "Trưởng nhóm (Team Leader)", "category": "Batchim ㅁ, ㅇ", "politeness": "neutral", "exampleKr": "박 팀장님", "exampleVi": "Anh/Chị trưởng nhóm Park", "audioKey": "l05_v04" },
+    { "id": "l05_v05", "korean": "명함", "pronunciation": "[명함]", "romanization": "myeong-ham", "meaningVi": "Danh thiếp", "category": "Batchim ㅇ, ㅁ", "politeness": "neutral", "exampleKr": "명함을 드리다", "exampleVi": "Trao danh thiếp", "audioKey": "l05_v05" },
+    { "id": "l05_v06", "korean": "메일", "pronunciation": "[메일]", "romanization": "me-il", "meaningVi": "Email (thư điện tử)", "category": "Batchim ㄹ", "politeness": "neutral", "exampleKr": "메일을 보내요.", "exampleVi": "Tôi gửi email.", "audioKey": "l05_v06" },
+    { "id": "l05_v07", "korean": "출근", "pronunciation": "[출근]", "romanization": "chul-geun", "meaningVi": "Đi làm (đến công ty)", "category": "Batchim ㄹ, ㄴ", "politeness": "neutral", "exampleKr": "아침 출근", "exampleVi": "Đi làm buổi sáng", "audioKey": "l05_v07" },
+    { "id": "l05_v08", "korean": "업무", "pronunciation": "[엄무]", "romanization": "eom-mu", "meaningVi": "Nghiệp vụ, công việc", "category": "Batchim ㅂ", "politeness": "neutral", "exampleKr": "오늘 업무", "exampleVi": "Công việc hôm nay", "audioKey": "l05_v08" },
+    { "id": "l05_v09", "korean": "부탁", "pronunciation": "[부탁]", "romanization": "bu-tak", "meaningVi": "Sự nhờ vả", "category": "Batchim ㄱ", "politeness": "neutral", "exampleKr": "잘 부탁드립니다.", "exampleVi": "Rất mong được giúp đỡ.", "audioKey": "l05_v09" },
+    { "id": "l05_v10", "korean": "없다", "pronunciation": "[업따]", "romanization": "eop-tta", "meaningVi": "Không có", "category": "Batchim đôi ㅄ", "politeness": "neutral", "exampleKr": "문제가 없다", "exampleVi": "Không có vấn đề", "audioKey": "l05_v10" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l05_g01",
+      "pattern": "Batchim đôi (겹받침) cơ bản hay gặp ở công sở",
+      "titleVi": "Cách đọc khi đáy chữ có 2 phụ âm",
+      "explanationVi": "Một số chữ có 2 phụ âm ở đáy (겹받침). Khi đứng cuối từ hoặc trước phụ âm khác, ta chỉ phát âm 1 trong 2 phụ âm: nhóm giữ âm TRÁI (ㅄ→ㅂ, ㄵ→ㄴ, ㄶ→ㄴ: 값 [갑], 앉다 [안따], 많다 [만타]) và nhóm giữ âm PHẢI (ㄺ→ㄱ, ㄻ→ㅁ: 읽다 [익따], 삶 [삼]).",
+      "usageTip": "Nếu phía sau Batchim đôi là nguyên âm (ㅇ), âm bên trái giữ lại còn âm bên phải nối sang sau (VD: 없어요 [업써요], 읽어요 [일거요]).",
+      "examples": [
+        { "korean": "없다 / 없어요", "pronunciation": "[업따] / [업써요]", "vietnamese": "Không có" },
+        { "korean": "읽다 / 읽어요", "pronunciation": "[익따] / [일거요]", "vietnamese": "Đọc (tài liệu/email)" },
+        { "korean": "앉다 / 앉으세요", "pronunciation": "[안따] / [안즈세요]", "vietnamese": "Ngồi / Mời ngồi" }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Luyện đọc từ vựng có Batchim nơi công sở",
+    "contextVi": "Tập đóng hơi chuẩn 7 âm đại diện của Batchim với từ vựng công ty thực tế.",
+    "lines": [
+      { "speaker": "선생님", "role": "Giảng viên", "korean": "한국, 사무실, 팀장, 명함, 출근", "pronunciation": "[한국, 사무실, 팀장, 명함, 출근]", "vietnamese": "Hàn Quốc, văn phòng, trưởng nhóm, danh thiếp, đi làm.", "audioKey": "l05_d01" },
+      { "speaker": "학습자", "role": "Học viên", "korean": "사무실에서 메일을 읽어요.", "pronunciation": "[사무시레서 메이를 일거요]", "vietnamese": "Tôi đọc email ở văn phòng.", "audioKey": "l05_d02" },
+      { "speaker": "선생님", "role": "Giảng viên", "korean": "팀장님, 명함을 드립니다.", "pronunciation": "[팀장님, 명하믈 드림니다]", "vietnamese": "Thưa trưởng nhóm, em gửi danh thiếp ạ.", "audioKey": "l05_d03" },
+      { "speaker": "학습자", "role": "Học viên", "korean": "잘 부탁드립니다.", "pronunciation": "[잘 부닥뜨림니다]", "vietnamese": "Rất mong được anh/chị giúp đỡ.", "audioKey": "l05_d04" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Lỗi phổ biến nhất của người Việt với Batchim ㄹ và ㄱ/ㅂ",
+    "content": "Người Việt thường đọc thiếu âm cuối ㄹ (đọc '메일' thành 'mê-i'). Hãy nhớ cong nhẹ đầu lưỡi chạm vòm miệng ở cuối âm (mê-il) để người Hàn nghe ra đúng từ."
+  },
+  "exercises": [
+    {
+      "id": "l05_e01",
+      "type": "multiple_choice",
+      "promptVi": "Khi đứng cuối âm tiết (trước khoảng lặng), phụ âm 'ㅅ', 'ㅈ', 'ㅊ' đều quy về âm đại diện nào?",
+      "options": ["[ㄱ]", "[ㄴ]", "[ㄷ]", "[ㅂ]"],
+      "answer": "[ㄷ]",
+      "explanationVi": "Cả 7 phụ âm ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ, ㅎ khi làm Batchim đều phát âm theo vị trí lưỡi của [ㄷ] (-t đóng)."
+    },
+    {
+      "id": "l05_e02",
+      "type": "syllable_build",
+      "promptVi": "Ghép 3 thành phần (ㅅ + ㅏ + ㅁ) và (ㅁ + ㅕ + ㅇ) để tạo đúng từ '명함' (Danh thiếp):",
+      "options": ["명함", "면함", "명합", "멍함"],
+      "answer": "명함",
+      "explanationVi": "명 (ㅁ+ㅕ+ㅇ) + 함 (ㅎ+ㅏ+ㅁ) = 명함 (danh thiếp)."
+    },
+    {
+      "id": "l05_e03",
+      "type": "multiple_choice",
+      "promptVi": "Từ '없다' (không có) phát âm đúng là gì?",
+      "options": ["[엇따]", "[업따]", "[업사]", "[어따]"],
+      "answer": "[업따]",
+      "explanationVi": "Batchim đôi ㅄ giữ âm trái ㅂ [업], làm căng âm ㄷ phía sau thành [따] → [업따]."
+    },
+    {
+      "id": "l05_e04",
+      "type": "listening_choice",
+      "promptVi": "Nghe và chọn từ mang nghĩa 'Đi làm (đến công ty)':",
+      "promptKr": "출근",
+      "options": ["퇴근", "출근", "출장", "근무"],
+      "answer": "출근",
+      "explanationVi": "출 (ㅊ+ㅜ+ㄹ) + 근 (ㄱ+ㅡ+ㄴ) = 출근 (đi làm)."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "pronunciation_l05",
+    "mode": "pronunciation_coach",
+    "goalVi": "Luyện khép âm chuẩn 7 Batchim đại diện, đặc biệt là Batchim ㄹ (사무실, 메일) và ㅂ/ㄱ."
+  },
+  "summaryChecklist": [
+    "Nắm vững 7 âm đại diện Batchim: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ.",
+    "Nhận diện được Batchim đôi hay gặp: 없다, 읽다, 앉다.",
+    "Đọc rõ âm cuối của 10 từ khóa công sở quan trọng."
+  ]
+}

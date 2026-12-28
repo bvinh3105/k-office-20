@@ -1,0 +1,109 @@
+{
+  "id": "lesson_06",
+  "lessonNumber": 6,
+  "stageId": "stage_1_hangul",
+  "stageTitle": "Chặng 1: Nền tảng Hangul (Nhập môn)",
+  "type": "hangul_foundation",
+  "accessTier": "free",
+  "titleVi": "Nguyên tắc nối âm & đọc câu",
+  "titleKr": "연음 법칙과 문장 읽기",
+  "estimatedMinutes": 22,
+  "specialModules": ["liaison_visualizer", "sound_comparison"],
+  "objectives": [
+    "Thành thạo Quy tắc Nối âm (연음) — bí quyết số 1 để nghe và nói tiếng Hàn mượt như người bản xứ.",
+    "Nắm 3 quy tắc biến âm công sở gặp hằng ngày: Mũi hóa (비음화 — như 입니다 [임니다]), Căng hóa (경음화), và Bật hơi hóa với ㅎ (격음화).",
+    "Vượt qua bài kiểm tra đọc câu hoàn chỉnh để mở khóa Chặng 2 (Giao tiếp công sở)."
+  ],
+  "phoneticsNote": {
+    "title": "4 Quy Tắc Biến Âm Quan Trọng Nhất Trong Công Sở",
+    "explanation": "Người Hàn hiếm khi đọc rời từng chữ như mặt chữ viết. Hiểu 4 quy tắc dưới đây sẽ giải thích vì sao '합니다' đọc là [함니다] và '한국어' đọc là [한구거].",
+    "rules": [
+      { "written": "한국어 / 직업 / 메일을", "pronounced": "[한구거] / [지겁] / [메이를]", "romanization": "han-gu-geo / ji-geop", "meaningVi": "1. Nối âm (연음): Batchim + ㅇ → đẩy Batchim sang thay ㅇ", "tip": "Trừ Batchim ㅇ (ng) KHÔNG nối sang sau (VD: 영어 đọc nguyên [영어])." },
+      { "written": "입니다 / 감사합니다 / 업무", "pronounced": "[임니다] / [감사함니다] / [엄무]", "romanization": "im-ni-da / eom-mu", "meaningVi": "2. Mũi hóa (비음화): ㅂ + ㄴ/ㅁ → [ㅁ], ㄱ + ㄴ/ㅁ → [ㅇ]", "tip": "Gặp ở 100% đuôi câu trang trọng -습니다/-ㅂ니다! Đọc là [슴니다/ㅁ니다]." },
+      { "written": "축하합니다 / 괜찮아요", "pronounced": "[추카함니다] / [괜차나요]", "romanization": "chu-ka-ham-ni-da", "meaningVi": "3. Bật hơi hóa (격음화): ㄱ,ㄷ,ㅂ,ㅈ gặp ㅎ → ㅋ,ㅌ,ㅍ,ㅊ", "tip": "ㄱ+ㅎ = ㅋ (축하 → 추카), ㅈ+ㅎ = ㅊ (괜찮 → 괜찬)." },
+      { "written": "식당 / 국장 / 학생", "pronounced": "[식땅] / [국짱] / [학쌩]", "romanization": "sik-ttang / hak-ssaeng", "meaningVi": "4. Căng hóa (경음화): Batchim ㄱ,ㄷ,ㅂ + ㄱ,ㄷ,ㅂ,ㅅ,ㅈ → căng lên", "tip": "Sau âm tắc ㄱ,ㄷ,ㅂ, phụ âm thường phía sau tự động căng lên thành ㄲ,ㄸ,ㅃ,ㅆ,ㅉ." }
+    ]
+  },
+  "vocabulary": [
+    { "id": "l06_v01", "korean": "한국어", "pronunciation": "[한구거]", "romanization": "han-gu-geo", "meaningVi": "Tiếng Hàn Quốc", "category": "Nối âm", "politeness": "neutral", "exampleKr": "한국어를 공부해요.", "exampleVi": "Tôi học tiếng Hàn.", "audioKey": "l06_v01" },
+    { "id": "l06_v02", "korean": "직업", "pronunciation": "[지겁]", "romanization": "ji-geop", "meaningVi": "Nghề nghiệp", "category": "Nối âm", "politeness": "neutral", "exampleKr": "직업이 뭐예요?", "exampleVi": "Nghề nghiệp của bạn là gì?", "audioKey": "l06_v02" },
+    { "id": "l06_v03", "korean": "감사합니다", "pronunciation": "[감사함니다]", "romanization": "gam-sa-ham-ni-da", "meaningVi": "Xin cảm ơn (trang trọng)", "category": "Mũi hóa", "politeness": "hapsyo", "exampleKr": "도와주셔서 감사합니다.", "exampleVi": "Cảm ơn vì đã giúp đỡ tôi.", "audioKey": "l06_v03" },
+    { "id": "l06_v04", "korean": "죄송합니다", "pronunciation": "[죄송함니다]", "romanization": "joe-song-ham-ni-da", "meaningVi": "Tôi xin lỗi (trang trọng)", "category": "Mũi hóa", "politeness": "hapsyo", "exampleKr": "늦어서 죄송합니다.", "exampleVi": "Xin lỗi vì tôi đến trễ.", "audioKey": "l06_v04" },
+    { "id": "l06_v05", "korean": "확인하다", "pronunciation": "[화긴하다]", "romanization": "hwa-gin-ha-da", "meaningVi": "Xác nhận, kiểm tra", "category": "Nối âm", "politeness": "neutral", "exampleKr": "메일을 확인합니다.", "exampleVi": "Tôi kiểm tra email.", "audioKey": "l06_v05" },
+    { "id": "l06_v06", "korean": "작년", "pronunciation": "[장년]", "romanization": "jang-nyeon", "meaningVi": "Năm ngoái", "category": "Mũi hóa ㄱ+ㄴ→ㅇ", "politeness": "neutral", "exampleKr": "작년에 입사했어요.", "exampleVi": "Tôi vào công ty năm ngoái.", "audioKey": "l06_v06" },
+    { "id": "l06_v07", "korean": "입학 / 입사", "pronunciation": "[이팍 / 입싸]", "romanization": "i-pak / ip-ssa", "meaningVi": "Nhập học / Vào công ty", "category": "Bật hơi & Căng hóa", "politeness": "neutral", "exampleKr": "신입 사원", "exampleVi": "Nhân viên mới", "audioKey": "l06_v07" },
+    { "id": "l06_v08", "korean": "연락", "pronunciation": "[열락]", "romanization": "yeol-lak", "meaningVi": "Liên lạc", "category": "Lưu âm hóa ㄴ+ㄹ→ㄹㄹ", "politeness": "neutral", "exampleKr": "연락드리겠습니다.", "exampleVi": "Tôi sẽ liên lạc lại ạ.", "audioKey": "l06_v08" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l06_g01",
+      "pattern": "Ngắt nhịp & Ngữ điệu khi đọc câu tiếng Hàn",
+      "titleVi": "Cách đọc câu hoàn chỉnh tự nhiên",
+      "explanationVi": "Tiếng Hàn không có thanh điệu như tiếng Việt, nhưng có ngữ điệu cụm từ và cuối câu: Câu trần thuật hạ nhẹ giọng ở cuối câu; Câu hỏi nâng nhẹ giọng lên ở âm tiết cuối.",
+      "usageTip": "Ngắt nghỉ theo từng cụm [Chủ ngữ] / [Thời gian-Địa điểm] / [Tân ngữ + Động từ].",
+      "examples": [
+        { "korean": "저는 한국 회사에 다닙니다.", "pronunciation": "[저는 한국 회사에 다님니다 ↘]", "vietnamese": "Tôi làm việc tại công ty Hàn Quốc." },
+        { "korean": "메일을 확인하셨습니까?", "pronunciation": "[메이를 화긴하셛씀니까 ↗]", "vietnamese": "Anh/chị đã kiểm tra email chưa ạ?" }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Đọc câu công sở ứng dụng trọn bộ quy tắc nối âm",
+    "contextVi": "Bài kiểm tra đọc tổng hợp khép lại Chặng 1 (Nhập môn Hangul).",
+    "lines": [
+      { "speaker": "민수", "role": "Nhân viên mới", "korean": "안녕하세요. 저는 신입 사원입니다.", "pronunciation": "[안녕하세요. 저는 시닙 싸워님니다]", "vietnamese": "Xin chào. Tôi là nhân viên mới ạ.", "audioKey": "l06_d01" },
+      { "speaker": "팀장님", "role": "Trưởng nhóm", "korean": "반갑습니다. 한국어를 잘하시네요!", "pronunciation": "[반갑씀니다. 한구거를 자라시네요]", "vietnamese": "Rất vui được gặp. Bạn nói tiếng Hàn giỏi quá!", "audioKey": "l06_d02" },
+      { "speaker": "민수", "role": "Nhân viên mới", "korean": "감사합니다. 열심히 일하겠습니다.", "pronunciation": "[감사함니다. 열시미 이라겓씀니다]", "vietnamese": "Cảm ơn anh/chị. Tôi sẽ làm việc thật chăm chỉ ạ.", "audioKey": "l06_d03" },
+      { "speaker": "팀장님", "role": "Trưởng nhóm", "korean": "오늘 업무 자료를 확인해 주세요.", "pronunciation": "[오늘 엄무 자료를 화기내 주세요]", "vietnamese": "Hãy kiểm tra tài liệu công việc hôm nay nhé.", "audioKey": "l06_d04" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Bí quyết nghe hiểu người Hàn nhanh gấp đôi",
+    "content": "Đừng cố nghe từng chữ riêng lẻ như mặt chữ. Hãy quen với việc nghe cả cụm đã biến âm: '-습니다' luôn là [씀니다], '확인' luôn là [화긴], '연락' luôn là [열락]."
+  },
+  "exercises": [
+    {
+      "id": "l06_e01",
+      "type": "multiple_choice",
+      "promptVi": "Cách phát âm chuẩn của '한국어' (Tiếng Hàn) theo quy tắc nối âm là gì?",
+      "options": ["[한국어]", "[한구거]", "[한구어]", "[항구거]"],
+      "answer": "[한구거]",
+      "explanationVi": "Batchim ㄱ của 국 nối sang nguyên âm 어 phía sau thành 거 → [한구거]."
+    },
+    {
+      "id": "l06_e02",
+      "type": "multiple_choice",
+      "promptVi": "Từ '감사합니다' phát âm chính xác là gì?",
+      "options": ["[감사합니다]", "[감사함니다]", "[감사함미다]", "[감사람니다]"],
+      "answer": "[감사함니다]",
+      "explanationVi": "Quy tắc mũi hóa: Batchim ㅂ gặp ㄴ phía sau biến thành âm mũi [ㅁ] → [감사함니다]."
+    },
+    {
+      "id": "l06_e03",
+      "type": "multiple_choice",
+      "promptVi": "Từ '연락' (liên lạc) đọc theo quy tắc biến âm như thế nào?",
+      "options": ["[연락]", "[열락]", "[연낙]", "[영락]"],
+      "answer": "[열락]",
+      "explanationVi": "Khi ㄴ gặp ㄹ (hoặc ㄹ gặp ㄴ), ㄴ biến thành ㄹ để dễ phát âm → [열락]."
+    },
+    {
+      "id": "l06_e04",
+      "type": "listening_choice",
+      "promptVi": "Nghe câu '오늘 업무 자료를 확인합니다' và chọn mặt chữ viết đúng của âm [엄무]:",
+      "promptKr": "업무",
+      "options": ["엄무", "업무", "어무", "입무"],
+      "answer": "업무",
+      "explanationVi": "Chữ viết là 업무 (nghiệp vụ), nhưng do ㅂ gặp ㅁ nên phát âm mũi hóa thành [엄무]."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "pronunciation_l06_gate",
+    "mode": "pronunciation_coach",
+    "goalVi": "Đọc mượt 4 câu hội thoại công sở có nối âm và mũi hóa để vượt Gate Test mở khóa Chặng 2."
+  },
+  "summaryChecklist": [
+    "Áp dụng thành thạo quy tắc nối âm (연음) khi đọc câu.",
+    "Đọc tự nhiên đuôi trang trọng -입니다/습니다 thành [임니다/씀니다].",
+    "Sẵn sàng bước vào Chặng 2: Giao tiếp sinh tồn nơi công sở."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "curriculumId": "k_office_20_v1",
+  "titleVi": "Tiếng Hàn Giao Tiếp Công Sở 20 Bài (K-Office 20)",
+  "titleKr": "비즈니스 한국어 20강 마스터",
+  "version": "1.0.0",
+  "sourceFile": "Dear Chiến.xlsx",
+  "totalLessons": 20,
+  "stages": [
+    {
+      "stageId": "stage_1_hangul",
+      "order": 1,
+      "titleVi": "Chặng 1: Nền tảng Hangul (Nhập môn)",
+      "titleKr": "1단계: 한글 입문",
+      "descriptionVi": "Làm chủ 40 ký tự Hangul, ghép âm, 7 âm đại diện Batchim và 4 quy tắc nối âm/biến âm công sở.",
+      "gateTestId": "pronunciation_l06_gate",
+      "lessonIds": ["lesson_01", "lesson_02", "lesson_03", "lesson_04", "lesson_05", "lesson_06"]
+    },
+    {
+      "stageId": "stage_2_survival",
+      "order": 2,
+      "titleVi": "Chặng 2: Sinh tồn nơi công sở",
+      "titleKr": "2단계: 직장 생존 회화",
+      "descriptionVi": "Chào hỏi, lịch họp, không gian văn phòng, lịch làm việc hằng ngày và làm chủ kính ngữ với cấp trên.",
+      "lessonIds": ["lesson_07", "lesson_08", "lesson_09", "lesson_10", "lesson_11"]
+    },
+    {
+      "stageId": "stage_3_operations",
+      "order": 3,
+      "titleVi": "Chặng 3: Xử lý nghiệp vụ hằng ngày",
+      "titleKr": "3단계: 실무 핵심 표현",
+      "descriptionVi": "Báo cáo kết quả, nghe/gọi điện thoại công ty, xin phép/nội quy, xử lý khủng hoảng & viết Email chuẩn Hàn.",
+      "lessonIds": ["lesson_12", "lesson_13", "lesson_14", "lesson_15", "lesson_16"]
+    },
+    {
+      "stageId": "stage_4_mastery",
+      "order": 4,
+      "titleVi": "Chặng 4: Hội nhập văn hóa & Thăng tiến",
+      "titleKr": "4단계: 조직 문화와 커리어 성장",
+      "descriptionVi": "Văn hóa họp & liên hoan, đón tiếp đối tác, phỏng vấn xin việc, báo cáo tổng kết và đánh giá cuối khóa.",
+      "capstoneTestId": "capstone_l20_final_eval",
+      "lessonIds": ["lesson_17", "lesson_18", "lesson_19", "lesson_20"]
+    }
+  ],
+  "lessons": [
+    { "id": "lesson_01", "number": 1, "stageId": "stage_1_hangul", "accessTier": "free", "titleVi": "Nguyên âm, phụ âm cơ bản", "titleKr": "기본 모음과 자음", "file": "lessons/lesson_01.json" },
+    { "id": "lesson_02", "number": 2, "stageId": "stage_1_hangul", "accessTier": "free", "titleVi": "Ghép âm cơ bản, đọc từ", "titleKr": "기본 음절 조합과 단어 읽기", "file": "lessons/lesson_02.json" },
+    { "id": "lesson_03", "number": 3, "stageId": "stage_1_hangul", "accessTier": "free", "titleVi": "Nguyên âm đôi, phụ âm căng, phụ âm bật hơi", "titleKr": "이중 모음, 된소리, 거센소리", "file": "lessons/lesson_03.json" },
+    { "id": "lesson_04", "number": 4, "stageId": "stage_1_hangul", "accessTier": "free", "titleVi": "Ghép âm và đọc từ (tiếp)", "titleKr": "복합 음절 조합과 어휘 읽기", "file": "lessons/lesson_04.json" },
+    { "id": "lesson_05", "number": 5, "stageId": "stage_1_hangul", "accessTier": "free", "titleVi": "Phụ âm cuối & đọc từ", "titleKr": "받침(종성)과 단어 읽기", "file": "lessons/lesson_05.json" },
+    { "id": "lesson_06", "number": 6, "stageId": "stage_1_hangul", "accessTier": "free", "titleVi": "Nguyên tắc nối âm & đọc câu", "titleKr": "연음 법칙과 문장 읽기", "file": "lessons/lesson_06.json" },
+    { "id": "lesson_07", "number": 7, "stageId": "stage_2_survival", "accessTier": "free", "titleVi": "Chào hỏi công sở & Giới thiệu bản thân", "titleKr": "직장 인사와 자기소개", "file": "lessons/lesson_07.json" },
+    { "id": "lesson_08", "number": 8, "stageId": "stage_2_survival", "accessTier": "pro", "titleVi": "Số đếm, Giờ giấc & Ngày tháng", "titleKr": "일정, 시간과 날짜", "file": "lessons/lesson_08.json" },
+    { "id": "lesson_09", "number": 9, "stageId": "stage_2_survival", "accessTier": "pro", "titleVi": "Vị trí phòng ban & Đồ dùng văn phòng", "titleKr": "사무실 위치와 비품", "file": "lessons/lesson_09.json" },
+    { "id": "lesson_10", "number": 10, "stageId": "stage_2_survival", "accessTier": "pro", "titleVi": "Công việc hằng ngày & Lịch sinh hoạt", "titleKr": "하루 일과와 업무", "file": "lessons/lesson_10.json" },
+    { "id": "lesson_11", "number": 11, "stageId": "stage_2_survival", "accessTier": "pro", "titleVi": "Kính ngữ & Ứng xử với cấp trên", "titleKr": "직장 내 높임말과 예절", "file": "lessons/lesson_11.json" },
+    { "id": "lesson_12", "number": 12, "stageId": "stage_3_operations", "accessTier": "pro", "titleVi": "Báo cáo kết quả & Kế hoạch làm việc", "titleKr": "업무 결과와 계획", "file": "lessons/lesson_12.json" },
+    { "id": "lesson_13", "number": 13, "stageId": "stage_3_operations", "accessTier": "pro", "titleVi": "Nghe & Gọi điện thoại công ty", "titleKr": "비즈니스 전화 응대", "file": "lessons/lesson_13.json" },
+    { "id": "lesson_14", "number": 14, "stageId": "stage_3_operations", "accessTier": "pro", "titleVi": "Nhờ vả, Xin phép & Quy định công sở", "titleKr": "요청, 허락과 사내 규정", "file": "lessons/lesson_14.json" },
+    { "id": "lesson_15", "number": 15, "stageId": "stage_3_operations", "accessTier": "pro", "titleVi": "Xử lý vấn đề & Xin lỗi trong công việc", "titleKr": "문제 해결과 사과", "file": "lessons/lesson_15.json" },
+    { "id": "lesson_16", "number": 16, "stageId": "stage_3_operations", "accessTier": "pro", "titleVi": "Viết Email & Tin nhắn công việc ngắn", "titleKr": "비즈니스 이메일과 메신저", "file": "lessons/lesson_16.json" },
+    { "id": "lesson_17", "number": 17, "stageId": "stage_4_mastery", "accessTier": "pro", "titleVi": "Văn hóa họp, Ăn trưa/Liên hoan & Ôn tập tổng hợp", "titleKr": "회의, 회식 문화와 총정리", "file": "lessons/lesson_17.json" },
+    { "id": "lesson_18", "number": 18, "stageId": "stage_4_mastery", "accessTier": "pro", "titleVi": "Đón tiếp khách hàng & Họp với đối tác", "titleKr": "방문객 응대와 거래처 미팅", "file": "lessons/lesson_18.json" },
+    { "id": "lesson_19", "number": 19, "stageId": "stage_4_mastery", "accessTier": "pro", "titleVi": "Phỏng vấn xin việc & Trao đổi chế độ làm việc", "titleKr": "면접과 근무 조건", "file": "lessons/lesson_19.json" },
+    { "id": "lesson_20", "number": 20, "stageId": "stage_4_mastery", "accessTier": "pro", "titleVi": "Báo cáo tổng kết, Phối hợp nhóm & Đánh giá cuối khóa", "titleKr": "업무 보고, 협업과 최종 평가", "file": "lessons/lesson_20.json" }
+  ]
+}

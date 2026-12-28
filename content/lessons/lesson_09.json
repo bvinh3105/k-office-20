@@ -1,0 +1,111 @@
+{
+  "id": "lesson_09",
+  "lessonNumber": 9,
+  "stageId": "stage_2_survival",
+  "stageTitle": "Chặng 2: Sinh tồn nơi công sở",
+  "type": "office_topic",
+  "accessTier": "pro",
+  "titleVi": "Vị trí phòng ban & Đồ dùng văn phòng",
+  "titleKr": "사무실 위치와 비품",
+  "estimatedMinutes": 20,
+  "specialModules": ["office_map"],
+  "objectives": [
+    "Gọi tên chính xác các phòng ban, khu vực trong tòa nhà công ty và đồ dùng văn phòng (비품).",
+    "Hỏi đường, chỉ vị trí đồ vật và tầng lầu bằng cấu trúc 'N이/가 어디에 있습니까?' và từ chỉ phương hướng.",
+    "Yêu cầu bổ sung văn phòng phẩm hoặc hỏi chỗ in ấn/phòng họp."
+  ],
+  "vocabulary": [
+    { "id": "l09_v01", "korean": "회의실", "pronunciation": "[회이실]", "romanization": "hoe-i-sil", "meaningVi": "Phòng họp", "category": "Khu vực văn phòng", "politeness": "neutral", "exampleKr": "대회의실은 5층에 있어요.", "exampleVi": "Phòng họp lớn ở tầng 5.", "audioKey": "l09_v01" },
+    { "id": "l09_v02", "korean": "탕비실", "pronunciation": "[탕비실]", "romanization": "tang-bi-sil", "meaningVi": "Phòng pantry (pha trà, cà phê)", "category": "Khu vực văn phòng", "politeness": "neutral", "exampleKr": "탕비실에 커피 머신이 있어요.", "exampleVi": "Ở phòng pantry có máy pha cà phê.", "audioKey": "l09_v02" },
+    { "id": "l09_v03", "korean": "복합기 / 프린터", "pronunciation": "[보캅끼 / 프린터]", "romanization": "bo-kap-ggi / peu-rin-teo", "meaningVi": "Máy photocopy đa năng / Máy in", "category": "Thiết bị", "politeness": "neutral", "exampleKr": "복합기가 복도 끝에 있습니다.", "exampleVi": "Máy photocopy ở cuối hành lang.", "audioKey": "l09_v03" },
+    { "id": "l09_v04", "korean": "비품", "pronunciation": "[비품]", "romanization": "bi-pum", "meaningVi": "Văn phòng phẩm, vật tư dùng chung", "category": "Đồ dùng", "politeness": "neutral", "exampleKr": "비품 신청은 총무팀에 합니다.", "exampleVi": "Đăng ký văn phòng phẩm tại phòng hành chính.", "audioKey": "l09_v04" },
+    { "id": "l09_v05", "korean": "총무팀", "pronunciation": "[총무팀]", "romanization": "chong-mu-tim", "meaningVi": "Phòng Hành chính – Tổng vụ", "category": "Phòng ban", "politeness": "neutral", "exampleKr": "총무팀은 3층에 있어요.", "exampleVi": "Phòng hành chính ở tầng 3.", "audioKey": "l09_v05" },
+    { "id": "l09_v06", "korean": "사원증", "pronunciation": "[사원쯩]", "romanization": "sa-won-jjeung", "meaningVi": "Thẻ nhân viên", "category": "Đồ dùng", "politeness": "neutral", "exampleKr": "사원증을 꼭 챙기세요.", "exampleVi": "Nhớ mang theo thẻ nhân viên nhé.", "audioKey": "l09_v06" },
+    { "id": "l09_v07", "korean": "노트북 / 모니터", "pronunciation": "[노트북 / 모니터]", "romanization": "no-teu-buk / mo-ni-teo", "meaningVi": "Laptop / Màn hình máy tính", "category": "Thiết bị", "politeness": "neutral", "exampleKr": "책상 위에 노트북이 있어요.", "exampleVi": "Trên bàn làm việc có laptop.", "audioKey": "l09_v07" },
+    { "id": "l09_v08", "korean": "복사 용지", "pronunciation": "[복싸 용지]", "romanization": "bok-ssa yong-ji", "meaningVi": "Giấy in A4 / giấy photocopy", "category": "Đồ dùng", "politeness": "neutral", "exampleKr": "복사 용지가 다 떨어졌어요.", "exampleVi": "Giấy in hết sạch rồi ạ.", "audioKey": "l09_v08" },
+    { "id": "l09_v09", "korean": "서랍", "pronunciation": "[서랍]", "romanization": "seo-rap", "meaningVi": "Ngăn kéo bàn", "category": "Vị trí", "politeness": "neutral", "exampleKr": "서랍 안에 도장이 있어요.", "exampleVi": "Trong ngăn kéo có con dấu.", "audioKey": "l09_v09" },
+    { "id": "l09_v10", "korean": "엘리베이터 옆", "pronunciation": "[엘리베이터 옆]", "romanization": "el-li-be-i-teo yeop", "meaningVi": "Bên cạnh thang máy", "category": "Vị trí", "politeness": "neutral", "exampleKr": "화장실은 엘리베이터 옆에 있어요.", "exampleVi": "Nhà vệ sinh ở cạnh thang máy.", "audioKey": "l09_v10" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l09_g01",
+      "pattern": "N이/가 [Địa điểm] + [Vị trí: 위/아래/앞/뒤/옆/안/밖]에 있어요/없어요",
+      "titleVi": "Mô tả chính xác vị trí đồ vật và phòng ban",
+      "explanationVi": "Danh từ chỉ vị trí luôn đặt SAU vật mốc (ngược với tiếng Việt). VD: 'Trên bàn' = 책상 위 (bàn + trên). Số tầng dùng số Hán Hàn + 층 (일층, 이층, 삼층...).",
+      "usageTip": "Phân biệt '에 있어요' (đang ở/tồn tại tại đâu) và '에서 [Động từ]' (làm hành động gì tại đâu).",
+      "examples": [
+        { "korean": "복사 용지는 복합기 아래 서랍에 있어요.", "pronunciation": "[복싸 용지는 보캅끼 아래 서라베 이써요]", "vietnamese": "Giấy in ở trong ngăn kéo bên dưới máy photocopy." },
+        { "korean": "인사팀 사무실은 4층 왼쪽에 있습니다.", "pronunciation": "[인사팀 사무시른 사층 왼쪽에 이씀니다]", "vietnamese": "Văn phòng nhân sự ở bên trái tầng 4 ạ." }
+      ]
+    },
+    {
+      "id": "l09_g02",
+      "pattern": "N이/가 다 떨어졌어요",
+      "titleVi": "Báo hết vật tư / văn phòng phẩm",
+      "explanationVi": "Thành ngữ cực kỳ phổ biến nơi văn phòng khi muốn nói giấy in, mực in, cà phê hay bút đã hết sạch.",
+      "usageTip": "Dùng kèm '채워 주세요' (làm ơn châm thêm) hoặc '어디에 있나요?' (để ở đâu vậy ạ?).",
+      "examples": [
+        { "korean": "프린터 토너가 다 떨어졌어요.", "pronunciation": "[프린터 토너가 다 떠러져써요]", "vietnamese": "Mực máy in đã hết sạch rồi." },
+        { "korean": "탕비실에 종이컵이 다 떨어졌네요.", "pronunciation": "[탕비시레 종이커비 다 떠러젼네요]", "vietnamese": "Trong phòng pantry hết cốc giấy mất rồi." }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Tìm máy in và xin bổ sung giấy A4",
+    "contextVi": "Chiến cần in tài liệu họp gấp nên hỏi đồng nghiệp Minji vị trí máy in và giấy dự phòng.",
+    "lines": [
+      { "speaker": "치엔", "role": "Nhân viên mới", "korean": "민지 씨, 죄송한데 프린터가 어디에 있어요?", "pronunciation": "[민지 씨, 죄송한데 프린터가 어디에 이써요]", "vietnamese": "Minji ơi, xin lỗi cho mình hỏi máy in ở đâu vậy?", "audioKey": "l09_d01" },
+      { "speaker": "민지", "role": "Đồng nghiệp", "korean": "복도 끝 탕비실 바로 옆에 복합기가 있어요.", "pronunciation": "[복또 끋 탕비실 바로 여페 보캅끼가 이써요]", "vietnamese": "Ngay cạnh phòng pantry cuối hành lang có máy photocopy đa năng đấy.", "audioKey": "l09_d02" },
+      { "speaker": "치엔", "role": "Nhân viên mới", "korean": "아, 감사합니다! 그런데 혹시 복사 용지가 다 떨어지면 어디서 가져와요?", "pronunciation": "[아, 감사함니다! 그런데 혹씨 복싸 용지가 다 떠러지면 어디서 가져와요]", "vietnamese": "À, cảm ơn bạn! Mà lỡ giấy in hết thì lấy ở đâu nhỉ?", "audioKey": "l09_d03" },
+      { "speaker": "민지", "role": "Đồng nghiệp", "korean": "복합기 아래 비품함에 여분이 있어요. 없으면 총무팀에 말씀하시면 돼요.", "pronunciation": "[보캅끼 아래 비푸마메 여부니 이써요. 업쓰면 총무티메 말쓰마시면 돼요]", "vietnamese": "Ở tủ vật tư ngay dưới máy in có giấy dự phòng. Nếu hết nữa thì báo phòng hành chính là được.", "audioKey": "l09_d04" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Văn hóa sử dụng '탕비실' (Phòng Pantry) tại công ty Hàn",
+    "content": "Phòng pantry (탕비실) là nơi nhân viên pha cà phê, trà và giữ gìn vệ sinh chung. Khi thấy hết nước/cốc giấy hoặc làm đổ cà phê, hãy chủ động dọn sạch hoặc báo bộ phận hành chính (총무팀)."
+  },
+  "exercises": [
+    {
+      "id": "l09_e01",
+      "type": "multiple_choice",
+      "promptVi": "Khu vực dùng để pha trà, cà phê và để tủ lạnh trong công ty Hàn gọi là gì?",
+      "options": ["회의실", "탕비실", "휴게실", "총무팀"],
+      "answer": "탕비실",
+      "explanationVi": "탕비실 (phòng pantry) là nơi pha trà, cà phê, đồ uống cho nhân viên."
+    },
+    {
+      "id": "l09_e02",
+      "type": "fill_blank",
+      "promptVi": "Chọn từ điền vào chỗ trống: '사원증이 책상 ___에 있어요.' (Thẻ nhân viên ở TRÊN bàn)",
+      "options": ["위", "아래", "안", "뒤"],
+      "answer": "위",
+      "explanationVi": "위 = phía trên; 아래 = bên dưới; 안 = bên trong; 뒤 = phía sau."
+    },
+    {
+      "id": "l09_e03",
+      "type": "multiple_choice",
+      "promptVi": "Khi giấy in A4 hết sạch, câu nói tự nhiên nhất là gì?",
+      "options": ["복사 용지가 많아요.", "복사 용지가 다 떨어졌어요.", "복사 용지가 비싸요.", "복사 용지가 예뻐요."],
+      "answer": "복사 용지가 다 떨어졌어요.",
+      "explanationVi": "'다 떨어지다' dùng cho đồ tiêu hao (giấy, mực, cà phê, pin) mang nghĩa 'hết sạch rồi'."
+    },
+    {
+      "id": "l09_e04",
+      "type": "sentence_order",
+      "promptVi": "Sắp xếp thành câu: 'Phòng họp ở bên cạnh thang máy tầng 5.'",
+      "options": ["회의실은", "엘리베이터 옆에", "5층", "있어요."],
+      "answer": "회의실은 5층 엘리베이터 옆에 있어요.",
+      "explanationVi": "Trật tự địa điểm tiếng Hàn đi từ Lớn → Nhỏ: 5층 (tầng 5) → 엘리베이터 옆 (cạnh thang máy)."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "roleplay_l09_office_tour",
+    "mode": "roleplay_chat",
+    "goalVi": "Hỏi đồng nghiệp phòng Hành chính vị trí phòng họp lớn, máy in và cách đăng ký văn phòng phẩm mới."
+  },
+  "summaryChecklist": [
+    "Gọi đúng tên các phòng ban (인사팀, 총무팀, 영업팀, 개발팀) và khu vực (회의실, 탕비실).",
+    "Mô tả vị trí theo đúng trật tự tiếng Hàn (Mốc lớn → Mốc nhỏ → Từ chỉ phương hướng).",
+    "Biết cách báo hết đồ dùng văn phòng bằng '다 떨어졌어요'."
+  ]
+}

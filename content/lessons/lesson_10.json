@@ -1,0 +1,112 @@
+{
+  "id": "lesson_10",
+  "lessonNumber": 10,
+  "stageId": "stage_2_survival",
+  "stageTitle": "Chặng 2: Sinh tồn nơi công sở",
+  "type": "office_topic",
+  "accessTier": "pro",
+  "titleVi": "Công việc hằng ngày & Lịch sinh hoạt",
+  "titleKr": "하루 일과와 업무",
+  "estimatedMinutes": 20,
+  "specialModules": ["daily_timeline"],
+  "objectives": [
+    "Nắm bộ động từ công sở theo dòng thời gian 1 ngày: 출근 (đi làm) → 메일 확인 (check mail) → 회의 (họp) → 점심 (ăn trưa) → 보고서 작성 (viết báo cáo) → 퇴근/야근 (tan làm/tăng ca).",
+    "Mô tả thói quen làm việc và trình tự công việc bằng cấu trúc '-고' (và/rồi) và '-은/ㄴ 후에' (sau khi).",
+    "Hỏi thăm tình hình bận rộn và kế hoạch ăn trưa/tan làm với đồng nghiệp."
+  ],
+  "vocabulary": [
+    { "id": "l10_v01", "korean": "출근하다 / 퇴근하다", "pronunciation": "[출근하다 / 퇴근하다]", "romanization": "chul-geun-ha-da / toe-geun-ha-da", "meaningVi": "Đi làm / Tan làm", "category": "Lịch trình", "politeness": "neutral", "exampleKr": "보통 8시 반에 출근해요.", "exampleVi": "Thường tôi đi làm lúc 8 giờ rưỡi.", "audioKey": "l10_v01" },
+    { "id": "l10_v02", "korean": "야근하다", "pronunciation": "[야근하다]", "romanization": "ya-geun-ha-da", "meaningVi": "Làm thêm giờ buổi tối (OT)", "category": "Lịch trình", "politeness": "neutral", "exampleKr": "어제는 마감 때문에 야근했어요.", "exampleVi": "Hôm qua tôi tăng ca vì deadline.", "audioKey": "l10_v02" },
+    { "id": "l10_v03", "korean": "재택근무", "pronunciation": "[재택끈무]", "romanization": "jae-taek-ggeun-mu", "meaningVi": "Làm việc từ xa tại nhà (WFH)", "category": "Chế độ làm việc", "politeness": "neutral", "exampleKr": "금요일은 재택근무예요.", "exampleVi": "Thứ Sáu là ngày làm việc tại nhà.", "audioKey": "l10_v03" },
+    { "id": "l10_v04", "korean": "보고서를 작성하다", "pronunciation": "[보고서를 작썽하다]", "romanization": "bo-go-seo-reul jak-sseong-ha-da", "meaningVi": "Soạn thảo báo cáo", "category": "Nghiệp vụ", "politeness": "neutral", "exampleKr": "오후에 주간 보고서를 작성합니다.", "exampleVi": "Buổi chiều tôi soạn báo cáo tuần.", "audioKey": "l10_v04" },
+    { "id": "l10_v05", "korean": "회의에 참석하다", "pronunciation": "[회이에 참서카다]", "romanization": "hoe-i-e cham-seo-ka-da", "meaningVi": "Tham dự cuộc họp", "category": "Nghiệp vụ", "politeness": "neutral", "exampleKr": "오전 10시 회의에 참석해요.", "exampleVi": "Tôi tham dự cuộc họp lúc 10 giờ sáng.", "audioKey": "l10_v05" },
+    { "id": "l10_v06", "korean": "업무를 정리하다", "pronunciation": "[엄무를 정리하다]", "romanization": "eom-mu-reul jeong-ni-ha-da", "meaningVi": "Sắp xếp, tổng hợp công việc", "category": "Nghiệp vụ", "politeness": "neutral", "exampleKr": "퇴근 전에 업무를 정리해요.", "exampleVi": "Trước khi tan làm tôi tổng hợp lại công việc.", "audioKey": "l10_v06" },
+    { "id": "l10_v07", "korean": "점심시간", "pronunciation": "[점심씨간]", "romanization": "jeom-sim-ssi-gan", "meaningVi": "Giờ nghỉ trưa", "category": "Sinh hoạt", "politeness": "neutral", "exampleKr": "점심시간은 12시부터 1시까지예요.", "exampleVi": "Giờ nghỉ trưa từ 12 giờ đến 1 giờ.", "audioKey": "l10_v07" },
+    { "id": "l10_v08", "korean": "출장 가다", "pronunciation": "[출짱 가다]", "romanization": "chul-jjang ga-da", "meaningVi": "Đi công tác", "category": "Lịch trình", "politeness": "neutral", "exampleKr": "다음 주에 부산으로 출장 가요.", "exampleVi": "Tuần sau tôi đi công tác Busan.", "audioKey": "l10_v08" },
+    { "id": "l10_v09", "korean": "외근", "pronunciation": "[외근]", "romanization": "oe-geun", "meaningVi": "Ra ngoài làm việc (gặp khách trong ngày)", "category": "Lịch trình", "politeness": "neutral", "exampleKr": "오후에는 외근이 있어요.", "exampleVi": "Buổi chiều tôi có lịch ra ngoài làm việc.", "audioKey": "l10_v09" },
+    { "id": "l10_v10", "korean": "칼퇴근 (칼퇴)", "pronunciation": "[칼퇴근]", "romanization": "kal-toe-geun", "meaningVi": "Tan làm đúng boong giờ (từ công sở thân mật)", "category": "Sinh hoạt", "politeness": "neutral", "exampleKr": "오늘은 꼭 칼퇴하고 싶어요!", "exampleVi": "Hôm nay nhất định muốn về đúng giờ!", "audioKey": "l10_v10" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l10_g01",
+      "pattern": "V-고 / V-(으)ㄴ 후에 / V-기 전에",
+      "titleVi": "Nối chuỗi công việc theo trình tự thời gian",
+      "explanationVi": "Dùng '-고' để liệt kê 2 việc làm nối tiếp; '-(으)ㄴ 후에' (sau khi làm A thì làm B); '-기 전에' (trước khi làm B thì làm A). Đây là 3 cấu trúc xương sống để kể lịch làm việc trong ngày.",
+      "usageTip": "Với danh từ (như 회의, 출근, 점심), gắn trực tiếp 'N 후에' hoặc 'N 전에' (VD: 회의 전에 = trước cuộc họp).",
+      "examples": [
+        { "korean": "출근해서 메일을 확인하고 일정을 정리해요.", "pronunciation": "[출그내서 메이를 화기나고 일쩡을 정리해요]", "vietnamese": "Đến công ty tôi check mail rồi sắp xếp lịch trình." },
+        { "korean": "점심을 먹은 후에 보고서를 작성할 거예요.", "pronunciation": "[점시믈 머근 후에 보고서를 작썽할 꺼예요]", "vietnamese": "Sau khi ăn trưa tôi sẽ viết báo cáo." },
+        { "korean": "퇴근하기 전에 내일 업무를 체크해요.", "pronunciation": "[퇴그나기 저네 내일 엄무를 체크해요]", "vietnamese": "Trước khi tan làm tôi kiểm tra việc ngày mai." }
+      ]
+    },
+    {
+      "id": "l10_g02",
+      "pattern": "V-고 있다",
+      "titleVi": "Diễn tả công việc đang làm tại thời điểm hiện tại",
+      "explanationVi": "Dùng để trả lời sếp hoặc đồng nghiệp khi được hỏi 'Bạn đang làm gì đấy?' (지금 뭐 하고 있어요?).",
+      "usageTip": "Khi nói về hành động của cấp trên, chuyển thành 'V-고 계시다' (VD: 팀장님은 지금 회의하고 계세요).",
+      "examples": [
+        { "korean": "지금 주간 보고서를 작성하고 있어요.", "pronunciation": "[지금 주간 보고서를 작썽하고 이써요]", "vietnamese": "Hiện tại tôi đang viết báo cáo tuần." },
+        { "korean": "고객사 메일을 확인하고 있습니다.", "pronunciation": "[고객싸 메이를 화기나고 이씀니다]", "vietnamese": "Tôi đang kiểm tra email của khách hàng ạ." }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Hỏi thăm công việc buổi sáng & rủ ăn trưa",
+    "contextVi": "Đồng nghiệp hỏi lịch làm việc hôm nay của Chiến và rủ đi ăn trưa cùng nhóm.",
+    "lines": [
+      { "speaker": "수진", "role": "Đồng nghiệp", "korean": "치엔 씨, 오늘 오전에 많이 바빠요?", "pronunciation": "[치엔 씨, 오늘 오저네 마니 바빠요]", "vietnamese": "Chiến ơi, sáng nay bạn có bận lắm không?", "audioKey": "l10_d01" },
+      { "speaker": "치엔", "role": "Nhân viên", "korean": "네, 메일을 확인하고 지금 팀 회의 자료를 만들고 있어요.", "pronunciation": "[네, 메이를 화기나고 지금 팀 회이 자료를 만들고 이써요]", "vietnamese": "Có, mình check mail xong và giờ đang làm tài liệu họp nhóm.", "audioKey": "l10_d02" },
+      { "speaker": "수진", "role": "Đồng nghiệp", "korean": "고생 많네요. 12시에 회의 끝난 후에 같이 점심 먹을래요?", "pronunciation": "[고생 만네요. 열두 시에 회이 끈난 후에 가치 점심 머글래요]", "vietnamese": "Vất vả quá. Sau khi họp xong lúc 12 giờ đi ăn trưa cùng không?", "audioKey": "l10_d03" },
+      { "speaker": "치엔", "role": "Nhân viên", "korean": "좋아요! 오후에는 외근이 있어서 든든하게 먹어야 해요.", "pronunciation": "[조아요! 오후에는 외그니 이써서 든드나게 머거야 해요]", "vietnamese": "Tuyệt quá! Chiều mình có lịch ra ngoài gặp khách nên phải ăn no mới được.", "audioKey": "l10_d04" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Phân biệt '외근' và '출장'",
+    "content": "'외근' là ra ngoài văn phòng gặp khách hàng/đối tác vài tiếng rồi về trong ngày (trong cùng thành phố). Còn '출장' là đi công tác xa (tỉnh khác hoặc nước ngoài), thường kéo dài từ 1 ngày trở lên."
+  },
+  "exercises": [
+    {
+      "id": "l10_e01",
+      "type": "multiple_choice",
+      "promptVi": "Cụm từ '보고서를 작성하다' có nghĩa là gì?",
+      "options": ["In báo cáo", "Soạn thảo báo cáo", "Nộp báo cáo", "Hủy báo cáo"],
+      "answer": "Soạn thảo báo cáo",
+      "explanationVi": "작성하다 (tác thành) = viết, soạn thảo tài liệu/báo cáo một cách trang trọng."
+    },
+    {
+      "id": "l10_e02",
+      "type": "fill_blank",
+      "promptVi": "Điền ngữ pháp chỉ hành động đang diễn ra: '지금 거래처 메일을 확인하___.' (Đang kiểm tra)",
+      "options": ["고 있어요", "기 전에", "은 후에", "고 싶어요"],
+      "answer": "고 있어요",
+      "explanationVi": "'V-고 있다' diễn tả hành động đang diễn ra ở hiện tại."
+    },
+    {
+      "id": "l10_e03",
+      "type": "multiple_choice",
+      "promptVi": "Từ '재택근무' có nghĩa là gì?",
+      "options": ["Làm thêm giờ", "Đi công tác", "Làm việc từ xa tại nhà", "Nghỉ phép năm"],
+      "answer": "Làm việc từ xa tại nhà",
+      "explanationVi": "재택 (tại gia) + 근무 (cần vụ/làm việc) = Work From Home."
+    },
+    {
+      "id": "l10_e04",
+      "type": "sentence_order",
+      "promptVi": "Sắp xếp thành câu: 'Trước khi tan làm tôi tổng hợp công việc.'",
+      "options": ["업무를", "퇴근하기 전에", "정리해요."],
+      "answer": "퇴근하기 전에 업무를 정리해요.",
+      "explanationVi": "Mệnh đề thời gian '퇴근하기 전에' đặt đầu câu, sau đó là tân ngữ '업무를' + động từ '정리해요'."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "roleplay_l10_daily_routine",
+    "mode": "roleplay_chat",
+    "goalVi": "Kể lại lịch làm việc sáng – chiều của bạn và hỏi đồng nghiệp xem hôm nay có phải tăng ca (야근) không."
+  },
+  "summaryChecklist": [
+    "Mô tả trọn vẹn lịch làm việc 1 ngày bằng động từ công sở chuẩn (출근, 확인, 작성, 참석, 퇴근).",
+    "Sử dụng thuần thục '-고', '-(으)ㄴ 후에', '-기 전에' và '-고 있다'.",
+    "Phân biệt rõ 외근 (đi gặp khách trong ngày), 출장 (công tác xa) và 재택근무 (WFH)."
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "lesson_15",
+  "lessonNumber": 15,
+  "stageId": "stage_3_operations",
+  "stageTitle": "Chặng 3: Xử lý nghiệp vụ hằng ngày",
+  "type": "office_topic",
+  "accessTier": "pro",
+  "titleVi": "Xử lý vấn đề & Xin lỗi trong công việc",
+  "titleKr": "문제 해결과 사과",
+  "estimatedMinutes": 22,
+  "specialModules": ["branching_scenario"],
+  "objectives": [
+    "Áp dụng công thức 3 bước xử lý sự cố chuyên nghiệp: (1) Xin lỗi thẳng thắn → (2) Nêu nguyên nhân ngắn gọn, không đổ lỗi → (3) Đề xuất phương án khắc phục & cam kết không tái diễn.",
+    "Nắm từ vựng sự cố công việc: 실수 (sai sót), 착오 (nhầm lẫn), 오류 (lỗi kỹ thuật), 원인 (nguyên nhân), 대책 (biện pháp), 재발 방지 (ngăn tái diễn).",
+    "Sử dụng cấu trúc nêu nguyên nhân khách quan '-기 때문에 / -아/어서' và cam kết '다시는 ~지 않도록 하겠습니다'."
+  ],
+  "vocabulary": [
+    { "id": "l15_v01", "korean": "실수 / 착오", "pronunciation": "[실쑤 / 차고]", "romanization": "sil-ssu / cha-go", "meaningVi": "Sai sót / Sự nhầm lẫn", "category": "Sự cố", "politeness": "neutral", "exampleKr": "제 착오로 잘못된 파일을 보냈습니다.", "exampleVi": "Do nhầm lẫn của em mà đã gửi nhầm file ạ.", "audioKey": "l15_v01" },
+    { "id": "l15_v02", "korean": "오류 / 문제 발생", "pronunciation": "[오류 / 문제 발쌩]", "romanization": "o-ryu / mun-je bal-ssaeng", "meaningVi": "Lỗi hệ thống/số liệu / Phát sinh sự cố", "category": "Sự cố", "politeness": "neutral", "exampleKr": "시스템에 오류가 발생했습니다.", "exampleVi": "Hệ thống đã phát sinh lỗi ạ.", "audioKey": "l15_v02" },
+    { "id": "l15_v03", "korean": "원인 파악", "pronunciation": "[워닌 파악]", "romanization": "wo-nin pa-ak", "meaningVi": "Tìm hiểu, nắm rõ nguyên nhân", "category": "Xử lý", "politeness": "neutral", "exampleKr": "현재 정확한 원인을 파악 중입니다.", "exampleVi": "Hiện tại đang tìm hiểu chính xác nguyên nhân ạ.", "audioKey": "l15_v03" },
+    { "id": "l15_v04", "korean": "해결 방안 / 대책", "pronunciation": "[해결 방한 / 대책]", "romanization": "hae-gyeol bang-an / dae-chaek", "meaningVi": "Phương án giải quyết / Đối sách", "category": "Xử lý", "politeness": "neutral", "exampleKr": "해결 방안을 마련했습니다.", "exampleVi": "Em đã chuẩn bị phương án giải quyết ạ.", "audioKey": "l15_v04" },
+    { "id": "l15_v05", "korean": "불편을 끼치다", "pronunciation": "[불펴늘 끼치다]", "romanization": "bul-pyeo-neul kki-chi-da", "meaningVi": "Gây bất tiện, phiền hà", "category": "Xin lỗi", "politeness": "honorific", "exampleKr": "업무에 불편을 끼쳐 드려 죄송합니다.", "exampleVi": "Thành thật xin lỗi vì đã gây bất tiện cho công việc ạ.", "audioKey": "l15_v05" },
+    { "id": "l15_v06", "korean": "혼선을 드리다", "pronunciation": "[혼서늘 드리다]", "romanization": "hon-seo-neul deu-ri-da", "meaningVi": "Gây hiểu nhầm, rối loạn thông tin", "category": "Xin lỗi", "politeness": "honorific", "exampleKr": "일정 변경으로 혼선을 드려 죄송합니다.", "exampleVi": "Xin lỗi vì thay đổi lịch gây nhầm lẫn ạ.", "audioKey": "l15_v06" },
+    { "id": "l15_v07", "korean": "즉시 / 바로", "pronunciation": "[즉씨 / 바로]", "romanization": "jeuk-ssi / ba-ro", "meaningVi": "Ngay lập tức", "category": "Xử lý", "politeness": "neutral", "exampleKr": "즉시 수정해서 다시 보내 드리겠습니다.", "exampleVi": "Em sẽ sửa ngay lập tức và gửi lại ạ.", "audioKey": "l15_v07" },
+    { "id": "l15_v08", "korean": "재발 방지", "pronunciation": "[재발 방지]", "romanization": "jae-bal bang-ji", "meaningVi": "Ngăn ngừa tái diễn", "category": "Cam kết", "politeness": "neutral", "exampleKr": "재발 방지를 위해 체크리스트를 만들었습니다.", "exampleVi": "Để tránh tái diễn, em đã tạo bảng kiểm tra ạ.", "audioKey": "l15_v08" },
+    { "id": "l15_v09", "korean": "양해 부탁드립니다", "pronunciation": "[양해 부닥뜨림니다]", "romanization": "yang-hae bu-tak-deu-rim-ni-da", "meaningVi": "Kính mong anh/chị thông cảm", "category": "Xin lỗi", "politeness": "honorific", "exampleKr": "조금 지연되는 점 양해 부탁드립니다.", "exampleVi": "Mong anh/chị thông cảm vì có chút chậm trễ ạ.", "audioKey": "l15_v09" },
+    { "id": "l15_v10", "korean": "주의하다", "pronunciation": "[주이하다]", "romanization": "ju-i-ha-da", "meaningVi": "Cẩn thận, chú ý", "category": "Cam kết", "politeness": "neutral", "exampleKr": "앞으로 더욱 주의하겠습니다.", "exampleVi": "Từ nay em sẽ cẩn thận hơn nữa ạ.", "audioKey": "l15_v10" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l15_g01",
+      "pattern": "V-아/어 드려(서) 대단히 죄송합니다",
+      "titleVi": "Xin lỗi trang trọng gắn rõ tác động đã gây ra",
+      "explanationVi": "Khi xin lỗi trong công việc, thay vì chỉ nói cộc lốc '죄송합니다', người Hàn nêu rõ tác động như '불편을 끼쳐 드려' (gây bất tiện), '기다리게 해 드려' (để phải chờ), '혼선을 드려' (gây nhầm lẫn) + '대단히 죄송합니다'.",
+      "usageTip": "Dùng '진심으로 사과드립니다' (Thành thật tạ lỗi) cho các lỗi nghiêm trọng với khách hàng/đối tác.",
+      "examples": [
+        { "korean": "잘못된 파일로 혼선을 드려 대단히 죄송합니다.", "pronunciation": "[잘몯뙨 파일로 혼서늘 드려 대다니 죄송함니다]", "vietnamese": "Thành thật xin lỗi vì file sai đã gây nhầm lẫn ạ." },
+        { "korean": "납품이 지연되어 불편을 끼쳐 드려 죄송합니다.", "pronunciation": "[납푸미 지연되어 불펴늘 끼쳐 드려 죄송함니다]", "vietnamese": "Xin lỗi vì giao hàng trễ đã gây bất tiện cho quý công ty ạ." }
+      ]
+    },
+    {
+      "id": "l15_g02",
+      "pattern": "다시는 V-지 않도록 하겠습니다",
+      "titleVi": "Cam kết mạnh mẽ không để sai sót lặp lại",
+      "explanationVi": "Cấu trúc '-지 않도록 하겠습니다' (Tôi sẽ làm sao để không...) thể hiện thái độ cầu thị và tinh thần trách nhiệm cao trước sếp Hàn.",
+      "usageTip": "Kết hợp với hành động cụ thể: '...이중으로 확인하겠습니다' (Em sẽ kiểm tra 2 lần).",
+      "examples": [
+        { "korean": "다시는 같은 실수가 발생하지 않도록 하겠습니다.", "pronunciation": "[다시는 가튼 실쑤가 발쌩하지 안토록 하겓씀니다]", "vietnamese": "Em cam kết sẽ không để sai sót tương tự xảy ra lần nữa ạ." },
+        { "korean": "앞으로는 제출 전에 꼼꼼히 확인하도록 하겠습니다.", "pronunciation": "[아프로는 제출 저네 꼼꼬미 화기나도록 하겓씀니다]", "vietnamese": "Từ nay em sẽ kiểm tra thật kỹ trước khi nộp ạ." }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Báo cáo và khắc phục sự cố gửi nhầm bảng báo giá",
+    "contextVi": "Chiến phát hiện mình vừa gửi nhầm phiên bản cũ của bảng báo giá cho đối tác nên lập tức báo cáo Trưởng nhóm.",
+    "lines": [
+      { "speaker": "치엔", "role": "Nhân viên", "korean": "팀장님, 정말 죄송합니다. 제가 착오로 구버전 견적서를 거래처에 보냈습니다.", "pronunciation": "[팀장님, 정말 죄송함니다. 제가 차고로 구버전 견적써를 거래처에 보냗씀니다]", "vietnamese": "Trưởng nhóm ơi, em thật sự xin lỗi ạ. Do nhầm lẫn của em mà đã gửi bản báo giá cũ cho đối tác ạ.", "audioKey": "l15_d01" },
+      { "speaker": "박 팀장님", "role": "Trưởng nhóm", "korean": "어이쿠, 큰일이네요. 거래처에서 이미 확인했나요?", "pronunciation": "[어이쿠, 크니리네요. 거래처에서 이미 화기냗나요]", "vietnamese": "Ôi trời, gay đấy. Bên đối tác đã xem chưa?", "audioKey": "l15_d02" },
+      { "speaker": "치엔", "role": "Nhân viên", "korean": "방금 정정 메일을 보내고 담당자분께 바로 전화드려 양해를 구했습니다. 다행히 수정본으로 진행하기로 했습니다.", "pronunciation": "[방금 정정 메이를 보내고 담당자분께 바로 전화드려 양해를 구핻씀니다. 다행히 수정보느로 진행하기로 핻씀니다]", "vietnamese": "Em vừa gửi mail đính chính và gọi điện ngay cho người phụ trách để xin thông cảm rồi ạ. May mắn là họ đồng ý dùng bản sửa rồi ạ.", "audioKey": "l15_d03" },
+      { "speaker": "박 팀장님", "role": "Trưởng nhóm", "korean": "빠르게 대처했네요. 다음부터는 발송 전에 파일 날짜를 꼭 두 번 확인하세요.", "pronunciation": "[빠르게 대처핸네요. 다음부터는 발쏭 저네 파일 날짤 꼭 두 번 화기나세요]", "vietnamese": "Xử lý nhanh đấy. Lần sau trước khi gửi nhất định kiểm tra ngày của file 2 lần nhé.", "audioKey": "l15_d04" },
+      { "speaker": "치엔", "role": "Nhân viên", "korean": "네, 앞으로는 다시는 이런 실수가 없도록 주의하겠습니다.", "pronunciation": "[네, 아프로는 다시는 이런 실쑤가 업또록 주이하겓씀니다]", "vietnamese": "Vâng ạ, từ nay em sẽ cẩn thận để không bao giờ xảy ra lỗi này nữa ạ.", "audioKey": "l15_d05" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Quy tắc vàng 'Báo tin xấu trước' (나쁜 소식부터 보고)",
+    "content": "Trong công ty Hàn, giấu lỗi là tối kỵ. Khi xảy ra sự cố, hãy báo cáo NGAY LẬP TỨC kèm 1–2 phương án khắc phục bạn đã nghĩ sẵn. Sếp sẽ đánh giá cao tốc độ xử lý (빠른 대처) hơn là việc bạn viện cớ biện minh."
+  },
+  "exercises": [
+    {
+      "id": "l15_e01",
+      "type": "multiple_choice",
+      "promptVi": "Cụm từ '업무에 불편을 끼쳐 드려 죄송합니다' có nghĩa là gì?",
+      "options": ["Cảm ơn vì đã hỗ trợ công việc", "Xin lỗi vì đã gây bất tiện cho công việc ạ", "Công việc hôm nay rất thuận lợi", "Tôi muốn đổi công việc khác"],
+      "answer": "Xin lỗi vì đã gây bất tiện cho công việc ạ",
+      "explanationVi": "불편을 끼치다 = gây bất tiện, phiền hà."
+    },
+    {
+      "id": "l15_e02",
+      "type": "fill_blank",
+      "promptVi": "Điền cụm từ phù hợp: '조금 지연되는 점 ___ 부탁드립니다.' (Kính mong thông cảm)",
+      "options": ["양해", "예약", "결재", "복장"],
+      "answer": "양해",
+      "explanationVi": "'양해 부탁드립니다' = Kính mong anh/chị thông cảm / lượng thứ."
+    },
+    {
+      "id": "l15_e03",
+      "type": "multiple_choice",
+      "promptVi": "Đâu là phản ứng chuyên nghiệp nhất khi phát hiện lỗi số liệu trong báo cáo vừa gửi?",
+      "options": ["Im lặng đợi xem sếp có phát hiện không", "Đổ lỗi cho đồng nghiệp nhập dữ liệu", "Báo cáo ngay cho sếp, nhận lỗi thẳng thắn và gửi kèm bản đã sửa", "Xóa email rồi nghỉ phép"],
+      "answer": "Báo cáo ngay cho sếp, nhận lỗi thẳng thắn và gửi kèm bản đã sửa",
+      "explanationVi": "Công thức 3 bước: Nhận lỗi nhanh → Khắc phục ngay → Cam kết 재발 방지 (không tái diễn)."
+    },
+    {
+      "id": "l15_e04",
+      "type": "sentence_order",
+      "promptVi": "Sắp xếp câu cam kết: 'Sẽ không để sai sót tương tự xảy ra lần nữa ạ.'",
+      "options": ["발생하지", "다시는", "같은 실수가", "않도록 하겠습니다."],
+      "answer": "다시는 같은 실수가 발생하지 않도록 하겠습니다.",
+      "explanationVi": "다시는 (không bao giờ nữa) + 같은 실수가 (sai sót tương tự) + 발생하지 않도록 하겠습니다."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "roleplay_l15_crisis_apology",
+    "mode": "roleplay_chat",
+    "goalVi": "Báo cáo sếp về sự cố nhầm lẫn lịch giao hàng, giữ bình tĩnh không đổ lỗi, nêu ngay biện pháp xử lý và cam kết ngăn tái diễn."
+  },
+  "summaryChecklist": [
+    "Áp dụng đúng công thức 3 bước: Xin lỗi (불편을 끼쳐 드려 죄송합니다) → Khắc phục (즉시 수정) → Cam kết (다시는 ~지 않도록 하겠습니다).",
+    "Nắm chắc từ vựng xử lý khủng hoảng: 실수, 착오, 오류, 원인 파악, 대책, 양해, 재발 방지.",
+    "Tuyệt đối tránh viện cớ đổ lỗi khi báo cáo sự cố."
+  ]
+}

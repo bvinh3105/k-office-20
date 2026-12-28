@@ -1,0 +1,111 @@
+{
+  "id": "lesson_07",
+  "lessonNumber": 7,
+  "stageId": "stage_2_survival",
+  "stageTitle": "Chặng 2: Sinh tồn nơi công sở",
+  "type": "office_topic",
+  "accessTier": "free",
+  "titleVi": "Chào hỏi công sở & Giới thiệu bản thân",
+  "titleKr": "직장 인사와 자기소개",
+  "estimatedMinutes": 20,
+  "specialModules": ["name_card_builder"],
+  "objectives": [
+    "Chào hỏi đúng ngữ cảnh công sở Hàn Quốc (sáng gặp nhau, ra về, lần đầu gặp sếp & đồng nghiệp).",
+    "Giới thiệu trọn vẹn Tên, Quốc tịch, Phòng ban, Chức vụ và Câu kết thiện chí bằng đuôi trang trọng.",
+    "Thực hành hội thoại ngày đầu tiên đi làm cùng AI Trưởng nhóm."
+  ],
+  "vocabulary": [
+    { "id": "l07_v01", "korean": "신입 사원", "pronunciation": "[시닙 싸원]", "romanization": "si-nip sa-won", "meaningVi": "Nhân viên mới", "category": "Chức vụ", "politeness": "neutral", "exampleKr": "저는 이번에 입사한 신입 사원입니다.", "exampleVi": "Tôi là nhân viên mới vào công ty đợt này.", "audioKey": "l07_v01" },
+    { "id": "l07_v02", "korean": "팀장님", "pronunciation": "[팀장님]", "romanization": "tim-jang-nim", "meaningVi": "Trưởng nhóm (gọi kính trọng)", "category": "Chức vụ", "politeness": "honorific", "exampleKr": "팀장님, 안녕하세요?", "exampleVi": "Chào anh/chị trưởng nhóm ạ.", "audioKey": "l07_v02" },
+    { "id": "l07_v03", "korean": "과장님", "pronunciation": "[과장님]", "romanization": "gwa-jang-nim", "meaningVi": "Trưởng phòng (Manager)", "category": "Chức vụ", "politeness": "honorific", "exampleKr": "김 과장님께 인사드렸습니다.", "exampleVi": "Tôi đã chào anh trưởng phòng Kim ạ.", "audioKey": "l07_v03" },
+    { "id": "l07_v04", "korean": "담당", "pronunciation": "[담당]", "romanization": "dam-dang", "meaningVi": "Phụ trách", "category": "Công việc", "politeness": "neutral", "exampleKr": "마케팅 담당입니다.", "exampleVi": "Tôi phụ trách mảng marketing.", "audioKey": "l07_v04" },
+    { "id": "l07_v05", "korean": "영업팀", "pronunciation": "[영엄팀]", "romanization": "yeong-eop-tim", "meaningVi": "Nhóm kinh doanh (Sales team)", "category": "Phòng ban", "politeness": "neutral", "exampleKr": "영업팀 소속입니다.", "exampleVi": "Tôi thuộc nhóm kinh doanh.", "audioKey": "l07_v05" },
+    { "id": "l07_v06", "korean": "인사팀", "pronunciation": "[인사팀]", "romanization": "in-sa-tim", "meaningVi": "Phòng nhân sự (HR)", "category": "Phòng ban", "politeness": "neutral", "exampleKr": "인사팀에서 왔습니다.", "exampleVi": "Tôi đến từ phòng nhân sự.", "audioKey": "l07_v06" },
+    { "id": "l07_v07", "korean": "처음 뵙겠습니다", "pronunciation": "[처음 봽겓씀니다]", "romanization": "cheo-eum boep-get-sseum-ni-da", "meaningVi": "Rất hân hạnh được gặp lần đầu", "category": "Chào hỏi", "politeness": "hapsyo", "exampleKr": "처음 뵙겠습니다. 민지입니다.", "exampleVi": "Lần đầu gặp mặt ạ. Tôi là Minji.", "audioKey": "l07_v07" },
+    { "id": "l07_v08", "korean": "잘 부탁드립니다", "pronunciation": "[잘 부닥뜨림니다]", "romanization": "jal bu-tak-deu-rim-ni-da", "meaningVi": "Rất mong được anh/chị giúp đỡ", "category": "Chào hỏi", "politeness": "hapsyo", "exampleKr": "앞으로 잘 부탁드립니다.", "exampleVi": "Từ nay về sau rất mong được giúp đỡ ạ.", "audioKey": "l07_v08" },
+    { "id": "l07_v09", "korean": "수고하셨습니다", "pronunciation": "[수고하셛씀니다]", "romanization": "su-go-ha-syeot-sseum-ni-da", "meaningVi": "Anh/chị đã vất vả rồi ạ (chào lúc tan làm)", "category": "Chào hỏi", "politeness": "hapsyo", "exampleKr": "오늘도 수고하셨습니다!", "exampleVi": "Hôm nay mọi người cũng vất vả rồi ạ!", "audioKey": "l07_v09" },
+    { "id": "l07_v10", "korean": "먼저 들어가겠습니다", "pronunciation": "[먼저 드러가겓씀니다]", "romanization": "meon-jeo deu-reo-ga-get-sseum-ni-da", "meaningVi": "Em xin phép về trước ạ", "category": "Chào hỏi", "politeness": "hapsyo", "exampleKr": "팀장님, 먼저 들어가겠습니다.", "exampleVi": "Trưởng nhóm ơi, em xin phép về trước ạ.", "audioKey": "l07_v10" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l07_g01",
+      "pattern": "N은/는 N입니다 / N입니까?",
+      "titleVi": "Giới thiệu danh tính & đặt câu hỏi trang trọng",
+      "explanationVi": "Dùng trong môi trường công sở, buổi ra mắt, gặp cấp trên hoặc đối tác. Danh từ có Batchim đi với '은', không có Batchim đi với '는'.",
+      "usageTip": "Dù dùng '입니다' nhưng phát âm luôn là [임니다]. Khi giới thiệu tên nước ngoài không có họ, gọi Tên + 입니다.",
+      "examples": [
+        { "korean": "저는 베트남에서 온 치엔입니다.", "pronunciation": "[저는 베트나메서 온 치에님니다]", "vietnamese": "Tôi là Chiến đến từ Việt Nam ạ." },
+        { "korean": "어느 부서 담당입니까?", "pronunciation": "[어느 부서 담당임니까]", "vietnamese": "Anh/chị phụ trách bộ phận nào ạ?" }
+      ]
+    },
+    {
+      "id": "l07_g02",
+      "pattern": "N 소속입니다 / N을/를 맡고 있습니다",
+      "titleVi": "Nói rõ phòng ban trực thuộc và mảng công việc đảm nhận",
+      "explanationVi": "Cấu trúc '소속입니다' dùng để giới thiệu mình thuộc phòng/nhóm nào; '을/를 맡고 있습니다' diễn tả vị trí/nghiệp vụ đang đảm nhiệm rất chuyên nghiệp.",
+      "usageTip": "N có Batchim + 을, không có Batchim + 를.",
+      "examples": [
+        { "korean": "저는 개발팀 소속입니다.", "pronunciation": "[저는 개발팀 소속임니다]", "vietnamese": "Tôi thuộc nhóm phát triển sản phẩm (Dev)." },
+        { "korean": "해외 영업을 맡고 있습니다.", "pronunciation": "[해외 영업을 마꼬 이씀니다]", "vietnamese": "Tôi đang đảm nhận mảng kinh doanh quốc tế." }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Ngày đầu tiên nhận việc tại công ty Hàn",
+    "contextVi": "Chiến (nhân viên mới) lần đầu gặp Trưởng nhóm Park tại văn phòng vào buổi sáng.",
+    "lines": [
+      { "speaker": "치엔", "role": "Nhân viên mới", "korean": "안녕하세요. 처음 뵙겠습니다. 이번에 입사한 신입 사원 치엔입니다.", "pronunciation": "[안녕하세요. 처음 봽겓씀니다. 이버네 입싸한 시닙 싸원 치에님니다]", "vietnamese": "Xin chào ạ. Rất hân hạnh gặp lần đầu. Em là Chiến, nhân viên mới vào đợt này ạ.", "audioKey": "l07_d01" },
+      { "speaker": "박 팀장님", "role": "Trưởng nhóm", "korean": "어서 오세요, 치엔 씨! 저는 마케팅팀 박 팀장입니다. 반갑습니다.", "pronunciation": "[어서 오세요, 치엔 씨! 저는 마케팅팀 박 팀장임니다. 반갑씀니다]", "vietnamese": "Chào mừng Chiến! Tôi là trưởng nhóm Park của team Marketing. Rất vui được gặp.", "audioKey": "l07_d02" },
+      { "speaker": "치엔", "role": "Nhân viên mới", "korean": "앞으로 열심히 배우겠습니다. 잘 부탁드립니다.", "pronunciation": "[아프로 열시미 배우겓씀니다. 잘 부닥뜨림니다]", "vietnamese": "Từ nay em sẽ cố gắng học hỏi chăm chỉ ạ. Rất mong được anh giúp đỡ.", "audioKey": "l07_d03" },
+      { "speaker": "박 팀장님", "role": "Trưởng nhóm", "korean": "네, 궁금한 것이 있으면 언제든지 물어보세요.", "pronunciation": "[네, 궁금한 거시 이쓰면 언제든지 물어보세요]", "vietnamese": "Ừ, có gì thắc mắc cứ hỏi bất cứ lúc nào nhé.", "audioKey": "l07_d04" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Lưu ý quan trọng về câu '수고하세요' với cấp trên",
+    "content": "Không dùng '수고하세요' (Hãy làm việc vất vả nhé) với cấp trên vì mang sắc thái đánh giá từ trên xuống. Thay vào đó, khi tan làm về trước sếp, hãy nói: '먼저 들어가겠습니다' (Em xin phép về trước) hoặc '고생 많으셨습니다' (Sếp đã vất vả nhiều rồi ạ)."
+  },
+  "exercises": [
+    {
+      "id": "l07_e01",
+      "type": "multiple_choice",
+      "promptVi": "Lần đầu gặp trưởng phòng người Hàn, câu chào trang trọng nhất là gì?",
+      "options": ["안녕!", "처음 뵙겠습니다.", "수고하세요.", "잘 지냈어?"],
+      "answer": "처음 뵙겠습니다.",
+      "explanationVi": "'처음 뵙겠습니다' là câu chào chuẩn mực và lịch sự nhất khi lần đầu gặp cấp trên/đối tác."
+    },
+    {
+      "id": "l07_e02",
+      "type": "fill_blank",
+      "promptVi": "Hoàn thành câu giới thiệu: '저는 인사팀 ___입니다.' (Tôi thuộc phòng nhân sự)",
+      "options": ["소속", "담당", "회사", "사원"],
+      "answer": "소속",
+      "explanationVi": "'[Phòng ban] 소속입니다' nghĩa là 'Tôi trực thuộc [phòng ban]'."
+    },
+    {
+      "id": "l07_e03",
+      "type": "multiple_choice",
+      "promptVi": "Khi tan làm về trước trưởng nhóm, bạn nên nói câu nào để tránh thất lễ?",
+      "options": ["팀장님, 수고하세요!", "팀장님, 먼저 들어가겠습니다.", "팀장님, 잘 가세요.", "팀장님, 안녕히 주무세요."],
+      "answer": "팀장님, 먼저 들어가겠습니다.",
+      "explanationVi": "Người Hàn dùng '먼저 들어가겠습니다' (Tôi xin phép về trước) khi rời văn phòng trước cấp trên hoặc đồng nghiệp."
+    },
+    {
+      "id": "l07_e04",
+      "type": "sentence_order",
+      "promptVi": "Sắp xếp thành câu hoàn chỉnh: 'Từ nay rất mong được giúp đỡ ạ.'",
+      "options": ["잘", "앞으로", "부탁드립니다."],
+      "answer": "앞으로 잘 부탁드립니다.",
+      "explanationVi": "Trật tự chuẩn: 앞으로 (từ nay về sau) + 잘 (tốt) + 부탁드립니다 (kính nhờ)."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "roleplay_l07_first_day",
+    "mode": "roleplay_chat",
+    "goalVi": "Nhập vai nhân viên mới ngày đầu tiên đi làm, chào hỏi và giới thiệu tên, phòng ban với AI Trưởng nhóm Park."
+  },
+  "summaryChecklist": [
+    "Tự giới thiệu trôi chảy trong 30 giây: Chào → Tên/Nước → Phòng ban/Mảng phụ trách → Câu kết.",
+    "Phân biệt đúng câu chào buổi sáng, lần đầu gặp và lúc tan làm về trước.",
+    "Nhớ tránh dùng '수고하세요' trực tiếp với cấp trên."
+  ]
+}

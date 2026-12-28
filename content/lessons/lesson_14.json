@@ -1,0 +1,111 @@
+{
+  "id": "lesson_14",
+  "lessonNumber": 14,
+  "stageId": "stage_3_operations",
+  "stageTitle": "Chặng 3: Xử lý nghiệp vụ hằng ngày",
+  "type": "office_topic",
+  "accessTier": "pro",
+  "titleVi": "Nhờ vả, Xin phép & Quy định công sở",
+  "titleKr": "요청, 허락과 사내 규정",
+  "estimatedMinutes": 20,
+  "specialModules": ["branching_scenario"],
+  "objectives": [
+    "Nhờ đồng nghiệp hoặc đối tác hỗ trợ một cách mềm mại, lịch sự ('-아/어 주실 수 있을까요?', '부탁드려도 될까요?').",
+    "Xin nghỉ phép năm (연차), nghỉ nửa ngày (반차), về sớm (조퇴) đúng quy trình phê duyệt (결재).",
+    "Hiểu và diễn đạt nội quy, quy định bảo mật công ty bằng '-(으)면 안 됩니다' và '-아/어야 합니다'."
+  ],
+  "vocabulary": [
+    { "id": "l14_v01", "korean": "연차 / 반차", "pronunciation": "[연차 / 반차]", "romanization": "yeon-cha / ban-cha", "meaningVi": "Nghỉ phép năm (cả ngày) / Nghỉ nửa ngày", "category": "Nghỉ phép", "politeness": "neutral", "exampleKr": "다음 주 금요일에 연차를 쓰고 싶습니다.", "exampleVi": "Tuần sau thứ Sáu em muốn xin nghỉ phép năm ạ.", "audioKey": "l14_v01" },
+    { "id": "l14_v02", "korean": "조퇴 / 지각", "pronunciation": "[조퇴 / 지각]", "romanization": "jo-toe / ji-gak", "meaningVi": "Về sớm / Đi muộn", "category": "Chấm công", "politeness": "neutral", "exampleKr": "병원 예약 때문에 조퇴해도 될까요?", "exampleVi": "Vì có lịch khám bệnh, em xin về sớm được không ạ?", "audioKey": "l14_v02" },
+    { "id": "l14_v03", "korean": "결재 / 승인", "pronunciation": "[결째 / 승인]", "romanization": "gyeol-jjae / seung-in", "meaningVi": "Phê duyệt (tài liệu/đơn từ) / Chấp thuận", "category": "Quy trình", "politeness": "neutral", "exampleKr": "팀장님께 휴가 결재를 올렸습니다.", "exampleVi": "Em đã trình đơn nghỉ phép lên trưởng nhóm phê duyệt ạ.", "audioKey": "l14_v03" },
+    { "id": "l14_v04", "korean": "사내 규정", "pronunciation": "[사내 규정]", "romanization": "sa-nae gyu-jeong", "meaningVi": "Nội quy công ty", "category": "Quy định", "politeness": "neutral", "exampleKr": "사내 규정을 꼭 지켜야 합니다.", "exampleVi": "Nhất định phải tuân thủ nội quy công ty.", "audioKey": "l14_v04" },
+    { "id": "l14_v05", "korean": "보안 / 기밀", "pronunciation": "[보안 / 기밀]", "romanization": "bo-an / gi-mil", "meaningVi": "Bảo mật / Thông tin tuyệt mật", "category": "Quy định", "politeness": "neutral", "exampleKr": "회사 보안 자료는 외부 유출이 금지됩니다.", "exampleVi": "Cấm mang tài liệu bảo mật công ty ra ngoài.", "audioKey": "l14_v05" },
+    { "id": "l14_v06", "korean": "인수인계", "pronunciation": "[인수인계]", "romanization": "in-su-in-gye", "meaningVi": "Bàn giao công việc", "category": "Quy trình", "politeness": "neutral", "exampleKr": "휴가 가기 전에 업무 인수인계를 마쳤습니다.", "exampleVi": "Em đã hoàn tất bàn giao công việc trước khi nghỉ phép.", "audioKey": "l14_v06" },
+    { "id": "l14_v07", "korean": "요청하다", "pronunciation": "[요청하다]", "romanization": "yo-cheong-ha-da", "meaningVi": "Yêu cầu, đề nghị", "category": "Nhờ vả", "politeness": "neutral", "exampleKr": "자료 수정을 요청드렸습니다.", "exampleVi": "Em đã đề nghị chỉnh sửa tài liệu ạ.", "audioKey": "l14_v07" },
+    { "id": "l14_v08", "korean": "협조", "pronunciation": "[협쪼]", "romanization": "hyeop-jjo", "meaningVi": "Sự hợp tác, phối hợp", "category": "Phối hợp", "politeness": "neutral", "exampleKr": "적극적인 협조 부탁드립니다.", "exampleVi": "Rất mong nhận được sự phối hợp tích cực ạ.", "audioKey": "l14_v08" },
+    { "id": "l14_v09", "korean": "복장 규정", "pronunciation": "[복짱 규정]", "romanization": "bok-jjang gyu-jeong", "meaningVi": "Quy định trang phục (Dress code)", "category": "Quy định", "politeness": "neutral", "exampleKr": "금요일은 자유 복장입니다.", "exampleVi": "Thứ Sáu được mặc trang phục tự do.", "audioKey": "l14_v09" },
+    { "id": "l14_v10", "korean": "번거로우시겠지만", "pronunciation": "[번거로우시겓찌만]", "romanization": "beon-geo-ro-u-si-get-jji-man", "meaningVi": "Dù hơi phiền anh/chị một chút nhưng...", "category": "Cụm đệm lịch sự", "politeness": "honorific", "exampleKr": "번거로우시겠지만 확인 부탁드립니다.", "exampleVi": "Hơi phiền anh/chị một chút nhưng xin vui lòng kiểm tra giúp ạ.", "audioKey": "l14_v10" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l14_g01",
+      "pattern": "V-아/어 주실 수 있을까요? / V-아/어도 될까요?",
+      "titleVi": "Nhờ vả & Xin phép siêu lịch sự trong công sở",
+      "explanationVi": "Dùng '-아/어 주실 수 있을까요?' (Anh/chị có thể làm giúp... được không ạ?) mềm mại hơn nhiều so với mệnh lệnh '-아/어 주세요'. Dùng '-아/어도 될까요?' (hoặc '-아/어도 되겠습니까?') để xin phép cấp trên.",
+      "usageTip": "Mở đầu bằng cụm đệm '바쁘시겠지만' (Dù anh/chị đang bận nhưng...) hoặc '번거로우시겠지만' (Dù hơi phiền nhưng...) sẽ tạo thiện cảm cực lớn.",
+      "examples": [
+        { "korean": "바쁘시겠지만 이 번역본 좀 검토해 주실 수 있을까요?", "pronunciation": "[바쁘시겓찌만 이 번역뽄 좀 검토해 주실 쑤 이쓸까요]", "vietnamese": "Dù anh đang bận nhưng anh có thể xem qua bản dịch này giúp em không ạ?" },
+        { "korean": "다음 주 목요일에 오후 반차를 사용해도 될까요?", "pronunciation": "[다음 주 모교이레 오후 반차를 사용해도 될까요]", "vietnamese": "Chiều thứ Năm tuần sau em xin nghỉ phép nửa ngày được không ạ?" }
+      ]
+    },
+    {
+      "id": "l14_g02",
+      "pattern": "V-(으)면 안 됩니다 / V-아/어야 합니다",
+      "titleVi": "Nêu quy định cấm và nghĩa vụ bắt buộc",
+      "explanationVi": "'-(으)면 안 됩니다' = Không được phép làm (cấm). '-아/어야 합니다' = Bắt buộc phải làm theo quy định công ty.",
+      "usageTip": "Phân biệt '결재' (phê duyệt tài liệu) và '결제' (thanh toán tiền bạc) — viết khác nhau!",
+      "examples": [
+        { "korean": "사무실 안에서 외부 자료를 무단으로 촬영하면 안 됩니다.", "pronunciation": "[사무실 아네서 외부 자료를 무다느로 촤령하면 안 됨니다]", "vietnamese": "Không được tự ý chụp ảnh tài liệu trong văn phòng." },
+        { "korean": "연차는 최소 3일 전에 사내 시스템으로 신청해야 합니다.", "pronunciation": "[연차는 최소 사밀 저네 사내 시스템으로 신청해야 함니다]", "vietnamese": "Phép năm phải đăng ký trên hệ thống nội bộ trước ít nhất 3 ngày." }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Xin nghỉ phép nửa ngày & bàn giao việc với Trưởng nhóm",
+    "contextVi": "Chiến cần đi làm giấy tờ cá nhân nên xin Trưởng nhóm Park nghỉ nửa buổi chiều thứ Sáu.",
+    "lines": [
+      { "speaker": "치엔", "role": "Nhân viên", "korean": "팀장님, 개인적인 용무가 있어서 이번 주 금요일 오후에 반차를 써도 될까요?", "pronunciation": "[팀장님, 개인저긴 용무가 이써서 이번 주 그묘일 오후에 반차를 써도 될까요]", "vietnamese": "Trưởng nhóm ơi, vì có việc cá nhân nên chiều thứ Sáu tuần này em xin nghỉ nửa ngày được không ạ?", "audioKey": "l14_d01" },
+      { "speaker": "박 팀장님", "role": "Trưởng nhóm", "korean": "금요일 오후에요? 그날 급한 업무는 괜찮을까요?", "pronunciation": "[그묘일 오후에요? 그날 그판 엄무는 괜차늘까요]", "vietnamese": "Chiều thứ Sáu à? Công việc gấp hôm đó có ổn không?", "audioKey": "l14_d02" },
+      { "speaker": "치엔", "role": "Nhân viên", "korean": "네, 주간 보고서는 금요일 오전까지 끝내고, 긴급 건은 민지 씨에게 인수인계해 두겠습니다.", "pronunciation": "[네, 주간 보고서는 그묘일 오전까지 끈내고, 긴급 꺼는 민지 씨에게 인수인계해 두겓씀니다]", "vietnamese": "Vâng ạ, báo cáo tuần em sẽ làm xong trước sáng thứ Sáu, còn việc khẩn em sẽ bàn giao sẵn cho Minji ạ.", "audioKey": "l14_d03" },
+      { "speaker": "박 팀장님", "role": "Trưởng nhóm", "korean": "알겠어요. 사내 그룹웨어에 결재 올리면 바로 승인해 줄게요.", "pronunciation": "[알겓써요. 사내 그룹웨어에 결째 올리면 바로 승인해 줄게요]", "vietnamese": "Được rồi. Em trình duyệt trên hệ thống nội bộ đi, anh duyệt ngay cho.", "audioKey": "l14_d04" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Nghệ thuật xin nghỉ phép ở công ty Hàn",
+    "content": "Trước khi xin nghỉ phép (연차/반차), hãy luôn chuẩn bị sẵn phương án xử lý công việc tồn đọng và người nhận bàn giao (인수인계). Khi bạn chủ động nói 'Em sẽ xong việc A trước, việc B bàn giao cho bạn C', sếp sẽ duyệt rất nhanh và đánh giá cao tinh thần trách nhiệm."
+  },
+  "exercises": [
+    {
+      "id": "l14_e01",
+      "type": "multiple_choice",
+      "promptVi": "Xin nghỉ nửa ngày (sáng hoặc chiều) trong tiếng Hàn công sở gọi là gì?",
+      "options": ["연차", "반차", "야근", "출장"],
+      "answer": "반차",
+      "explanationVi": "연차 là nghỉ phép năm cả ngày; 반차 (bán) là nghỉ phép nửa ngày."
+    },
+    {
+      "id": "l14_e02",
+      "type": "multiple_choice",
+      "promptVi": "Phân biệt chính tả: Từ nào mang nghĩa 'Phê duyệt (đơn từ/hồ sơ)'?",
+      "options": ["결재", "결제", "경재", "결체"],
+      "answer": "결재",
+      "explanationVi": "결재 (chữ ㅐ) = sếp ký duyệt hồ sơ; 결제 (chữ ㅔ) = thanh toán tiền/quẹt thẻ."
+    },
+    {
+      "id": "l14_e03",
+      "type": "fill_blank",
+      "promptVi": "Hoàn thành câu quy định bảo mật: '회사 기밀 문서를 외부로 보내___.' (Không được phép)",
+      "options": ["면 안 됩니다", "야 합니다", "도 됩니다", "고 싶습니다"],
+      "answer": "면 안 됩니다",
+      "explanationVi": "'-(으)면 안 됩니다' diễn tả điều cấm kỵ trong nội quy."
+    },
+    {
+      "id": "l14_e04",
+      "type": "honorific_transform",
+      "promptVi": "Chọn cách nhờ vả lịch sự nhất để nói với anh/chị phòng khác:",
+      "options": ["이 파일 빨리 보내 줘요.", "번거로우시겠지만 이 파일을 공유해 주실 수 있을까요?", "이 파일 보내세요.", "이 파일 없어요?"],
+      "answer": "번거로우시겠지만 이 파일을 공유해 주실 수 있을까요?",
+      "explanationVi": "Kết hợp cụm đệm '번거로우시겠지만' + '-아/어 주실 수 있을까요?' là chuẩn mực lịch sự nhất khi nhờ vả."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "roleplay_l14_leave_request",
+    "mode": "roleplay_chat",
+    "goalVi": "Xin Trưởng nhóm nghỉ phép năm 1 ngày, đồng thời thuyết phục sếp bằng kế hoạch bàn giao công việc (인수인계) rõ ràng."
+  },
+  "summaryChecklist": [
+    "Phân biệt chuẩn: 연차 (phép ngày), 반차 (phép nửa ngày), 조퇴 (về sớm), 결재 (phê duyệt), 인수인계 (bàn giao).",
+    "Nhờ vả nhẹ nhàng, khéo léo bằng '바쁘시겠지만 / 번거로우시겠지만 + -아/어 주실 수 있을까요?'.",
+    "Hiểu và diễn đạt chính xác nội quy công ty với '-(으)면 안 됩니다' và '-아/어야 합니다'."
+  ]
+}

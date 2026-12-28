@@ -1,0 +1,112 @@
+{
+  "id": "lesson_08",
+  "lessonNumber": 8,
+  "stageId": "stage_2_survival",
+  "stageTitle": "Chặng 2: Sinh tồn nơi công sở",
+  "type": "office_topic",
+  "accessTier": "pro",
+  "titleVi": "Số đếm, Giờ giấc & Ngày tháng",
+  "titleKr": "일정, 시간과 날짜",
+  "estimatedMinutes": 22,
+  "specialModules": ["number_system_drill"],
+  "objectives": [
+    "Phân biệt và sử dụng chuẩn xác 2 hệ thống số: Thuần Hàn (giờ, số lượng) và Hán Hàn (phút, ngày, tháng, năm, số tầng, tiền, số điện thoại).",
+    "Hỏi và xác nhận lịch họp, thời hạn deadline (마감일), ngày nghỉ bằng tiếng Hàn công sở.",
+    "Tránh nhầm lẫn giữa '시' (giờ thời điểm) và '시간' (khoảng thời gian)."
+  ],
+  "vocabulary": [
+    { "id": "l08_v01", "korean": "일정", "pronunciation": "[일쩡]", "romanization": "il-jjeong", "meaningVi": "Lịch trình, kế hoạch", "category": "Lịch họp", "politeness": "neutral", "exampleKr": "오늘 일정이 어떻게 되나요?", "exampleVi": "Lịch trình hôm nay thế nào ạ?", "audioKey": "l08_v01" },
+    { "id": "l08_v02", "korean": "오전 / 오후", "pronunciation": "[오전 / 오후]", "romanization": "o-jeon / o-hu", "meaningVi": "Buổi sáng (AM) / Buổi chiều (PM)", "category": "Thời gian", "politeness": "neutral", "exampleKr": "오후 두 시에 만나요.", "exampleVi": "Gặp nhau lúc 2 giờ chiều nhé.", "audioKey": "l08_v02" },
+    { "id": "l08_v03", "korean": "마감일", "pronunciation": "[마가밀]", "romanization": "ma-ga-mil", "meaningVi": "Ngày hạn chót (Deadline)", "category": "Công việc", "politeness": "neutral", "exampleKr": "제출 마감일은 금요일입니다.", "exampleVi": "Hạn chót nộp bài là thứ Sáu.", "audioKey": "l08_v03" },
+    { "id": "l08_v04", "korean": "월요일 ~ 금요일", "pronunciation": "[워료일 ~ 그묘일]", "romanization": "wo-ryo-il ~ geu-myo-il", "meaningVi": "Thứ Hai đến Thứ Sáu (Ngày làm việc)", "category": "Ngày trong tuần", "politeness": "neutral", "exampleKr": "수요일에 보고합니다.", "exampleVi": "Báo cáo vào thứ Tư.", "audioKey": "l08_v04" },
+    { "id": "l08_v05", "korean": "평일 / 주말", "pronunciation": "[평일 / 주말]", "romanization": "pyeong-il / ju-mal", "meaningVi": "Ngày trong tuần / Cuối tuần", "category": "Thời gian", "politeness": "neutral", "exampleKr": "주말 잘 보내세요.", "exampleVi": "Chúc cuối tuần vui vẻ.", "audioKey": "l08_v05" },
+    { "id": "l08_v06", "korean": "예정", "pronunciation": "[예정]", "romanization": "ye-jeong", "meaningVi": "Dự kiến", "category": "Lịch họp", "politeness": "neutral", "exampleKr": "내일 출장 예정입니다.", "exampleVi": "Dự kiến ngày mai đi công tác.", "audioKey": "l08_v06" },
+    { "id": "l08_v07", "korean": "변경", "pronunciation": "[변경]", "romanization": "byeon-gyeong", "meaningVi": "Thay đổi, dời lịch", "category": "Lịch họp", "politeness": "neutral", "exampleKr": "회의 시간이 변경되었습니다.", "exampleVi": "Giờ họp đã được thay đổi ạ.", "audioKey": "l08_v07" },
+    { "id": "l08_v08", "korean": "연기", "pronunciation": "[연기]", "romanization": "yeon-gi", "meaningVi": "Hoãn lại", "category": "Lịch họp", "politeness": "neutral", "exampleKr": "일정이 다음 주로 연기됐어요.", "exampleVi": "Lịch trình đã bị hoãn sang tuần sau.", "audioKey": "l08_v08" },
+    { "id": "l08_v09", "korean": "반", "pronunciation": "[반]", "romanization": "ban", "meaningVi": "Rưỡi (30 phút)", "category": "Thời gian", "politeness": "neutral", "exampleKr": "열 시 반에 시작합니다.", "exampleVi": "Bắt đầu lúc 10 giờ rưỡi.", "audioKey": "l08_v09" },
+    { "id": "l08_v10", "korean": "정시", "pronunciation": "[정시]", "romanization": "jeong-si", "meaningVi": "Đúng giờ (00 phút)", "category": "Thời gian", "politeness": "neutral", "exampleKr": "아홉 시 정시에 출근합니다.", "exampleVi": "Tôi có mặt lúc đúng 9 giờ.", "audioKey": "l08_v10" }
+  ],
+  "grammarPoints": [
+    {
+      "id": "l08_g01",
+      "pattern": "[Số Thuần Hàn] 시 + [Số Hán Hàn] 분",
+      "titleVi": "Cách đọc Giờ và Phút chuẩn Hàn",
+      "explanationVi": "Giờ (시) dùng số Thuần Hàn rút gọn (한, 두, 세, 네, 다섯, 여섯, 일곱, 여덟, 아홉, 열, 열한, 열두). Phút (분), Ngày (일), Tháng (월), Năm (년) dùng số Hán Hàn (일, 이, 삼, 사, 오, 육, 칠, 팔, 구, 십). Lưu ý ngoại lệ: Tháng 6 là 유월 (không phải 육월), Tháng 10 là 시월 (không phải 십월).",
+      "usageTip": "Nhớ nhanh: 'Giờ Thuần — Phút Hán'. VD: 3:25 = 세 시 이십오 분.",
+      "examples": [
+        { "korean": "오전 아홉 시 삼십 분 (9:30 AM)", "pronunciation": "[오전 아홉 씨 삼십 뿐]", "vietnamese": "9 giờ 30 phút sáng" },
+        { "korean": "유월 십오 일 (6월 15일)", "pronunciation": "[유월 시보일]", "vietnamese": "Ngày 15 tháng 6" }
+      ]
+    },
+    {
+      "id": "l08_g02",
+      "pattern": "N부터 N까지 / N에",
+      "titleVi": "Chỉ khung thời gian (Từ ... đến ...) và thời điểm (Vào lúc ...)",
+      "explanationVi": "Gắn '에' sau mốc thời gian cụ thể (trừ 어제, 오늘, 내일 không gắn 에). Dùng '부터 ~ 까지' để nêu khung giờ họp hoặc thời gian làm việc.",
+      "usageTip": "Tránh sai phổ biến: KHÔNG nói '오늘에' mà chỉ nói '오늘'.",
+      "examples": [
+        { "korean": "오후 두 시부터 세 시 반까지 회의가 있습니다.", "pronunciation": "[오후 두 시부터 세 시 반까지 회이가 이씀니다]", "vietnamese": "Có cuộc họp từ 2 giờ đến 3 giờ rưỡi chiều." },
+        { "korean": "금요일 오후 다섯 시까지 제출해 주세요.", "pronunciation": "[그묘일 오후 다섣 씨까지 제출해 주세요]", "vietnamese": "Vui lòng nộp trước 5 giờ chiều thứ Sáu." }
+      ]
+    }
+  ],
+  "dialogue": {
+    "titleVi": "Xác nhận lịch họp dự án tuần này",
+    "contextVi": "Chiến hỏi Trợ lý Kim để chốt giờ họp và hạn chót nộp báo cáo.",
+    "lines": [
+      { "speaker": "치엔", "role": "Nhân viên", "korean": "김 대리님, 이번 주 프로젝트 회의가 언제예요?", "pronunciation": "[김 대리님, 이번 주 프로젝트 회이가 언제예요]", "vietnamese": "Chị Kim ơi, cuộc họp dự án tuần này là khi nào ạ?", "audioKey": "l08_d01" },
+      { "speaker": "김 대리님", "role": "Trợ lý trưởng phòng", "korean": "원래 수요일 오전 열 시였는데, 목요일 오후 두 시 반으로 변경됐어요.", "pronunciation": "[원래 수요열 오전 열 씨연는데, 모교일 오후 두 시 바느로 변경돼써요]", "vietnamese": "Vốn là 10 giờ sáng thứ Tư, nhưng đã đổi sang 2 giờ rưỡi chiều thứ Năm rồi.", "audioKey": "l08_d02" },
+      { "speaker": "치엔", "role": "Nhân viên", "korean": "네, 알겠습니다. 그러면 회의 자료 마감일은 언제까지인가요?", "pronunciation": "[네, 알겓씀니다. 그러면 회이 자료 마가미른 언제까지인가요]", "vietnamese": "Vâng, em hiểu rồi ạ. Vậy hạn chót nộp tài liệu họp là đến bao giờ ạ?", "audioKey": "l08_d03" },
+      { "speaker": "김 대리님", "role": "Trợ lý trưởng phòng", "korean": "목요일 정오 열두 시까지 메일로 보내 주세요.", "pronunciation": "[모교일 정오 열두 씨까지 메일로 보내 주세요]", "vietnamese": "Gửi qua email trước 12 giờ trưa thứ Năm nhé.", "audioKey": "l08_d04" }
+    ]
+  },
+  "cultureTip": {
+    "title": "Văn hóa '5 phút trước giờ họp' ở công ty Hàn",
+    "content": "Trong công ty Hàn Quốc, đúng giờ họp (정시) đồng nghĩa với việc bạn đã có mặt, mở sẵn slide/tài liệu trước 5–10 phút. Nói '열 시까지' (đến 10 giờ) nghĩa là muộn nhất là 10:00 phải xong."
+  },
+  "exercises": [
+    {
+      "id": "l08_e01",
+      "type": "multiple_choice",
+      "promptVi": "Cách đọc đúng của '4 giờ 20 phút chiều' là gì?",
+      "options": ["오후 사 시 이십 분", "오후 네 시 이십 분", "오후 네 시 스무 분", "오전 네 시 이십 분"],
+      "answer": "오후 네 시 이십 분",
+      "explanationVi": "Giờ dùng Thuần Hàn rút gọn (네 시), Phút dùng Hán Hàn (이십 분)."
+    },
+    {
+      "id": "l08_e02",
+      "type": "multiple_choice",
+      "promptVi": "Tháng 6 và Tháng 10 trong tiếng Hàn đọc đúng là gì?",
+      "options": ["육월 / 십월", "유월 / 시월", "여섯월 / 열월", "유월 / 십월"],
+      "answer": "유월 / 시월",
+      "explanationVi": "Đây là 2 ngoại lệ bắt buộc nhớ: 6월 = 유월 (bỏ ㄱ), 10월 = 시월 (bỏ ㅂ)."
+    },
+    {
+      "id": "l08_e03",
+      "type": "fill_blank",
+      "promptVi": "Điền tiểu từ đúng: '아홉 시___ 여섯 시___ 근무합니다.' (Làm việc từ 9 giờ đến 6 giờ)",
+      "options": ["부터 / 까지", "에서 / 에", "까지 / 부터", "에 / 까지"],
+      "answer": "부터 / 까지",
+      "explanationVi": "Khung thời gian dùng '부터' (từ) và '까지' (đến)."
+    },
+    {
+      "id": "l08_e04",
+      "type": "listening_choice",
+      "promptVi": "Nghe và chọn đúng nghĩa của '마감일':",
+      "promptKr": "마감일",
+      "options": ["Ngày nghỉ phép", "Ngày hạn chót (Deadline)", "Ngày thành lập", "Ngày lĩnh lương"],
+      "answer": "Ngày hạn chót (Deadline)",
+      "explanationVi": "마감 (đóng/hết hạn) + 일 (ngày) = 마감일 (hạn chót)."
+    }
+  ],
+  "aiPracticeRef": {
+    "scenarioId": "roleplay_l08_schedule",
+    "mode": "roleplay_chat",
+    "goalVi": "Trao đổi với đồng nghiệp Hàn để dời lịch họp từ sáng thứ Tư sang chiều thứ Năm và chốt deadline gửi tài liệu."
+  },
+  "summaryChecklist": [
+    "Đọc thành thạo mọi mốc giờ-phút (Thuần Hàn + Hán Hàn) và ngày-tháng (nhớ ngoại lệ 유월, 시월).",
+    "Nắm chắc các từ khóa lịch trình: 일정, 마감일, 예정, 변경, 연기.",
+    "Đặt và xác nhận khung giờ họp tự tin bằng '부터 ~ 까지'."
+  ]
+}
