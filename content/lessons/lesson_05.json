@@ -20,11 +20,18 @@
     "rules": [
       { "written": "ㄱ, ㅋ, ㄲ → [ㄱ]", "pronounced": "[국 / 부억 / 박]", "romanization": "-k (khép cuống lưỡi)", "meaningVi": "Nhóm âm -c/-k đóng", "tip": "VD: 한국 [한국], 밖 [박] — chặn hơi ở cuống họng." },
       { "written": "ㄴ → [ㄴ]", "pronounced": "[산 / 문]", "romanization": "-n", "meaningVi": "Nhóm âm -n", "tip": "Chạm đầu lưỡi lên lợi trên như 'n' tiếng Việt." },
-      { "written": "ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ, ㅎ → [ㄷ]", "pronounced": "[곧 / 옫 / 날]", "romanization": "-t (khép đầu lưỡi)", "meaningVi": "Nhóm âm -t đóng (7 chữ quy về 1!)", "tip": "VD: 옷 [옫], 낮 [낟], 꽃 [꼳] — đều kết thúc bằng vị trí lưỡi chữ 't'." },
+      { "written": "ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ, ㅎ → [ㄷ]", "pronounced": "[곧 / 옫 / 낟]", "romanization": "-t (khép đầu lưỡi)", "meaningVi": "Nhóm âm -t đóng (7 chữ quy về 1!)", "tip": "VD: 옷 [옫], 낮 [낟], 꽃 [꼳] — đều kết thúc bằng vị trí lưỡi chữ 't'." },
       { "written": "ㄹ → [ㄹ]", "pronounced": "[일 / 말]", "romanization": "-l", "meaningVi": "Nhóm âm -l", "tip": "Cong nhẹ đầu lưỡi chạm vòm miệng trên, giữ hơi không rung." },
       { "written": "ㅁ / ㅂ, ㅍ / ㅇ", "pronounced": "[밤 / 밥 / 방]", "romanization": "-m / -p / -ng", "meaningVi": "3 nhóm âm môi & mũi", "tip": "ㅁ mím môi vang mũi; ㅂ/ㅍ mím môi ngắt hơi (-p); ㅇ đứng cuối đọc là 'ng' (방 = bang)." }
     ]
   },
+  "soundCards": [
+    {"part": "Âm cuối", "title": "Âm cuối ㄱ", "tip": "Chặn hơi ở cổ họng, như chữ “các”.", "items": [{"text": "국", "say": "국", "note": "canh"}, {"text": "밖", "say": "밖", "note": "bên ngoài"}]},
+    {"part": "Âm cuối", "title": "Âm cuối ㄴ", "tip": "Khép bằng đầu lưỡi, như chữ “an”.", "items": [{"text": "산", "say": "산", "note": "núi"}, {"text": "문", "say": "문", "note": "cửa"}], "quiz": {"say": "산", "answer": "산", "options": ["국", "산", "문"]}},
+    {"part": "Âm cuối", "title": "Âm cuối đọc là “-t”", "tip": "ㅅ, ㅈ, ㅊ, ㅌ ở cuối đều đọc thành “-t”.", "items": [{"text": "옷", "say": "옷", "note": "áo quần"}, {"text": "꽃", "say": "꽃", "note": "hoa"}]},
+    {"part": "Âm cuối", "title": "Âm cuối ㄹ", "tip": "Chạm đầu lưỡi lên vòm miệng và giữ nguyên.", "items": [{"text": "일", "say": "일", "note": "công việc"}, {"text": "말", "say": "말", "note": "lời nói"}], "quiz": {"say": "말", "answer": "말", "options": ["문", "옷", "말"]}},
+    {"part": "Âm cuối", "title": "ㅁ, ㅂ, ㅇ", "tip": "Lần lượt là “-m”, “-p” và “-ng”.", "items": [{"text": "밤", "say": "밤", "note": "đêm"}, {"text": "밥", "say": "밥", "note": "cơm"}, {"text": "방", "say": "방", "note": "phòng"}], "quiz": {"say": "밥", "answer": "밥", "options": ["밤", "밥", "방"]}}
+  ],
   "vocabulary": [
     { "id": "l05_v01", "korean": "한국", "pronunciation": "[한국]", "romanization": "han-guk", "meaningVi": "Hàn Quốc", "category": "Batchim ㄴ, ㄱ", "politeness": "neutral", "exampleKr": "한국 회사", "exampleVi": "Công ty Hàn Quốc", "audioKey": "l05_v01" },
     { "id": "l05_v02", "korean": "직장", "pronunciation": "[직짱]", "romanization": "jik-jjang", "meaningVi": "Nơi làm việc, công sở", "category": "Batchim ㄱ, ㅇ", "politeness": "neutral", "exampleKr": "직장 생활", "exampleVi": "Cuộc sống công sở", "audioKey": "l05_v02" },
@@ -40,6 +47,8 @@
   "grammarPoints": [
     {
       "id": "l05_g01",
+      "shortTitleVi": "Khi đáy chữ có hai phụ âm",
+      "shortVi": "Thường chỉ đọc một trong hai. Nếu chữ sau bắt đầu bằng ㅇ thì đọc cả hai.",
       "pattern": "Batchim đôi (겹받침) cơ bản hay gặp ở công sở",
       "titleVi": "Cách đọc khi đáy chữ có 2 phụ âm",
       "explanationVi": "Một số chữ có 2 phụ âm ở đáy (겹받침). Khi đứng cuối từ hoặc trước phụ âm khác, ta chỉ phát âm 1 trong 2 phụ âm: nhóm giữ âm TRÁI (ㅄ→ㅂ, ㄵ→ㄴ, ㄶ→ㄴ: 값 [갑], 앉다 [안따], 많다 [만타]) và nhóm giữ âm PHẢI (ㄺ→ㄱ, ㄻ→ㅁ: 읽다 [익따], 삶 [삼]).",

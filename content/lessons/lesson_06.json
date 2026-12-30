@@ -24,6 +24,12 @@
       { "written": "식당 / 국장 / 학생", "pronounced": "[식땅] / [국짱] / [학쌩]", "romanization": "sik-ttang / hak-ssaeng", "meaningVi": "4. Căng hóa (경음화): Batchim ㄱ,ㄷ,ㅂ + ㄱ,ㄷ,ㅂ,ㅅ,ㅈ → căng lên", "tip": "Sau âm tắc ㄱ,ㄷ,ㅂ, phụ âm thường phía sau tự động căng lên thành ㄲ,ㄸ,ㅃ,ㅆ,ㅉ." }
     ]
   },
+  "soundCards": [
+    {"part": "Nối âm khi đọc", "title": "Nối sang chữ sau", "tip": "Phụ âm cuối gặp ㅇ thì nhảy sang chữ sau.", "items": [{"text": "한국어", "say": "한국어", "note": "đọc là 한구거"}, {"text": "직업", "say": "직업", "note": "đọc là 지겁"}]},
+    {"part": "Nối âm khi đọc", "title": "ㅂ đọc thành ㅁ", "tip": "ㅂ đứng trước ㄴ, ㅁ thì đọc thành ㅁ.", "items": [{"text": "입니다", "say": "입니다", "note": "đọc là 임니다"}, {"text": "업무", "say": "업무", "note": "đọc là 엄무"}], "quiz": {"say": "업무", "answer": "업무", "options": ["직업", "업무", "한국어"]}},
+    {"part": "Nối âm khi đọc", "title": "Gặp ㅎ thì bật hơi", "tip": "ㄱ gặp ㅎ thành ㅋ, ㅂ gặp ㅎ thành ㅍ.", "items": [{"text": "축하", "say": "축하", "note": "đọc là 추카"}, {"text": "입학", "say": "입학", "note": "đọc là 이팍"}]},
+    {"part": "Nối âm khi đọc", "title": "Đọc căng lên", "tip": "Sau ㄱ, ㄷ, ㅂ, phụ âm kế tiếp đọc căng.", "items": [{"text": "식당", "say": "식당", "note": "đọc là 식땅"}, {"text": "학생", "say": "학생", "note": "đọc là 학쌩"}], "quiz": {"say": "식당", "answer": "식당", "options": ["학생", "입학", "식당"]}}
+  ],
   "vocabulary": [
     { "id": "l06_v01", "korean": "한국어", "pronunciation": "[한구거]", "romanization": "han-gu-geo", "meaningVi": "Tiếng Hàn Quốc", "category": "Nối âm", "politeness": "neutral", "exampleKr": "한국어를 공부해요.", "exampleVi": "Tôi học tiếng Hàn.", "audioKey": "l06_v01" },
     { "id": "l06_v02", "korean": "직업", "pronunciation": "[지겁]", "romanization": "ji-geop", "meaningVi": "Nghề nghiệp", "category": "Nối âm", "politeness": "neutral", "exampleKr": "직업이 뭐예요?", "exampleVi": "Nghề nghiệp của bạn là gì?", "audioKey": "l06_v02" },
@@ -37,6 +43,8 @@
   "grammarPoints": [
     {
       "id": "l06_g01",
+      "shortTitleVi": "Lên giọng hay xuống giọng?",
+      "shortVi": "Câu kể thì hạ giọng ở cuối. Câu hỏi thì lên giọng ở cuối.",
       "pattern": "Ngắt nhịp & Ngữ điệu khi đọc câu tiếng Hàn",
       "titleVi": "Cách đọc câu hoàn chỉnh tự nhiên",
       "explanationVi": "Tiếng Hàn không có thanh điệu như tiếng Việt, nhưng có ngữ điệu cụm từ và cuối câu: Câu trần thuật hạ nhẹ giọng ở cuối câu; Câu hỏi nâng nhẹ giọng lên ở âm tiết cuối.",

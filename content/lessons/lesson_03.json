@@ -25,6 +25,16 @@
       { "written": "ㅐ vs ㅔ / ㅚ, ㅙ, ㅞ", "pronounced": "[애/에] / [웨]", "romanization": "ae/e / we", "meaningVi": "Nguyên âm đôi hiện đại", "tip": "Trong giao tiếp hiện đại Hàn Quốc, ㅐ và ㅔ nghe gần giống 'e', nhưng khi viết phải nhớ chính tả." }
     ]
   },
+  "soundCards": [
+    {"part": "Âm bật hơi, âm căng", "title": "가, 카, 까", "tip": "카: thổi hơi mạnh. 까: ghìm cổ họng, không ra hơi.", "items": [{"text": "가", "say": "가", "note": "thường"}, {"text": "카", "say": "카", "note": "bật hơi"}, {"text": "까", "say": "까", "note": "căng"}], "quiz": {"say": "카", "answer": "카", "options": ["가", "카", "까"]}},
+    {"part": "Âm bật hơi, âm căng", "title": "다, 타, 따", "tip": "Đặt tay trước miệng: chỉ 타 mới có hơi.", "items": [{"text": "다", "say": "다", "note": "thường"}, {"text": "타", "say": "타", "note": "bật hơi"}, {"text": "따", "say": "따", "note": "căng"}], "quiz": {"say": "따", "answer": "따", "options": ["다", "타", "따"]}},
+    {"part": "Âm bật hơi, âm căng", "title": "바, 파, 빠", "tip": "빠: mím chặt môi rồi bật ra thật gọn.", "items": [{"text": "바", "say": "바", "note": "thường"}, {"text": "파", "say": "파", "note": "bật hơi"}, {"text": "빠", "say": "빠", "note": "căng"}], "quiz": {"say": "파", "answer": "파", "options": ["바", "파", "빠"]}},
+    {"part": "Âm bật hơi, âm căng", "title": "자, 차, 짜", "tip": "차 có hơi, 짜 thì không.", "items": [{"text": "자", "say": "자", "note": "thường"}, {"text": "차", "say": "차", "note": "bật hơi"}, {"text": "짜", "say": "짜", "note": "căng"}]},
+    {"part": "Âm bật hơi, âm căng", "title": "사 và 싸", "tip": "싸 đọc gắt và rít hơn 사.", "items": [{"text": "사", "say": "사", "note": "thường"}, {"text": "싸", "say": "싸", "note": "căng"}], "quiz": {"say": "짜", "answer": "짜", "options": ["자", "차", "짜"]}},
+    {"part": "Nguyên âm đôi", "title": "ㅐ và ㅔ", "tip": "Ngày nay hai chữ này nghe gần như nhau.", "items": [{"text": "ㅐ", "say": "애", "note": "e"}, {"text": "ㅔ", "say": "에", "note": "ê"}]},
+    {"part": "Nguyên âm đôi", "title": "ㅘ và ㅝ", "tip": "Đọc liền một hơi, không tách làm hai.", "items": [{"text": "ㅘ", "say": "와", "note": "oa"}, {"text": "ㅝ", "say": "워", "note": "uơ"}], "quiz": {"say": "와", "answer": "ㅘ", "options": ["ㅐ", "ㅘ", "ㅝ"]}},
+    {"part": "Nguyên âm đôi", "title": "ㅚ, ㅟ, ㅢ", "tip": "ㅚ đọc gần như “uê”.", "items": [{"text": "ㅚ", "say": "외", "note": "uê"}, {"text": "ㅟ", "say": "위", "note": "uy"}, {"text": "ㅢ", "say": "의", "note": "ưi"}], "quiz": {"say": "위", "answer": "ㅟ", "options": ["ㅚ", "ㅟ", "ㅢ"]}}
+  ],
   "vocabulary": [
     { "id": "l03_v01", "korean": "회사", "pronunciation": "[회사]", "romanization": "hoe-sa", "meaningVi": "Công ty", "category": "Công sở thiết yếu", "politeness": "neutral", "exampleKr": "우리 회사", "exampleVi": "Công ty chúng tôi", "audioKey": "l03_v01" },
     { "id": "l03_v02", "korean": "회의", "pronunciation": "[회의 / 회이]", "romanization": "hoe-ui", "meaningVi": "Cuộc họp", "category": "Công sở thiết yếu", "politeness": "neutral", "exampleKr": "오전 회의", "exampleVi": "Cuộc họp buổi sáng", "audioKey": "l03_v02" },
@@ -40,6 +50,8 @@
   "grammarPoints": [
     {
       "id": "l03_g01",
+      "shortTitleVi": "ㅢ có hai cách đọc hay gặp",
+      "shortVi": "Đứng đầu từ thì đọc “ưi”. Ở giữa hoặc cuối từ thì thường đọc “i”.",
       "pattern": "3 cách đọc của nguyên âm đôi ㅢ",
       "titleVi": "Quy tắc đọc chuẩn nguyên âm 'ㅢ'",
       "explanationVi": "Nguyên âm ㅢ thay đổi cách đọc tùy vị trí trong từ: (1) Đứng đầu từ là '의' đọc rõ [의] (ưi); (2) Đứng từ âm tiết thứ 2 trở đi thường đọc nhẹ thành [이] (như 회의 [회이]); (3) Đi với phụ âm khác (희, 늬) đọc là [이] (như 희망 [히망]); (4) Khi làm trợ từ sở hữu ('của') đọc là [에].",

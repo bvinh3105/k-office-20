@@ -25,6 +25,16 @@
       { "written": "으 / 이", "pronounced": "[으 / 이]", "romanization": "eu / i", "meaningVi": "Âm 'ư' kéo ngang khóe miệng / âm 'i'", "tip": "Với ㅡ, không chu môi, giữ môi dẹt ngang." }
     ]
   },
+  "soundCards": [
+    {"part": "Nguyên âm", "title": "ㅏ và ㅑ", "tip": "ㅑ là ㅏ thêm một nét, đọc lướt “i-a”.", "items": [{"text": "ㅏ", "say": "아", "note": "a"}, {"text": "ㅑ", "say": "야", "note": "ia"}]},
+    {"part": "Nguyên âm", "title": "ㅓ và ㅕ", "tip": "Há miệng thoải mái, môi không tròn.", "items": [{"text": "ㅓ", "say": "어", "note": "ơ"}, {"text": "ㅕ", "say": "여", "note": "iơ"}], "quiz": {"say": "어", "answer": "ㅓ", "options": ["ㅏ", "ㅓ", "ㅕ"]}},
+    {"part": "Nguyên âm", "title": "ㅗ và ㅛ", "tip": "Tròn môi như khi nói “ô”.", "items": [{"text": "ㅗ", "say": "오", "note": "ô"}, {"text": "ㅛ", "say": "요", "note": "iô"}]},
+    {"part": "Nguyên âm", "title": "ㅜ và ㅠ", "tip": "Chu môi như khi nói “u”.", "items": [{"text": "ㅜ", "say": "우", "note": "u"}, {"text": "ㅠ", "say": "유", "note": "iu"}], "quiz": {"say": "우", "answer": "ㅜ", "options": ["ㅗ", "ㅜ", "ㅠ"]}},
+    {"part": "Nguyên âm", "title": "ㅡ và ㅣ", "tip": "Cả hai đều kéo môi sang ngang.", "items": [{"text": "ㅡ", "say": "으", "note": "ư"}, {"text": "ㅣ", "say": "이", "note": "i"}], "quiz": {"say": "오", "answer": "ㅗ", "options": ["ㅓ", "ㅗ", "ㅡ"]}},
+    {"part": "Phụ âm", "title": "ㄱ, ㄴ, ㄷ", "tip": "Phụ âm phải đi với nguyên âm, nên ta nghe kèm “a”.", "items": [{"text": "ㄱ", "say": "가", "note": "k nhẹ"}, {"text": "ㄴ", "say": "나", "note": "n"}, {"text": "ㄷ", "say": "다", "note": "t nhẹ"}], "quiz": {"say": "나", "answer": "ㄴ", "options": ["ㄱ", "ㄴ", "ㄷ"]}},
+    {"part": "Phụ âm", "title": "ㄹ, ㅁ, ㅂ", "tip": "ㄹ: đầu lưỡi bật nhẹ một cái.", "items": [{"text": "ㄹ", "say": "라", "note": "r"}, {"text": "ㅁ", "say": "마", "note": "m"}, {"text": "ㅂ", "say": "바", "note": "p nhẹ"}], "quiz": {"say": "마", "answer": "ㅁ", "options": ["ㄹ", "ㅁ", "ㅂ"]}},
+    {"part": "Phụ âm", "title": "ㅅ, ㅇ, ㅈ", "tip": "ㅇ đứng đầu thì không đọc, chỉ giữ chỗ.", "items": [{"text": "ㅅ", "say": "사", "note": "x"}, {"text": "ㅇ", "say": "아", "note": "câm"}, {"text": "ㅈ", "say": "자", "note": "ch nhẹ"}], "quiz": {"say": "자", "answer": "ㅈ", "options": ["ㅅ", "ㅇ", "ㅈ"]}}
+  ],
   "vocabulary": [
     { "id": "l01_v01", "korean": "아이", "pronunciation": "[아이]", "romanization": "a-i", "meaningVi": "Em bé / trẻ em", "category": "Luyện nguyên âm", "politeness": "neutral", "exampleKr": "아이가 웃어요.", "exampleVi": "Em bé đang cười.", "audioKey": "l01_v01" },
     { "id": "l01_v02", "korean": "우유", "pronunciation": "[우유]", "romanization": "u-yu", "meaningVi": "Sữa tươi", "category": "Luyện nguyên âm", "politeness": "neutral", "exampleKr": "우유를 마셔요.", "exampleVi": "Tôi uống sữa.", "audioKey": "l01_v02" },
@@ -33,11 +43,13 @@
     { "id": "l01_v05", "korean": "나라", "pronunciation": "[나라]", "romanization": "na-ra", "meaningVi": "Đất nước", "category": "Luyện phụ âm ㄴ, ㄹ", "politeness": "neutral", "exampleKr": "우리 나라", "exampleVi": "Đất nước chúng tôi", "audioKey": "l01_v05" },
     { "id": "l01_v06", "korean": "나무", "pronunciation": "[나무]", "romanization": "na-mu", "meaningVi": "Cái cây", "category": "Luyện phụ âm ㄴ, ㅁ", "politeness": "neutral", "exampleKr": "큰 나무", "exampleVi": "Cây lớn", "audioKey": "l01_v06" },
     { "id": "l01_v07", "korean": "바다", "pronunciation": "[바다]", "romanization": "ba-da", "meaningVi": "Biển", "category": "Luyện phụ âm ㅂ, ㄷ", "politeness": "neutral", "exampleKr": "바다가 넓어요.", "exampleVi": "Biển rất rộng.", "audioKey": "l01_v07" },
-    { "id": "l01_v08", "korean": "사자", "pronunciation": "[사자]", "romanization": "sa-ja", "meaningVi": "Sư tử", "category": "Luyện phụ âm ㅅ, ㅈ", "politeness": "neutral", "exampleKr": "사자가 달아요.", "exampleVi": "Sư tử chạy.", "audioKey": "l01_v08" }
+    { "id": "l01_v08", "korean": "사자", "pronunciation": "[사자]", "romanization": "sa-ja", "meaningVi": "Sư tử", "category": "Luyện phụ âm ㅅ, ㅈ", "politeness": "neutral", "exampleKr": "사자가 달려요.", "exampleVi": "Sư tử chạy.", "audioKey": "l01_v08" }
   ],
   "grammarPoints": [
     {
       "id": "l01_g01",
+      "shortTitleVi": "Viết từ trên xuống, từ trái sang",
+      "shortVi": "Nét dọc kéo từ trên xuống. Nét ngang kéo từ trái sang phải.",
       "pattern": "Quy tắc viết nét chuẩn (Từ trái sang phải, từ trên xuống dưới)",
       "titleVi": "Thứ tự viết Hangul chuẩn mực",
       "explanationVi": "Mọi chữ Hangul đều được viết theo 2 nguyên tắc vàng: nét ngang viết từ trái sang phải, nét dọc viết từ trên xuống dưới. Viết đúng nét giúp nhận diện chữ viết tay của đồng nghiệp Hàn dễ dàng hơn.",
@@ -49,6 +61,8 @@
     },
     {
       "id": "l01_g02",
+      "shortTitleVi": "Nguyên âm đứng đâu?",
+      "shortVi": "Nguyên âm dọc (ㅏ, ㅓ, ㅣ) đứng bên phải phụ âm. Nguyên âm ngang (ㅗ, ㅜ, ㅡ) nằm bên dưới.",
       "pattern": "Vị trí đặt nguyên âm đứng vs nguyên âm nằm",
       "titleVi": "Khối âm tiết 2 thành phần (Phụ âm + Nguyên âm)",
       "explanationVi": "Nguyên âm có trục dọc (ㅏ, ㅑ, ㅓ, ㅕ, ㅣ) đứng BÊN PHẢI phụ âm đầu (VD: 가, 나). Nguyên âm có trục ngang (ㅗ, ㅛ, ㅜ, ㅠ, ㅡ) đứng BÊN DƯỚI phụ âm đầu (VD: 고, 누).",

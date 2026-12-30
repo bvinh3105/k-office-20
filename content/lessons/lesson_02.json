@@ -24,6 +24,12 @@
       { "written": "시계", "pronounced": "[시계]", "romanization": "si-gye", "meaningVi": "Đồng hồ", "tip": "ㅅ đi với ㅣ, ㅑ, ㅕ, ㅛ, ㅠ đọc mềm giống 'sh' nhẹ (shi)." }
     ]
   },
+  "soundCards": [
+    {"part": "Đọc mềm giữa từ", "title": "ㄱ trong 고기", "tip": "ㄱ đầu từ nghe như “k” nhẹ, giữa từ mềm như “g”.", "items": [{"text": "고기", "say": "고기", "note": "thịt"}, {"text": "가구", "say": "가구", "note": "đồ nội thất"}]},
+    {"part": "Đọc mềm giữa từ", "title": "ㅂ trong 바보", "tip": "ㅂ đầu từ gần “p” nhẹ, giữa từ gần “b”.", "items": [{"text": "바보", "say": "바보", "note": "ngốc"}, {"text": "부부", "say": "부부", "note": "vợ chồng"}], "quiz": {"say": "바보", "answer": "바보", "options": ["바보", "고기", "부부"]}},
+    {"part": "Đọc mềm giữa từ", "title": "ㄷ trong 지도", "tip": "ㄷ giữa hai nguyên âm mềm như “đ”.", "items": [{"text": "지도", "say": "지도", "note": "bản đồ"}, {"text": "구두", "say": "구두", "note": "giày tây"}]},
+    {"part": "Đọc mềm giữa từ", "title": "ㅅ trong 시계", "tip": "ㅅ đi với ㅣ thì đọc mềm như “sh”.", "items": [{"text": "시계", "say": "시계", "note": "đồng hồ"}, {"text": "소파", "say": "소파", "note": "ghế sofa"}], "quiz": {"say": "지도", "answer": "지도", "options": ["시계", "구두", "지도"]}}
+  ],
   "vocabulary": [
     { "id": "l02_v01", "korean": "서류", "pronunciation": "[서류]", "romanization": "seo-ryu", "meaningVi": "Tài liệu, hồ sơ", "category": "Công sở cơ bản", "politeness": "neutral", "exampleKr": "서류를 보세요.", "exampleVi": "Hãy xem tài liệu.", "audioKey": "l02_v01" },
     { "id": "l02_v02", "korean": "비서", "pronunciation": "[비서]", "romanization": "bi-seo", "meaningVi": "Thư ký", "category": "Công sở cơ bản", "politeness": "neutral", "exampleKr": "김 비서", "exampleVi": "Thư ký Kim", "audioKey": "l02_v02" },
@@ -37,6 +43,8 @@
   "grammarPoints": [
     {
       "id": "l02_g01",
+      "shortTitleVi": "Từ mượn tiếng Anh",
+      "shortVi": "Người Hàn viết lại từ tiếng Anh theo cách đọc. Nghe quen là đoán được nghĩa.",
       "pattern": "Nhận diện từ mượn tiếng Anh trong tiếng Hàn công sở",
       "titleVi": "Đọc nhanh từ ngoại lai (외래어)",
       "explanationVi": "Môi trường công sở Hàn dùng rất nhiều từ mượn tiếng Anh được phiên âm sang Hangul theo từng âm tiết mở (thêm ㅡ sau phụ âm đứng một mình). Nhận diện quy tắc này giúp bạn đoán nghĩa cực nhanh.",

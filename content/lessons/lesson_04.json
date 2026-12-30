@@ -24,6 +24,10 @@
       { "written": "ㅅ + ㅟ = 쉬", "pronounced": "[쉬]", "romanization": "swi", "meaningVi": "Nghỉ ngơi / dễ", "tip": "Chu môi nhẹ rồi kéo sang 'i'." }
     ]
   },
+  "soundCards": [
+    {"part": "Khối chữ ghép", "title": "회 và 과", "tip": "Phần ngang nằm dưới, phần dọc ôm bên phải.", "items": [{"text": "회", "say": "회", "note": "ㅎ + ㅗ + ㅣ"}, {"text": "과", "say": "과", "note": "ㄱ + ㅗ + ㅏ"}]},
+    {"part": "Khối chữ ghép", "title": "뭐 và 쉬", "tip": "Đọc lướt thành một nhịp, không tách đôi.", "items": [{"text": "뭐", "say": "뭐", "note": "ㅁ + ㅜ + ㅓ"}, {"text": "쉬", "say": "쉬", "note": "ㅅ + ㅜ + ㅣ"}], "quiz": {"say": "과", "answer": "과", "options": ["회", "과", "뭐"]}}
+  ],
   "vocabulary": [
     { "id": "l04_v01", "korean": "부서", "pronunciation": "[부서]", "romanization": "bu-seo", "meaningVi": "Phòng ban, bộ phận", "category": "Tổ chức công ty", "politeness": "neutral", "exampleKr": "어느 부서예요?", "exampleVi": "Bạn thuộc phòng ban nào?", "audioKey": "l04_v01" },
     { "id": "l04_v02", "korean": "대리", "pronunciation": "[대리]", "romanization": "dae-ri", "meaningVi": "Trợ lý trưởng phòng (Chức vụ Daeri)", "category": "Chức vụ", "politeness": "neutral", "exampleKr": "김 대리님", "exampleVi": "Anh/Chị trợ lý Kim", "audioKey": "l04_v02" },
@@ -39,6 +43,8 @@
   "grammarPoints": [
     {
       "id": "l04_g01",
+      "shortTitleVi": "Ghép hai danh từ",
+      "shortVi": "Từ bổ nghĩa đứng trước, từ chính đứng sau.",
       "pattern": "Ghép cụm danh từ công sở (Danh từ A + Danh từ B)",
       "titleVi": "Đọc nhanh cụm từ ghép công sở",
       "explanationVi": "Tiếng Hàn ghép danh từ rất giống tiếng Anh (từ bổ nghĩa đứng trước, danh từ chính đứng sau). Khi đọc cụm 4 âm tiết, chia nhịp 2–2 để phát âm tự nhiên như người bản xứ.",

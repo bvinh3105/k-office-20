@@ -1,9 +1,5 @@
 {
   "version": "1.0.0",
-  "defaultModel": "gemini-4-hydrogen",
-  "fastHintModel": "gemini-3.5-flash-lite",
-  "sttModel": "gemini-3.5-transcribe",
-  "ttsModel": "gemini-3.8-flash-lite-tts",
   "scenarios": [
     {
       "scenarioId": "pronunciation_l01",
