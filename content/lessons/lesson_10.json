@@ -94,8 +94,9 @@
       "id": "l10_e04",
       "type": "sentence_order",
       "promptVi": "Sắp xếp thành câu: 'Trước khi tan làm tôi tổng hợp công việc.'",
-      "options": ["업무를", "퇴근하기 전에", "정리해요."],
+      "options": ["정리해요.", "업무를", "퇴근하기 전에"],
       "answer": "퇴근하기 전에 업무를 정리해요.",
+      "alsoCorrect": ["업무를 퇴근하기 전에 정리해요."],
       "explanationVi": "Mệnh đề thời gian '퇴근하기 전에' đặt đầu câu, sau đó là tân ngữ '업무를' + động từ '정리해요'."
     }
   ],

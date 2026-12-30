@@ -93,8 +93,9 @@
       "id": "l12_e04",
       "type": "sentence_order",
       "promptVi": "Sắp xếp thành câu: 'Dự kiến sẽ chia sẻ qua email trước chiều mai ạ.'",
-      "options": ["메일로", "내일 오후까지", "공유해 드릴 예정입니다."],
+      "options": ["공유해 드릴 예정입니다.", "메일로", "내일 오후까지"],
       "answer": "내일 오후까지 메일로 공유해 드릴 예정입니다.",
+      "alsoCorrect": ["메일로 내일 오후까지 공유해 드릴 예정입니다."],
       "explanationVi": "Thời gian (내일 오후까지) → Phương tiện (메일로) → Hành động dự kiến (공유해 드릴 예정입니다)."
     }
   ],

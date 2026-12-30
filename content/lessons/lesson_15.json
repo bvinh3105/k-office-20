@@ -96,6 +96,7 @@
       "promptVi": "Sắp xếp câu cam kết: 'Sẽ không để sai sót tương tự xảy ra lần nữa ạ.'",
       "options": ["발생하지", "다시는", "같은 실수가", "않도록 하겠습니다."],
       "answer": "다시는 같은 실수가 발생하지 않도록 하겠습니다.",
+      "alsoCorrect": ["같은 실수가 다시는 발생하지 않도록 하겠습니다."],
       "explanationVi": "다시는 (không bao giờ nữa) + 같은 실수가 (sai sót tương tự) + 발생하지 않도록 하겠습니다."
     }
   ],
