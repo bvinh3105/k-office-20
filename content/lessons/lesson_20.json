@@ -12,7 +12,7 @@
   "objectives": [
     "Trình bày báo cáo tổng kết dự án (최종 보고) mạch lạc: Mục tiêu → Thành quả định lượng (성과) → Bài học cải tiến (개선점) → Bước tiếp theo (향후 계획).",
     "Phối hợp nhịp nhàng đa phòng ban (협업), phân công đầu việc và cảm ơn đồng đội chân thành sau khi hoàn thành dự án.",
-    "Hoàn thành Bài Đánh Giá Cuối Khóa 4 kỹ năng (Nghe – Đọc – Phản xạ tình huống AI – Viết Email tổng kết) để nhận Chứng nhận K-Office 20."
+    "Hoàn thành Bài Đánh Giá Cuối Khóa 4 kỹ năng (Nghe – Đọc – Phản xạ tình huống AI – Viết Email tổng kết) để nhận Chứng nhận Tun-Koffice."
   ],
   "vocabulary": [
     { "id": "l20_v01", "korean": "최종 보고 / 성과", "pronunciation": "[최종 보고 / 성꽈]", "romanization": "choe-jong bo-go / seong-kkwa", "meaningVi": "Báo cáo tổng kết / Thành quả đạt được", "category": "Tổng kết", "politeness": "neutral", "exampleKr": "이번 분기 프로젝트 최종 성과를 보고드리겠습니다.", "exampleVi": "Em xin báo cáo thành quả cuối cùng của dự án quý này ạ.", "audioKey": "l20_v01" },
@@ -62,7 +62,7 @@
     ]
   },
   "cultureTip": {
-    "title": "Chúc mừng hoàn thành trọn bộ 20 bài K-Office 20!",
+    "title": "Chúc mừng hoàn thành trọn bộ 20 bài Tun-Koffice!",
     "content": "Từ những nét Hangul đầu tiên ở Bài 1 đến báo cáo tổng kết dự án ở Bài 20, bạn đã xây dựng trọn vẹn bộ khung sinh tồn và phát triển sự nghiệp trong môi trường công sở Hàn Quốc. Hãy duy trì luyện 5 phút SRS và 1 phiên AI Roleplay mỗi tuần để phản xạ ngày càng sắc bén."
   },
   "exercises": [
@@ -107,6 +107,6 @@
   "summaryChecklist": [
     "Thuyết trình báo cáo tổng kết mạch lạc đủ 4 phần: Mục tiêu → Thành quả → Cải tiến → Kế hoạch tới.",
     "Cảm ơn đồng đội và phối hợp liên phòng ban tự nhiên bằng 협업, 조율하다, 덕분에.",
-    "Hoàn thành Bài đánh giá cuối khóa (Capstone) mở khóa Chứng nhận K-Office 20."
+    "Hoàn thành Bài đánh giá cuối khóa (Capstone) mở khóa Chứng nhận Tun-Koffice."
   ]
 }
